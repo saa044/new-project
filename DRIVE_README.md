@@ -28,7 +28,7 @@ Created 2026-12-29. Moving a file keeps its ID, so these links stay valid.
 | Production / Archive | `1eFzu4dgCUqYaPLWMDdnuVbHdaAPDgQIq` |
 | START_HERE.md (root index) | `1PqFrLN_J4cSrCCtRnkEz2bwQCanviepg` |
 | EP01 sources ZIP | `1ZjuIZYpNkwLMvf2Mi4Yv3nXP2Rw3bGEO` — `magnetic_ep01_sources.zip`, 15 MB, 80 frames + 37 audio masters + script |
-| EP02 sources ZIP | **pending upload** — built locally as `episodes/episode02/magnetic_ep02_sources.zip`, 16 MB; Drive rate-limited the upload twice, retry next session |
+| EP02 sources ZIP | `1WOrOuhBYkucUfYnWSsNH9ANSjCJlZKn3` — `magnetic_ep02_sources.zip`, 16 MB (contains the pre-QC frames; re-upload after the Episode 1 dimension fix) |
 | EP01 draft build v1 | `1l_c_VC5eStLoraUTtG-6GrhKPdag5oa_` — `magnetic_ep01_draft_v1.mp4`, 660 s, 90 MB |
 | EP01 DRAFT script v1.md | `1nKw1vdu6cejRbGRfvfiMYuHlwvzBNR8h` (superseded by the approved 660 s script in the repo) |
 

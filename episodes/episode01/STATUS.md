@@ -87,6 +87,10 @@ User note: too much air, music playing on its own. Fixed in three moves:
 
 Draft v3: `magnetic_ep01_draft_v3.mp4`, uploaded to Drive.
 
+## QC correction (2026-12-29)
+
+Five reshot frames (`f31`, `f53`, `f67`, `f71`, `f76`) had never been normalised and were sitting at 1365×768 and 1376×768 instead of 1280×720. The exported video was unaffected — the build scales and crops every still — but the delivered frame assets were off-spec. All five corrected, affected sheets and the full board regenerated, and the Episode 1 sources ZIP needs rebuilding. See `qc/QC_REPORT.md`.
+
 ## Draft build notes
 
 - Every scene lands on its exact 66.00 s slot, so the episode is exactly 11:00.
