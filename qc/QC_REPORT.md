@@ -11,7 +11,7 @@ Run 2026-12-29, after the episode 2 draft build. Every frame and every audio mas
 
 **Defect found and fixed:** five Episode 1 frames were never normalised and had been sitting in the repository at the wrong size since they were generated — `f31`, `f53`, `f67`, `f71` and `f76`, all reshot frames, four of them at 1365×768 and one at 1376×768. They were caught because the audit compared every file against the spec instead of trusting the earlier "80/80 normalised" note in `STATUS.md`.
 
-Why it did not break the episode: the build scales each still to 2560×1440 and centre-crops before the Ken Burns move, so the exported video was always 1280×720. But the delivered **frames** — the actual image assets in the sources ZIP — were off-spec, and the aspect crop inside the build differed slightly from what the frame now shows. All five are corrected and the affected contact sheets and the full board regenerated.
+Why it did not break the episode: the build scales each still to 2560×1440 and centre-crops before the Ken Burns move, so the exported video was always 1280×720. But the delivered **frames** — the actual image assets in the sources ZIP — were off-spec, and the aspect crop inside the build differed slightly from what the frame now shows. All five are corrected, the affected contact sheets and the full board regenerated and reviewed, and Episode 1 rebuilt from the corrected frames at 660.00 s with an unchanged voice mix.
 
 **Lesson:** normalising after a reshoot has to be part of the reshoot, not a separate pass. The five that slipped were exactly the five that were replaced.
 
@@ -39,7 +39,7 @@ Episode 1's source total exceeds its 660 s cut because the voice-pass additions 
 | Video | 1280×720, 24 fps, H.264 High | same |
 | Audio | AAC 48 kHz stereo, 193 kb/s | 193 kb/s |
 | Mean level | −26.0 dB | −26.0 dB |
-| Peak | −7.2 dB | −7.1 dB |
+| Peak | −7.9 dB | −7.1 dB |
 | Longest silence | 2.5 s | 2.83 s |
 | Voice share | 98% | 90% |
 

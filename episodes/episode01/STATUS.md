@@ -19,7 +19,7 @@
 | Contact sheets reviewed | **All 10 scenes** | `qc/ep01_scene01_sheet.jpg`, `ep01_scene02_sheet.jpg`, `ep01_scene03_sheet.jpg`; all frames checked at full size |
 | Scene acceptance (10 scenes) | Awaiting the user's acceptance |
 | Narration + dialogue audio | **Complete**: 10 narration + 17 dialogue clips, 10 scene mixes |
-| Draft build | **v3 done** — 660.00 s, 720p24, max silence 2.5 s, mean −26.0 dB |
+| Draft build | **v3 rebuilt 2026-12-29** after the frame fix — 660.00 s, 720p24, max silence 2.5 s, mean −26.0 dB, peak −7.9 dB |
 | Final build | Awaiting sign-off on draft v3 |
 | Uploaded to Drive | Draft uploaded to the Episode 01 folder |
 
@@ -89,7 +89,7 @@ Draft v3: `magnetic_ep01_draft_v3.mp4`, uploaded to Drive.
 
 ## QC correction (2026-12-29)
 
-Five reshot frames (`f31`, `f53`, `f67`, `f71`, `f76`) had never been normalised and were sitting at 1365×768 and 1376×768 instead of 1280×720. The exported video was unaffected — the build scales and crops every still — but the delivered frame assets were off-spec. All five corrected, affected sheets and the full board regenerated, and the Episode 1 sources ZIP needs rebuilding. See `qc/QC_REPORT.md`.
+Five reshot frames (`f31`, `f53`, `f67`, `f71`, `f76`) had never been normalised and were sitting at 1365×768 and 1376×768 instead of 1280×720. The exported video was unaffected — the build scales and crops every still — but the delivered frame assets were off-spec. All five corrected, affected sheets and the full board regenerated and reviewed, and the episode rebuilt from the corrected frames: **660.00 s, 1280×720, 24 fps, H.264 High, AAC 48 kHz stereo 192 kb/s, mean −26.0 dB, peak −7.9 dB**, three scene tempo fits as before (sc 3 at 1.034×, sc 4 at 1.029×, sc 10 at 1.005×). Sources ZIP rebuilt with the corrected frames. See `qc/QC_REPORT.md`.
 
 ## Draft build notes
 
