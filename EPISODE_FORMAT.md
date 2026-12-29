@@ -34,6 +34,7 @@
 - Every prompt carries the series style reference frame plus the per-character reference for anyone in the frame.
 - No readable text anywhere: phone screens, notification stacks, TV graphics, coffee cups, notebooks, signage and vehicle plates are blank, blurred or angled away.
 - Check every frame at full size, not just on the contact sheet.
+- **Set masters:** shoot each set once as an empty room with at most one figure in it, then build the scene's other frames against that master. Crowded wide shots are what collapse into flat illustration — group scenes must be staged in singles, two-shots and POV frames instead.
 
 ## Delivery
 
