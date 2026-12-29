@@ -20,6 +20,7 @@ All built 2026-12-29 in the locked realistic 3D anime style, generated from the 
 | `zoe.jpg` | Zoe Miller | on-model (round frames, knit slipping off shoulder) |
 | `mrs_vance.jpg` | Mrs. Vance | on-model (rollers, burgundy robe, blank lasagna dish) |
 | `naledi.jpg` | Naledi Mokoena | on-model (mustard tee, denim apron, blank tag) |
+| `mr_ndlovu.jpg` | Mr. Ndlovu | built 2026-12-29 for Scene 7; bucket hat, olive jacket, pie (blank) |
 | `_ref_sheet.jpg` | contact sheet of all eight | for quick identity checks |
 
 `keyart_crops/` holds the six head-and-shoulders crops cut from the key art; they are identity inputs for generation only, never used as frames.

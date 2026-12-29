@@ -15,8 +15,8 @@
 | Character reference frames | **Done** | 8 character refs + series style frame in `qc/consistency/refs/` |
 | Voice auditions (Marcus, Naledi, Dev, Mrs. Vance) | **Done** | `voice-00` Marcus, `voice-01` Naledi, `voice-02` Dev, `voice-03` Mrs. Vance |
 | Frame plan (80 frames) | **Done** | `FRAME_PLAN.md` |
-| Frames generated | 48 of 80 | Scenes 1–6 complete, awaiting acceptance |
-| Contact sheets reviewed | Scenes 1–6 | `qc/ep01_scene01_sheet.jpg`, `ep01_scene02_sheet.jpg`, `ep01_scene03_sheet.jpg`; all frames checked at full size |
+| Frames generated | 56 of 80 | Scenes 1–7 generated; f53 needs a reshoot |
+| Contact sheets reviewed | Scenes 1–7 | `qc/ep01_scene01_sheet.jpg`, `ep01_scene02_sheet.jpg`, `ep01_scene03_sheet.jpg`; all frames checked at full size |
 | Scene acceptance (10 scenes) | — | |
 | Narration + dialogue audio | — | |
 | Draft build | — | |
@@ -25,6 +25,7 @@
 
 ## Log
 
+- **2026-12-29** — Scene 7 built. Mr. Ndlovu got a proper reference frame (`qc/consistency/refs/mr_ndlovu.jpg`) before he entered the episode, so the runner stays consistent for the season. f54 was rejected on identity and expression — it returned a paler, younger man wearing a faint smile when the beat needs a tired man declining a call — and reshot against f52 plus his portrait. **f53 is still a reject:** the hand holding the phone reads as an elderly man's. Reshoot queued.
 - **2026-12-29** — Scene 6 built on the street master. f43 was reshot: the first version had the two women turning but no Marcus in frame, so the turn had no object. Now both women stare down the pavement at him as he walks away, oblivious. Shopfronts, awnings and shutters checked at full size for text — all clean.
 - **2026-12-29** — Scene 5 built against the café master, with a one-off identity reference for the keys woman (f36) so she holds across five frames. f37 first came back with the receipt gag but without her returning to her seat, so it was reshot to carry both beats in one frame. Name tags, receipt and key fob all checked at full size: blank.
 - **2026-12-29** — Café restyle per the user ("restyle to match"). The old shop master pulled the model toward soft cartoon 3D; a rebuilt master with the style frame as reference swung to flat 2D. The fix was to shoot the master as an empty room with a single figure — multi-character wides are what collapse into illustration. New master is realistic 3D, and f28, f29, f30 and f31 were rebuilt from it. f31 was also restaged from Marcus's point of view at the door, so the room stares straight back: the gag now reads in one look. Old f31 kept out of the set.
