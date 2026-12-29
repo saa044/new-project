@@ -11,11 +11,16 @@
 | Voice budget check | **Passed** — `check_script_budget.py` |
 | Casting | Zoe added as `voice-05` |
 | Narration | **10/10 recorded** (468.6 s) |
-| Dialogue | **40/46 recorded** — scenes 1–8 complete, scene 9 four-fifths (109.6 s) |
+| Dialogue | **46/46 recorded** (123.6 s) |
 | Frames | Not started |
-| Build | Not started |
+| Scene audio | **Built** — 660.00 s, every scene on its exact slot |
+| Silence check | **Passed** — 90% voice, longest silence 2.83 s |
+| Build | Awaiting frames |
 
 ## Log
+
+- **2026-12-29** — Dialogue pass 5 complete: all 46 clips in (123.6 s). Scene audio built with `build_episode02.py`. **No tempo fitting was needed** — unlike Episode 1, every scene fit its 66 s slot on the first pass, because the script was written to the measured budget instead of to a page count.
+- **2026-12-29** — **Silence check passed before a single frame was generated.** 592.1 s of voice in 660 s (90%), longest single silence 2.83 s, against Episode 1's original 61% and 33.6 s. This is the check that should have existed before Episode 1 was built; it now runs at the audio stage, before frames are paid for.
 
 - **2026-12-29** — Dialogue pass 4: scene 7 closed, scene 8 complete (Dev's rules, delivered as one long unbroken read on purpose — it should sound like a man reciting a safety briefing), scene 9 up to Marcus's "you did the induction very well". 40/46 clips, 109.6 s.
 

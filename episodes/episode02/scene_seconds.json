@@ -1,0 +1,83 @@
+{
+  "episode": 2,
+  "title": "The Rules of Attraction",
+  "target_total_seconds": 660,
+  "frames_per_scene": 8,
+  "cross_fade_seconds": 0.6,
+  "rate": 48000,
+  "channels": 2,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "Three Days",
+      "audio_seconds": 64.8,
+      "seconds": 66.0,
+      "lines": 6
+    },
+    {
+      "scene": 2,
+      "title": "Fifteen Feet",
+      "audio_seconds": 64.78,
+      "seconds": 66.0,
+      "lines": 1
+    },
+    {
+      "scene": 3,
+      "title": "The Clipboard",
+      "audio_seconds": 64.8,
+      "seconds": 66.0,
+      "lines": 4
+    },
+    {
+      "scene": 4,
+      "title": "The Specimen",
+      "audio_seconds": 64.8,
+      "seconds": 66.0,
+      "lines": 6
+    },
+    {
+      "scene": 5,
+      "title": "Outside the Radius",
+      "audio_seconds": 64.8,
+      "seconds": 66.0,
+      "lines": 5
+    },
+    {
+      "scene": 6,
+      "title": "The Control",
+      "audio_seconds": 64.8,
+      "seconds": 66.0,
+      "lines": 5
+    },
+    {
+      "scene": 7,
+      "title": "The Paper",
+      "audio_seconds": 64.8,
+      "seconds": 66.0,
+      "lines": 4
+    },
+    {
+      "scene": 8,
+      "title": "The Rules",
+      "audio_seconds": 64.8,
+      "seconds": 66.0,
+      "lines": 5
+    },
+    {
+      "scene": 9,
+      "title": "The Tea",
+      "audio_seconds": 64.8,
+      "seconds": 66.0,
+      "lines": 5
+    },
+    {
+      "scene": 10,
+      "title": "The Sphere",
+      "audio_seconds": 64.8,
+      "seconds": 66.0,
+      "lines": 5
+    }
+  ],
+  "total_seconds": 660.0,
+  "notes": "Measured from the real clips. Scene length = max(66, audio + 1.2)."
+}
