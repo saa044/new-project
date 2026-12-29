@@ -15,7 +15,7 @@
 | Character reference frames | **Done** | 8 character refs + series style frame in `qc/consistency/refs/` |
 | Voice auditions (Marcus, Naledi, Dev, Mrs. Vance) | **Done** | `voice-00` Marcus, `voice-01` Naledi, `voice-02` Dev, `voice-03` Mrs. Vance |
 | Frame plan (80 frames) | **Done** | `FRAME_PLAN.md` |
-| Frames generated | 32 of 80 | Scenes 1–4 generated; f31 rejected, Scene 4 awaiting a fix |
+| Frames generated | 32 of 80 | Scenes 1–4 complete, awaiting acceptance |
 | Contact sheets reviewed | Scenes 1–4 | `qc/ep01_scene01_sheet.jpg`, `ep01_scene02_sheet.jpg`, `ep01_scene03_sheet.jpg`; all frames checked at full size |
 | Scene acceptance (10 scenes) | — | |
 | Narration + dialogue audio | — | |
@@ -25,6 +25,7 @@
 
 ## Log
 
+- **2026-12-29** — Café restyle per the user ("restyle to match"). The old shop master pulled the model toward soft cartoon 3D; a rebuilt master with the style frame as reference swung to flat 2D. The fix was to shoot the master as an empty room with a single figure — multi-character wides are what collapse into illustration. New master is realistic 3D, and f28, f29, f30 and f31 were rebuilt from it. f31 was also restaged from Marcus's point of view at the door, so the room stares straight back: the gag now reads in one look. Old f31 kept out of the set.
 - **2026-12-29** — Scene 4 built. The shop master (f27) first came back as flat 2D anime with a wordmark on the espresso machine — rejected for style drift and text, regenerated in 3D. The badge on the final machine was illegible but smudged, so it was softened with a local blur rather than a third reshoot. f31 (the room going silent) missed its staging: the women sit chatting instead of turning toward the door, and a retry produced near-identical staging. Flagged for a different camera setup next turn — low angle from beside the counter, door glare in the foreground, each woman's head direction specified.
 - **2026-12-29** — Scene 3 frames generated from a dedicated street master (f17). Two rejects refixed: f18's dog-owner first came back in sports underwear rather than running kit (wardrobe/standards failure), and f21 rendered the pedestrians without Marcus in shot so the gag had no subject. Both regenerated and re-checked.
 - **2026-12-29** — Scene 2 frames generated (8/8) with the new hard-hat gag on the television. f03 wardrobe fixed. Scene 2 review sheet built.
@@ -41,6 +42,6 @@
 3. ~~**f03 fix.**~~ Fixed: regenerated with a grey tee. Matches f01/f04/f05.
 4. **f01 note:** the desk monitor reads as a bright blank screen; every other frame has it dark. Harmless (no text) but flagged for a continuity regenerate if you want it consistent.
 5. **f24 note:** the café reads as quiet at the end of the street; Marcus is small in frame approaching it. If you want it busier (people inside, chairs out), say so and I will re-stage it.
-6. **Style drift to settle:** the café interiors (f27, f28, f30, f31) render softer and more "3D cartoon" than the Marcus frames, which sit closer to anime-realistic. Either restyle the café master to the anime-realistic finish and rebuild the scene, or accept a deliberately warmer interior grade. Your call.
-7. **f31 is a known reject** — it does not sell the silence.
+6. ~~**Style drift.**~~ Resolved: café interiors rebuilt to the realistic finish and now match the street and the flat.
+7. ~~**f31 reject.**~~ Fixed and restaged as a POV shot.
 8. **f08 note:** composition is weighted to the window and the plants; Marcus is small at the left of frame. Works as an establishing shot, but say the word and I will re-push him toward centre.
