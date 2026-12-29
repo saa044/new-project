@@ -19,6 +19,21 @@
 - Each scene holds its frames evenly, with ~0.6 s cross-fades between them.
 - Scene length = max(66 s, audio length + 1.2 s). If the audio for a scene runs past 64.8 s, the scene and the episode grow; log the change in the episode's `STATUS.md` and `scene_seconds.json`.
 - Scene audio = narration clip, then that scene's character lines in script order, with short gaps.
+- **Air is redistributed, never dumped.** `spread_pauses()` in the build script pushes each scene's leftover seconds into its natural sentence pauses, capped at 1.35 s per gap. Episode 1's first cut failed here: all the slack piled up at scene end, giving 33-second silences and a 61% voice share. Never ship a scene whose air sits in one block.
+- **If a scene's audio exceeds 64.8 s, fit it with a pitch-preserving tempo change of at most 3.5%** (`atempo`). Do not grow the episode. Episode 1's voice pass needed 0.5–3.4% on three scenes.
+
+## Voice budget (added after Episode 1's failed cut)
+
+The narrator reads at **3.1 words per second** (measured across 27 clips). One 66 s scene therefore needs **about 190 words of spoken text** — narration plus dialogue — to land at 92–96% voice with air for the jokes.
+
+| Check | Standard |
+|---|---|
+| Words per scene | 185–200 |
+| Estimated voice per scene | 55–64.8 s |
+| Episode voice share | 92–96% of 660 s |
+| Longest single silence | under 3 s |
+
+Run `python3 check_script_budget.py episodes/episodeNN/DRAFT_epNN_script.md` before asking for approval. A script that fails this check is not ready, however good the writing is.
 
 ## Script standard
 

@@ -68,3 +68,5 @@ Season detail: [`SERIES_PLAN.md`](SERIES_PLAN.md).
 3. Adults only. Sensual but non-graphic: charged moments and a final kiss are fine.
 4. One authoritative cast file. Every new speaking role is auditioned before its audio is generated.
 5. Drive deletions go to trash, never permanent, and only after the user confirms.
+
+- **Episode 2 — The Rules of Attraction:** draft script written, voice-budget checked at 95%, awaiting approval before any generation.

@@ -37,7 +37,7 @@ The morning after the storm: 47 notifications from apps he never installed, a ba
 **Hook:** the lock turns.
 
 ### 2 — The Rules of Attraction
-**Setting:** Marcus's flat, Dev's lab.
+**Setting:** Marcus's flat, Dev's lab. **Script draft written** (`episodes/episode02/DRAFT_ep02_script.md`, 624 s estimated voice, 95%) — awaiting approval.
 Dev scans him, finds nothing, then watches his own lab assistant drop a clipboard and propose marriage in one breath. The radius is measured at roughly 15 feet; outside it, women come back to themselves and are mortified. Dev names it: "not charm — a pheromone grenade."
 **Hook:** the radius is a sphere, and spheres move with the man.
 
