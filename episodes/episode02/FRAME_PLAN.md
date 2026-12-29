@@ -143,3 +143,20 @@ The paper itself is never seen legibly. Every page is either face down, blank si
 | f62 | Dev turning to point the marker at camera like a stern teacher | The rule-four setup |
 | f63 | Zoe behind the bench, pulling her sleeve over her knuckles, eyes down | **The answer to rule four** |
 | f64 | Tight on Marcus, eyes sliding sideways | He has worked out who rule four is about |
+
+---
+
+## Scene 9 — The Tea (8:48–9:54)
+
+The quiet scene. Nothing is funny here and nothing needs to be — the comedy resumes in Scene 10. Distance does the work: six paces of bench between them in every frame they share.
+
+| Frame | Shot | Notes |
+|---|---|---|
+| f65 | Zoe setting the mug down at the far end of the bench, already stepping back | |
+| f66 | Insert: the chipped mug, steam, her hand withdrawing | Mug plain — no branding |
+| f67 | Full length: Zoe standing well back, hands clasped, distance measured with her feet | |
+| f68 | Side-on two-shot across the bench, six paces between them | |
+| f69 | Marcus speaking plainly, no performance | The kindest he gets all episode |
+| f70 | Zoe, unguarded, suppressing a smile, saying thank you | The scene's payoff |
+| f71 | Insert: the old kettle, never switched off, limescale at the base | The running detail from the script |
+| f72 | Wide: two small figures at opposite ends of a long bench | |

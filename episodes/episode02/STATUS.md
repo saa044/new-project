@@ -12,12 +12,16 @@
 | Casting | Zoe added as `voice-05` |
 | Narration | **10/10 recorded** (468.6 s) |
 | Dialogue | **46/46 recorded** (123.6 s) |
-| Frames | **64/80** — Scenes 1–8 complete |
+| Frames | **72/80** — Scenes 1–9 complete |
 | Scene audio | **Built** — 660.00 s, every scene on its exact slot |
 | Silence check | **Passed** — 90% voice, longest silence 2.83 s |
 | Build | Awaiting frames |
 
 ## Log
+
+- **2026-12-29** — **Scene 9 complete** (72/80), sheet at `qc/ep02_scene09_sheet.jpg`. No jokes in this scene and none needed; the distance between them — six measured paces of bench — is the content.
+  - No rejects. The mug and the kettle were both specified plain; the kettle carries its limescale and its trailing cable, which is the running detail the script makes a joke of in Scene 4.
+  - `f70` is the payoff: she suppresses a smile and says thank you in a very small voice. It has to be warm without becoming romantic, because the show does not go there until Episode 10.
 
 - **2026-12-29** — **Scene 8 complete** (64/80), sheet at `qc/ep02_scene08_sheet.jpg`. Four rules are written on the whiteboard and none of them is legible — the board is oblique, cropped or glared out in every frame. Dev's conviction carries it; the dialogue carries the rules.
   - No rejects. All three whiteboard frames were checked at full size for stray writing, which is the highest-risk surface in the episode: a board is an object that exists to be written on.
