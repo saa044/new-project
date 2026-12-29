@@ -23,8 +23,8 @@
 | Scene 2 — Open Plan | **8/8 accepted** | f11 and f15 reshot once each |
 | Scene 3 — The Collision | **8/8 accepted** | master reshot for style; f17 retouched to kill a sign; f24 reshot for geography |
 | Scene 4 — The Promotion | **8/8 accepted** | f26 reshot (door read as a dance kick) |
-| Scene 5 — The Glass Room | f33 ✅, f35 ✅, f34 ✗ | f34 shows a woman's bare arm at the board; the marker belongs to the man in f35 |
-| Scene 6 — The Client | f41 ✅ | |
+| Scene 5 — The Glass Room | **8/8 accepted** | f34 reshot so the marker belongs to the same hand as f35 |
+| Scene 6 — The Client | f41 ✅ | chain continues f42–f48 |
 | Scene 7 — The Asset | — | |
 | Scene 8 — Two Hundred Roses | f57 ✅ | reshoot fixed the repeated faces |
 | Scene 9 — The Terms | f69 ✅ | |
@@ -57,6 +57,10 @@
 
 - **2026-12-29 — Scene 4 accepted 8/8.** One reshoot: **f26** had Elena with her leg raised in mid-air beside an open door, which read as a dance move rather than a door being shut. Reshot with the door actually swinging and her shoe pinning the base of it. f32, the shot through the glass, is the best frame in the scene — the room reads as a fish tank and the three colleagues outside are openly staring.
 - **2026-12-29 — Scene 5 opened.** f33 (master) and f35 (the strategist drawing with a coffee in the other hand) are accepted. **f34 rejected:** the whiteboard diagram is correct — heart, box, arrow, blank rectangle, timeline, zero lettering — but the arm holding the marker is a woman's bare arm in a sleeveless top, while f35 clearly gives the marker to the man in the rolled shirt sleeve. Two people cannot both be holding it. Reshoot with a man's forearm in a rolled pale sleeve.
+
+- **2026-12-29 — Scene 5 accepted 8/8.** f34 reshot with a man's forearm and rolled sleeve so the marker is held by the same person as in f35. The whiteboard survived the reshoot intact: heart, box, arrow, blank rectangle, timeline, no lettering.
+- **f40 note** — the closing wide of the corridor came back with the meeting room glowing at sunset, which is warmer and later than the rest of the scene. Accepted: it is the last frame of the scene and reads as the afternoon turning.
+- **f37 / f39 note** — both rely on reflections in the glass. The reflection in f37 reads as a double exposure across the hoodie rather than a true mirror image. Acceptable at speed; it would not survive a freeze-frame.
 
 ## Sync discipline applied
 
