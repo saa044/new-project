@@ -11,11 +11,13 @@
 | Voice budget check | **Passed** — `check_script_budget.py` |
 | Casting | Zoe added as `voice-05` |
 | Narration | **10/10 recorded** (468.6 s) |
-| Dialogue | **30/46 recorded** — scenes 1–6 complete, scene 7 three-quarters (73.9 s) |
+| Dialogue | **40/46 recorded** — scenes 1–8 complete, scene 9 four-fifths (109.6 s) |
 | Frames | Not started |
 | Build | Not started |
 
 ## Log
+
+- **2026-12-29** — Dialogue pass 4: scene 7 closed, scene 8 complete (Dev's rules, delivered as one long unbroken read on purpose — it should sound like a man reciting a safety briefing), scene 9 up to Marcus's "you did the induction very well". 40/46 clips, 109.6 s.
 
 - **2026-12-29** — Dialogue pass 3: scene 5 closed, scene 6 complete (the five-line control exchange with Dev's "he is the best one we have"), scene 7 up to "how many samples are there?". 30/46 clips, 73.9 s.
 
