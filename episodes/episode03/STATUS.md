@@ -24,8 +24,8 @@
 | Scene 3 — The Collision | **8/8 accepted** | master reshot for style; f17 retouched to kill a sign; f24 reshot for geography |
 | Scene 4 — The Promotion | **8/8 accepted** | f26 reshot (door read as a dance kick) |
 | Scene 5 — The Glass Room | **8/8 accepted** | f34 reshot so the marker belongs to the same hand as f35 |
-| Scene 6 — The Client | f41 ✅, f42 ✅, f45 ✅; f43 and f44 pending retouch | both contract frames came back with simulated print |
-| Scene 7 — The Asset | — | |
+| Scene 6 — The Client | **8/8 accepted** | f43/f44 retouched blank |
+| Scene 7 — The Asset | f49 ✅, f50 ✅, f51 ✅; f52 ✗ | f52's face drifts off-model |
 | Scene 8 — Two Hundred Roses | f57 ✅ | reshoot fixed the repeated faces |
 | Scene 9 — The Terms | f69 ✅ | |
 | Scene 10 — The Battlefield | — | |
@@ -63,6 +63,11 @@
 - **f37 / f39 note** — both rely on reflections in the glass. The reflection in f37 reads as a double exposure across the hoodie rather than a true mirror image. Acceptable at speed; it would not survive a freeze-frame.
 
 - **2026-12-29 — Scene 6 opened.** f42 (Chloe close, white blazer, sunglasses in her hair) and f45 (Elena being looked straight past) accepted. **f43 and f44 both came back with simulated print on the contract** — faint grey lines where text should be. Not legible, but it is the one rule the series holds absolutely, and both are queued for a retouch that blanks the paper and keeps the composition. Generation cap for the session's turn hit before the retouch could run.
+
+- **2026-12-29 — Scene 6 accepted 8/8.** f43 and f44 retouched rather than reshot: both had simulated print on the contract, invisible at sheet size and obvious at 840 px. The retouch kept the composition and blanked the paper.
+- **2026-12-29 — Scene 7 opened.** f49 (Elena at the window, back to camera, Marcus's hood soft in the foreground) and f51 (her mid-turn) accepted. Two catches:
+  - **f50 rejected first time** — the reflection in the windowpane came back with a complete, sharply featured face looking out, which read as a second woman standing outside on the glass. Reshot with the reflection specified as a featureless dark shape. It now reads as what it is.
+  - **f52 rejected** — the extreme close-up of Elena is a visibly different face from f51 and f41: heavier liner, larger eyes, more stylised. The beauty mark moved. Chained close-ups are the weakest link in this pipeline, because at that scale there is nothing else in the frame for the eye to read.
 
 ## Sync discipline applied
 
