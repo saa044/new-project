@@ -26,8 +26,8 @@
 | Scene 5 — The Glass Room | **8/8 accepted** | f34 reshot so the marker belongs to the same hand as f35 |
 | Scene 6 — The Client | **8/8 accepted** | f43/f44 retouched blank |
 | Scene 7 — The Asset | f49–f56 shot; f52 pending one retouch | f52's over-shoulder figure is in a suit, not the hoodie |
-| Scene 8 — Two Hundred Roses | f57 ✅, f59 ✅; f58 and f60 need a style pass | both drifted flatter than the rest of the episode |
-| Scene 9 — The Terms | f69 ✅ | |
+| Scene 8 — Two Hundred Roses | **8/8 accepted** | f58 and f60 restyled with the prohibition clause |
+| Scene 9 — The Terms | f69 ✅, f65–f67 in | f68, f70–f72 remain |
 | Scene 10 — The Battlefield | — | |
 
 ## Log
@@ -77,6 +77,11 @@
   Extreme close-ups of a recurring character are close to unwinnable in this pipeline. Either shoot them in silhouette/shadow, or don't shoot them.
 - **f52's open defect:** the over-the-shoulder foreground figure came back as a man in a suit with a white collar, not Marcus's black hoodie. Needs a retouch that swaps the jacket for a hood, or the frame is wrong about who is watching.
 - **2026-12-29 — Scene 8 started (f57–f60).** f57 (reception) and f59 (the man with the rose behind his ear, doing paperwork with total private satisfaction) accepted. **f58 and f60 drifted** — the finance floor and the stairwell both came back flatter and more cartoonish than the rest of the episode, because "flat fluorescent light" plus a wide comic beat reads as illustration. They need a restyle pass with the prohibition clause before the scene is signed off.
+
+- **2026-12-29 — Scene 7 closed 8/8.** f52's retouch put a hood on the foreground figure, so the frame now agrees with every other shot about who is watching her.
+- **2026-12-29 — Scene 8 accepted 8/8.** f58 and f60 were restyled with the prohibition clause and a good frame from the same scene as the second reference (f59), which fixed the flatness. f61 (the phone knocked off its hook, receiver dangling over the roses), f62 (the colour-blocked windowsill with four backs to camera) and f64 (a finance floor where a man stands sniffing one rose with his eyes shut) all landed first time.
+- **f63 note** — the shoe stepping between the roses is oversized relative to the floor and reads as a foot descending rather than a step taken. Accepted: it holds for under nine seconds and the roses are the subject.
+- **2026-12-29 — Scene 9 opened.** f65 (hood down at last, end of the day), f66 (his masked reflection in a sleeping monitor) and f67 (the unaddressed envelope face down, hand not touching it) shot.
 
 ## Sync discipline applied
 
