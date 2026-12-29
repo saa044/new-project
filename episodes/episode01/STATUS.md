@@ -15,16 +15,17 @@
 | Character reference frames | **Done** | 8 character refs + series style frame in `qc/consistency/refs/` |
 | Voice auditions (Marcus, Naledi, Dev, Mrs. Vance) | **Done** | `voice-00` Marcus, `voice-01` Naledi, `voice-02` Dev, `voice-03` Mrs. Vance |
 | Frame plan (80 frames) | **Done** | `FRAME_PLAN.md` |
-| Frames generated | **80 of 80** | All scenes generated; f76 is the last reject |
+| Frames generated | **80 of 80** | All rejects cleared; awaiting your acceptance of the set |
 | Contact sheets reviewed | **All 10 scenes** | `qc/ep01_scene01_sheet.jpg`, `ep01_scene02_sheet.jpg`, `ep01_scene03_sheet.jpg`; all frames checked at full size |
 | Scene acceptance (10 scenes) | Awaiting the user's acceptance |
-| Narration + dialogue audio | — | |
+| Narration + dialogue audio | Narration done (10 clips, `voice-00`); dialogue pending |
 | Draft build | — | |
 | Final build | — | |
 | Uploaded to Drive | — | |
 
 ## Log
 
+- **2026-12-29** — f76 reshot with a young man's hand; the frame set is now clean of rejects. Narration generated for all ten scenes in `voice-00`. Measured with mutagen: 28.0, 31.9, 31.1, 35.0, 26.7, 30.4, 33.2, 35.7, 17.3, 35.2 s — 304.5 s total against 660 s of scene time.
 - **2026-12-29** — Scene 10 built and the frame set completed: 80/80. Corridor master first (f73), then the peephole run, the key turning, and the door opening. f67 and f71 were both fixed (blank screen, younger hand). **f76 is the last reject** — his hand braced on the door rendered old and wrinkled. One reshoot and the frame set is done.
 - **2026-12-29** — Scene 9 built at night. f64 fixed: the flat is no longer mirrored — bed on the brick wall, desk with the monitor along it, three plants on the right sill. f60's hair relaxed to dark brown rather than true black; logged as a minor drift and left, since it reads as lamp warmth. Two new rejects: **f67** shows faint content on the phone screen instead of a blank glow (a rule break, not just a taste call) and **f71**'s hand reads older than Marcus's. Also noted: f68's legs are bare where he should be in sweatpants.
 - **2026-12-29** — Scene 8 built, including a new bathroom master (f59). f53 was reshot and now has a young man's hand. Two fresh rejects, both queued: **f60** (the mirror close-up) rendered his hair a lighter brown than the black in every other frame, and **f64** mirrored the flat — the bed has moved under the window instead of sitting against the brick wall. Both are continuity errors, not taste calls.
@@ -40,6 +41,23 @@
 - **2026-12-29** — Script approved. Format reset to the 660 s cut (10 × 66 s). Style locked to realistic 3D anime. Eight character references and the series style frame generated and checked. 80-frame plan written. Scene 1 started.
 - **2026-12-29** — Four Episode 1 voices auditioned and cast: `voice-00` Marcus/narrator, `voice-01` Naledi, `voice-02` Dev, `voice-03` Mrs. Vance. Recorded in `../../VOICE_CAST.md` and `../../DIALOGUE_PLAN.json`.
 - **2026-12-29** — Season outline and cast locked. Workspace scaffolded from the production guide. Episode 1 drafted to the 10-scene / 8-frame / 600 s format. Drive tree created for all ten episodes. Four Episode 1 voices sent to audition. No generation started, per the approval rule.
+
+## Audio QA
+
+| Scene | Narration | Scene slot |
+|---|---|---|
+| 1 | 28.0 s | 66 s |
+| 2 | 31.9 s | 66 s |
+| 3 | 31.1 s | 66 s |
+| 4 | 35.0 s | 66 s |
+| 5 | 26.7 s | 66 s |
+| 6 | 30.4 s | 66 s |
+| 7 | 33.2 s | 66 s |
+| 8 | 35.7 s | 66 s |
+| 9 | 17.3 s | 66 s |
+| 10 | 35.2 s | 66 s |
+
+304.5 s of narration in a 660 s cut, and dialogue adds roughly 55 s more. The cut will therefore breathe: frames hold, the underscore carries the gaps. That suits the dry tone, but it is a choice worth seeing once before we commit to it. If it feels slack, the fix is shorter scene holds, not faster narration.
 
 ## Open items
 
