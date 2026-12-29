@@ -41,3 +41,20 @@ Street master authority: `ep01_sc03_f17.jpg` — exposed red brick fronts, one g
 | f14 | Low insert: the ridgeback sitting flat on the paving, lead taut, refusing | The episode's best still |
 | f15 | Marcus crouched, palm out, apologising to a dog that will not look at him | |
 | f16 | Wide over his shoulder: five people stopped at five different distances | Built as small figures, none in close-up — crowds collapse into illustration otherwise |
+
+---
+
+## Scene 3 — The Clipboard (2:12–3:18)
+
+Corridor and lift lobby on the lab floor. Cold fluorescent palette, speckled vinyl, brushed metal.
+
+| Frame | Shot | Notes |
+|---|---|---|
+| f17 | **Corridor master.** Wide, empty lobby, Dev at middle distance holding his clipboard | Authority for the rest of the scene |
+| f18 | Marcus stepping out of the lift, hand raised, Dev extending the clipboard like a shield | |
+| f19 | Side-on two-shot: Dev talking and leaning in, Marcus very still | |
+| f20 | Over Dev's shoulder: Zoe approaching with the tray of glassware and the tea | The calm before |
+| f21 | The drop — tea, tray, beakers and clipboard all in the air at once, Zoe's hands open, chin up | Motion blur on the objects only |
+| f22 | High-angle aftermath insert: glass, tea, upturned mug, clipboard flat with its sheet **blank** | The blank sheet is the point |
+| f23 | Dev close, still facing the wrong way entirely, mouth mid-word; Zoe behind him on her knees | He has not turned around |
+| f24 | Dev's hands squaring the clipboard against his palm | Plant for "have you considered a career in sales" |

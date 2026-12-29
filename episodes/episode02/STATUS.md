@@ -12,12 +12,16 @@
 | Casting | Zoe added as `voice-05` |
 | Narration | **10/10 recorded** (468.6 s) |
 | Dialogue | **46/46 recorded** (123.6 s) |
-| Frames | **16/80** — Scenes 1–2 complete |
+| Frames | **24/80** — Scenes 1–3 complete |
 | Scene audio | **Built** — 660.00 s, every scene on its exact slot |
 | Silence check | **Passed** — 90% voice, longest silence 2.83 s |
 | Build | Awaiting frames |
 
 ## Log
+
+- **2026-12-29** — **Scene 3 complete** (24/80), sheet at `qc/ep02_scene03_sheet.jpg`. Corridor master shot first; Dev, Marcus and Zoe all built against it. Zoe's first appearance holds the wardrobe spec exactly: cream oversized knit, black camisole, tortoiseshell rounds, binder clip in the fringe, ink on the fingers.
+  - No rejects this scene. `f22`, the aftermath insert, was checked at full size specifically because a dark object on the floor could have been a phone showing content — it is the upturned mug, and the clipboard sheets are genuinely blank.
+  - `f21` keeps the tray in Zoe's hands as the tea leaves the mug. The scripted version had both hands empty; the render is better, because it reads as the exact instant she loses control rather than a second after it.
 
 - **2026-12-29** — **Scene 2 complete** (16/80), sheet at `qc/ep02_scene02_sheet.jpg`. Street built from Episode 1's master, so the bin, lamppost and dead traffic light stand in the same places.
   - **Rejected and reshot:** `f16` first came back in a cold blue dusk palette on a different street, with the crowd staged as a line of figures facing camera — it broke morning continuity and the crowd rule at once. Reshot warm, with Marcus over-the-shoulder in the near foreground and the five figures small and mostly seen from behind.
