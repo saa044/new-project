@@ -21,7 +21,7 @@
 | Masters | **7 of 7 accepted** | f57 reshoot held |
 | Scene 1 — The Lift | **8/8 accepted** | f06 reshot once (mask came back blue) |
 | Scene 2 — Open Plan | **8/8 accepted** | f11 and f15 reshot once each |
-| Scene 3 — The Collision | f17 ✅, f18 ✅ | chain continues f19–f24 |
+| Scene 3 — The Collision | f17 ✗, f18 ✗ | **style collapsed to flat 2D — reshoot both** |
 | Scene 4 — The Promotion | f25 ✅ | |
 | Scene 5 — The Glass Room | f33 ✅ | |
 | Scene 6 — The Client | f41 ✅ | |
@@ -46,6 +46,8 @@
 
 - **2026-12-29 — Scene 2 shot as a chain, accepted 8/8.** Two reshoots: **f11** (the pillar collision read as Ruan standing *beside* the pillar with one arm out — the gag needs his face actually squashed against concrete) and **f15** (the shoes-across-the-floor insert came back as bare legs and a single giant shoe, which read as a different scene entirely). f15 is still the weakest frame in the episode: the floor under the shoes came back as speckled concrete rather than grey carpet, and without feet the shoes read as hovering. Accepted because the narration carries the line and the frame is 8.85 s of held beat, but it is the first candidate if this episode is ever recut.
 - **Ruan is the first unprompted role since Episode 2** — no reference image exists for him, so his look was fixed in f11 and chained through f13, f14 and f15. Front of hair and shirt held; his face is the least consistent element across the four frames.
+
+- **2026-12-29 — Scene 3 opened and immediately pulled.** f17 (the collision) came back as **flat 2D cel-shaded illustration with black outlines** — the precise failure the user locked the series style against — and f18 inherited it through the chain. Both rejected before any other frame in the scene was shot; nothing about them is salvageable, the finish is wrong from the first stroke. Diagnosis: the prompt carried four reference images (style, Elena, Marcus, the floor master) *and* described a complex action beat, and the model resolved the ambiguity toward illustration. Reshoot with fewer references and an explicit anti-outline clause. This is the argument for shooting the master and checking it before the rest of the scene exists: one bad frame would have become eight.
 
 ## Sync discipline applied
 
