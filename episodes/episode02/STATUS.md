@@ -11,13 +11,13 @@
 | Voice budget check | **Passed** — `check_script_budget.py` |
 | Casting | Zoe added as `voice-05` |
 | Narration | **10/10 recorded** (468.6 s) |
-| Dialogue | **30/46 recorded** — scenes 1–6 complete, scene 7 three-quarters (81.0 s) |
+| Dialogue | **30/46 recorded** — scenes 1–6 complete, scene 7 three-quarters (73.9 s) |
 | Frames | Not started |
 | Build | Not started |
 
 ## Log
 
-- **2026-12-29** — Dialogue pass 3: scene 5 closed, scene 6 complete (the five-line control exchange with Dev's "he is the best one we have"), scene 7 up to "how many samples are there?". 30/46 clips, 81.0 s.
+- **2026-12-29** — Dialogue pass 3: scene 5 closed, scene 6 complete (the five-line control exchange with Dev's "he is the best one we have"), scene 7 up to "how many samples are there?". 30/46 clips, 73.9 s.
 
 - **2026-12-29** — Dialogue pass 2: scene 3 closed, scene 4 complete (the six-line muffin exchange, which is the visual gag's whole script), scene 5 up to Zoe's "and the other thing?". 20/46 clips, 54.3 s.
 
