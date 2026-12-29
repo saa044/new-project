@@ -15,9 +15,9 @@
 | Character reference frames | **Done** | 8 character refs + series style frame in `qc/consistency/refs/` |
 | Voice auditions (Marcus, Naledi, Dev, Mrs. Vance) | **Done** | `voice-00` Marcus, `voice-01` Naledi, `voice-02` Dev, `voice-03` Mrs. Vance |
 | Frame plan (80 frames) | **Done** | `FRAME_PLAN.md` |
-| Frames generated | 72 of 80 | Scenes 1–9 generated; f67 and f71 queued |
-| Contact sheets reviewed | Scenes 1–9 | `qc/ep01_scene01_sheet.jpg`, `ep01_scene02_sheet.jpg`, `ep01_scene03_sheet.jpg`; all frames checked at full size |
-| Scene acceptance (10 scenes) | — | |
+| Frames generated | **80 of 80** | All scenes generated; f76 is the last reject |
+| Contact sheets reviewed | **All 10 scenes** | `qc/ep01_scene01_sheet.jpg`, `ep01_scene02_sheet.jpg`, `ep01_scene03_sheet.jpg`; all frames checked at full size |
+| Scene acceptance (10 scenes) | Awaiting the user's acceptance |
 | Narration + dialogue audio | — | |
 | Draft build | — | |
 | Final build | — | |
@@ -25,6 +25,7 @@
 
 ## Log
 
+- **2026-12-29** — Scene 10 built and the frame set completed: 80/80. Corridor master first (f73), then the peephole run, the key turning, and the door opening. f67 and f71 were both fixed (blank screen, younger hand). **f76 is the last reject** — his hand braced on the door rendered old and wrinkled. One reshoot and the frame set is done.
 - **2026-12-29** — Scene 9 built at night. f64 fixed: the flat is no longer mirrored — bed on the brick wall, desk with the monitor along it, three plants on the right sill. f60's hair relaxed to dark brown rather than true black; logged as a minor drift and left, since it reads as lamp warmth. Two new rejects: **f67** shows faint content on the phone screen instead of a blank glow (a rule break, not just a taste call) and **f71**'s hand reads older than Marcus's. Also noted: f68's legs are bare where he should be in sweatpants.
 - **2026-12-29** — Scene 8 built, including a new bathroom master (f59). f53 was reshot and now has a young man's hand. Two fresh rejects, both queued: **f60** (the mirror close-up) rendered his hair a lighter brown than the black in every other frame, and **f64** mirrored the flat — the bed has moved under the window instead of sitting against the brick wall. Both are continuity errors, not taste calls.
 - **2026-12-29** — Scene 7 built. Mr. Ndlovu got a proper reference frame (`qc/consistency/refs/mr_ndlovu.jpg`) before he entered the episode, so the runner stays consistent for the season. f54 was rejected on identity and expression — it returned a paler, younger man wearing a faint smile when the beat needs a tired man declining a call — and reshot against f52 plus his portrait. **f53 is still a reject:** the hand holding the phone reads as an elderly man's. Reshoot queued.
