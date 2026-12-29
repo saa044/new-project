@@ -27,8 +27,8 @@
 | Scene 6 — The Client | **8/8 accepted** | f43/f44 retouched blank |
 | Scene 7 — The Asset | f49–f56 shot; f52 pending one retouch | f52's over-shoulder figure is in a suit, not the hoodie |
 | Scene 8 — Two Hundred Roses | **8/8 accepted** | f58 and f60 restyled with the prohibition clause |
-| Scene 9 — The Terms | f69 ✅, f65–f67 in | f68, f70–f72 remain |
-| Scene 10 — The Battlefield | — | |
+| Scene 9 — The Terms | **8/8 accepted** | |
+| Scene 10 — The Battlefield | f73, f74, f75, f78 ✅; **f76 and f77 ✗** | the palm came back as legible handwriting |
 
 ## Log
 
@@ -82,6 +82,10 @@
 - **2026-12-29 — Scene 8 accepted 8/8.** f58 and f60 were restyled with the prohibition clause and a good frame from the same scene as the second reference (f59), which fixed the flatness. f61 (the phone knocked off its hook, receiver dangling over the roses), f62 (the colour-blocked windowsill with four backs to camera) and f64 (a finance floor where a man stands sniffing one rose with his eyes shut) all landed first time.
 - **f63 note** — the shoe stepping between the roses is oversized relative to the floor and reads as a foot descending rather than a step taken. Accepted: it holds for under nine seconds and the roses are the subject.
 - **2026-12-29 — Scene 9 opened.** f65 (hood down at last, end of the day), f66 (his masked reflection in a sleeping monitor) and f67 (the unaddressed envelope face down, hand not touching it) shot.
+
+- **2026-12-29 — Scene 9 accepted 8/8.** f68 (Elena perched on the edge of his desk), f70 (Marcus in the doorway of a room that is a car park and a chair), f71 (Elena pointing him at the stairs with total sincerity) and f72 (the floor emptying around him) all landed first time.
+- **2026-12-29 — Scene 10 mostly shot.** f73 (Elena alone in the glass room, the heart still on the board behind her), f74 (his hooded back in the corridor, her small and warm beyond the glass) and f75 (her phone lowered, looking straight out) are the strongest three frames in the episode.
+- **f76 / f77 rejected — the hand.** Both frames put **readable handwriting** in the palm: it came back as cursive script, not the specified smudge. That is the one absolute rule in the series, and it fails worst in close-up, where there is nothing else to look at. Reshoot with the ink described as a smear with no letterforms at all, and with the mark smaller and partly in shadow.
 
 ## Sync discipline applied
 
