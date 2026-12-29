@@ -2,7 +2,7 @@
 
 **Format:** 10 scenes × 66 s = 660 s (11:00) · 8 frames per scene (80 frames) · 1280×720, 24 fps
 **POV / narrator:** Marcus Vance, first person, past tense, dry.
-**Status:** DRAFT — nothing is generated until this is approved.
+**Status:** **APPROVED by the user 2026-12-29** (with `FRAME_PLAN.md`). Shooting may proceed.
 **Voice budget:** written to ~195 words per scene (~63 s at the narrator's measured pace). Checked with `check_script_budget.py`.
 
 **Cast this episode:** MARCUS `voice-00`, ELENA (**uncast — needs an audition**), CHLOE (**uncast — needs an audition**). Mr. Ndlovu is silent, in the lift, eating a sandwich very slowly.

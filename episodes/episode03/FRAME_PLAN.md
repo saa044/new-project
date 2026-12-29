@@ -2,7 +2,7 @@
 
 80 frames, 8 per scene, 1280×720, 16:9. Realistic 3D anime. No readable text in any frame.
 
-**Status:** shot list only. Nothing is generated until the script in `DRAFT_ep03_script.md` is approved.
+**Status:** script **approved 2026-12-29** — shooting in progress.
 
 **Numbering:** per-scene, `ep03_scNN_f01.jpg`–`f08.jpg`, the same as Episode 2. (Episode 1 runs one global f01–f80 across the episode, which is why a naive per-scene check reports it as mostly missing. From Episode 2 on, per-scene.) Frames must be normalised to 1280×720 immediately after generation — five reshot Episode 1 frames missed that pass and sat at 1365×768 for weeks. See `qc/QC_REPORT.md`.
 
