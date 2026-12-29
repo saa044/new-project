@@ -1,0 +1,250 @@
+{
+  "episode": 2,
+  "title": "The Rules of Attraction",
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "1 — Three Days (0:00–1:06)",
+      "dialogue": [
+        {
+          "role": "MARCUS",
+          "text": "Dev. I need you to look at me and feel absolutely nothing."
+        },
+        {
+          "role": "DEV",
+          "text": "That is my default state."
+        },
+        {
+          "role": "MARCUS",
+          "text": "Perfect. Can you do it in person?"
+        },
+        {
+          "role": "DEV",
+          "text": "It's Thursday."
+        },
+        {
+          "role": "MARCUS",
+          "text": "I know what day it is, Dev."
+        },
+        {
+          "role": "DEV",
+          "text": "No you don't."
+        }
+      ]
+    },
+    {
+      "scene": 2,
+      "title": "2 — Fifteen Feet (1:06–2:12)",
+      "dialogue": [
+        {
+          "role": "MARCUS",
+          "text": "Sorry. Not you. Sorry. Definitely not you."
+        }
+      ]
+    },
+    {
+      "scene": 3,
+      "title": "3 — The Clipboard (2:12–3:18)",
+      "dialogue": [
+        {
+          "role": "ZOE",
+          "text": "Oh my God. Oh my God, I'm so sorry. That was unprofessional. Will you marry me?"
+        },
+        {
+          "role": "DEV",
+          "text": "Zoe. The clipboard."
+        },
+        {
+          "role": "ZOE",
+          "text": "Which part of that was the clipboard?"
+        },
+        {
+          "role": "DEV",
+          "text": "Pick it up. We will discuss the marriage in the debrief."
+        }
+      ]
+    },
+    {
+      "scene": 4,
+      "title": "4 — The Specimen (3:18–4:24)",
+      "dialogue": [
+        {
+          "role": "MARCUS",
+          "text": "Why is there a muffin?"
+        },
+        {
+          "role": "DEV",
+          "text": "Do not touch the muffin."
+        },
+        {
+          "role": "MARCUS",
+          "text": "Dev. Why is there a muffin?"
+        },
+        {
+          "role": "DEV",
+          "text": "It is evidence."
+        },
+        {
+          "role": "MARCUS",
+          "text": "It is a muffin."
+        },
+        {
+          "role": "DEV",
+          "text": "It is the only physical object that has been inside the radius and outside it."
+        }
+      ]
+    },
+    {
+      "scene": 5,
+      "title": "5 — Outside the Radius (4:24–5:30)",
+      "dialogue": [
+        {
+          "role": "ZOE",
+          "text": "Did I — did I say the thing? About the marriage?"
+        },
+        {
+          "role": "MARCUS",
+          "text": "You said the thing about the marriage."
+        },
+        {
+          "role": "ZOE",
+          "text": "Cool. Cool, cool, cool. And the other thing?"
+        },
+        {
+          "role": "MARCUS",
+          "text": "I'm not going to repeat the other thing."
+        },
+        {
+          "role": "ZOE",
+          "text": "That's fair."
+        }
+      ]
+    },
+    {
+      "scene": 6,
+      "title": "6 — The Control (5:30–6:36)",
+      "dialogue": [
+        {
+          "role": "DEV",
+          "text": "Subject does not respond to the field."
+        },
+        {
+          "role": "MARCUS",
+          "text": "He's having a good morning."
+        },
+        {
+          "role": "DEV",
+          "text": "He is the control."
+        },
+        {
+          "role": "MARCUS",
+          "text": "He's seventy."
+        },
+        {
+          "role": "DEV",
+          "text": "He is the control, Marcus, and he is the best one we have."
+        }
+      ]
+    },
+    {
+      "scene": 7,
+      "title": "7 — The Paper (6:36–7:42)",
+      "dialogue": [
+        {
+          "role": "MARCUS",
+          "text": "You submitted a paper about me."
+        },
+        {
+          "role": "DEV",
+          "text": "About the anomaly. You're the sample."
+        },
+        {
+          "role": "MARCUS",
+          "text": "How many samples are there?"
+        },
+        {
+          "role": "DEV",
+          "text": "One. It's a case study. It's more romantic."
+        }
+      ]
+    },
+    {
+      "scene": 8,
+      "title": "8 — The Rules (7:42–8:48)",
+      "dialogue": [
+        {
+          "role": "DEV",
+          "text": "Rule one: do not touch anyone. Rule two: do not stand behind anyone. Rule three: do not accept gifts, keys, cars or livestock."
+        },
+        {
+          "role": "MARCUS",
+          "text": "Livestock."
+        },
+        {
+          "role": "DEV",
+          "text": "It happened to a man in Bloemfontein in 1998. I will send you the paper. Rule four: do not go near my assistant."
+        },
+        {
+          "role": "MARCUS",
+          "text": "Which one is your assistant?"
+        },
+        {
+          "role": "DEV",
+          "text": "The one pulling her sleeve over her knuckles."
+        }
+      ]
+    },
+    {
+      "scene": 9,
+      "title": "9 — The Tea (8:48–9:54)",
+      "dialogue": [
+        {
+          "role": "ZOE",
+          "text": "You're being nice about this."
+        },
+        {
+          "role": "MARCUS",
+          "text": "You proposed to a stranger before nine."
+        },
+        {
+          "role": "ZOE",
+          "text": "I proposed to a stranger before nine and then did a safety induction about it."
+        },
+        {
+          "role": "MARCUS",
+          "text": "You did the induction very well."
+        },
+        {
+          "role": "ZOE",
+          "text": "I know. That's the worst part."
+        }
+      ]
+    },
+    {
+      "scene": 10,
+      "title": "10 — The Sphere (9:54–11:00)",
+      "dialogue": [
+        {
+          "role": "DEV",
+          "text": "It is not a room. It is not a street. It is not a distance."
+        },
+        {
+          "role": "MARCUS",
+          "text": "Then what is it?"
+        },
+        {
+          "role": "DEV",
+          "text": "It is a sphere, and spheres move with the man."
+        },
+        {
+          "role": "MARCUS",
+          "text": "I hate that sentence."
+        },
+        {
+          "role": "DEV",
+          "text": "You should. It is the thesis."
+        }
+      ]
+    }
+  ]
+}

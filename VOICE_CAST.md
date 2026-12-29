@@ -27,3 +27,5 @@ Status: all four Episode 1 speaking roles are cast (auditioned 2026-12-29). Seri
 - No ID is reused across characters, including unnamed speaking roles.
 - When a role is cast, replace *pending* with the ID and add the audition date and the script sample used.
 - `DIALOGUE_PLAN.json` mirrors this file; if the two ever disagree, this file wins.
+
+| ZOE MILLER | Ep 2 | `voice-05` | young, warm, fast; giddy to mortified in one line |
