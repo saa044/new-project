@@ -15,8 +15,8 @@
 | Character reference frames | **Done** | 8 character refs + series style frame in `qc/consistency/refs/` |
 | Voice auditions (Marcus, Naledi, Dev, Mrs. Vance) | **Done** | `voice-00` Marcus, `voice-01` Naledi, `voice-02` Dev, `voice-03` Mrs. Vance |
 | Frame plan (80 frames) | **Done** | `FRAME_PLAN.md` |
-| Frames generated | 56 of 80 | Scenes 1–7 generated; f53 needs a reshoot |
-| Contact sheets reviewed | Scenes 1–7 | `qc/ep01_scene01_sheet.jpg`, `ep01_scene02_sheet.jpg`, `ep01_scene03_sheet.jpg`; all frames checked at full size |
+| Frames generated | 64 of 80 | Scenes 1–8 generated; f60 and f64 need fixes |
+| Contact sheets reviewed | Scenes 1–8 | `qc/ep01_scene01_sheet.jpg`, `ep01_scene02_sheet.jpg`, `ep01_scene03_sheet.jpg`; all frames checked at full size |
 | Scene acceptance (10 scenes) | — | |
 | Narration + dialogue audio | — | |
 | Draft build | — | |
@@ -25,6 +25,7 @@
 
 ## Log
 
+- **2026-12-29** — Scene 8 built, including a new bathroom master (f59). f53 was reshot and now has a young man's hand. Two fresh rejects, both queued: **f60** (the mirror close-up) rendered his hair a lighter brown than the black in every other frame, and **f64** mirrored the flat — the bed has moved under the window instead of sitting against the brick wall. Both are continuity errors, not taste calls.
 - **2026-12-29** — Scene 7 built. Mr. Ndlovu got a proper reference frame (`qc/consistency/refs/mr_ndlovu.jpg`) before he entered the episode, so the runner stays consistent for the season. f54 was rejected on identity and expression — it returned a paler, younger man wearing a faint smile when the beat needs a tired man declining a call — and reshot against f52 plus his portrait. **f53 is still a reject:** the hand holding the phone reads as an elderly man's. Reshoot queued.
 - **2026-12-29** — Scene 6 built on the street master. f43 was reshot: the first version had the two women turning but no Marcus in frame, so the turn had no object. Now both women stare down the pavement at him as he walks away, oblivious. Shopfronts, awnings and shutters checked at full size for text — all clean.
 - **2026-12-29** — Scene 5 built against the café master, with a one-off identity reference for the keys woman (f36) so she holds across five frames. f37 first came back with the receipt gag but without her returning to her seat, so it was reshot to carry both beats in one frame. Name tags, receipt and key fob all checked at full size: blank.
