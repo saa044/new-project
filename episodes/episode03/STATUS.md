@@ -22,8 +22,8 @@
 | Scene 1 — The Lift | **8/8 accepted** | f06 reshot once (mask came back blue) |
 | Scene 2 — Open Plan | **8/8 accepted** | f11 and f15 reshot once each |
 | Scene 3 — The Collision | **8/8 accepted** | master reshot for style; f17 retouched to kill a sign; f24 reshot for geography |
-| Scene 4 — The Promotion | f25 ✅ | chain continues f26–f32 |
-| Scene 5 — The Glass Room | f33 ✅ | |
+| Scene 4 — The Promotion | **8/8 accepted** | f26 reshot (door read as a dance kick) |
+| Scene 5 — The Glass Room | f33 ✅, f35 ✅, f34 ✗ | f34 shows a woman's bare arm at the board; the marker belongs to the man in f35 |
 | Scene 6 — The Client | f41 ✅ | |
 | Scene 7 — The Asset | — | |
 | Scene 8 — Two Hundred Roses | f57 ✅ | reshoot fixed the repeated faces |
@@ -54,6 +54,9 @@
   - **f18** — the overhead pagess shot landed on white tile instead of the corridor carpet. Accepted; the floor is not the subject and the paper reads.
   - **f24** — the closing wide came back in a **different building**: a long glass gallery instead of the brick corridor the scene had been shot in all the way through. Reshot from f21 with the brick wall, printer and stain named explicitly. This is the geography drift the guide warns about, and the wide is where it shows worst.
 - **Style relapse is the standing risk in this episode.** Two of three shots that collapsed to flat 2D did so on prompts describing an action beat with four or more reference images. The working rule from here: **two references maximum on any frame with movement in it**, plus the prohibition clause.
+
+- **2026-12-29 — Scene 4 accepted 8/8.** One reshoot: **f26** had Elena with her leg raised in mid-air beside an open door, which read as a dance move rather than a door being shut. Reshot with the door actually swinging and her shoe pinning the base of it. f32, the shot through the glass, is the best frame in the scene — the room reads as a fish tank and the three colleagues outside are openly staring.
+- **2026-12-29 — Scene 5 opened.** f33 (master) and f35 (the strategist drawing with a coffee in the other hand) are accepted. **f34 rejected:** the whiteboard diagram is correct — heart, box, arrow, blank rectangle, timeline, zero lettering — but the arm holding the marker is a woman's bare arm in a sleeveless top, while f35 clearly gives the marker to the man in the rolled shirt sleeve. Two people cannot both be holding it. Reshoot with a man's forearm in a rolled pale sleeve.
 
 ## Sync discipline applied
 
