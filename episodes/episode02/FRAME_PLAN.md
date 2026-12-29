@@ -92,3 +92,20 @@ All frames reference the lab master `ep02_sc04_f25`; the corridor beyond is the 
 | f38 | Three-quarter from behind at the sink, washing glassware that is already clean | |
 | f39 | Dev watching her, clipboard to his chest, eyebrows up | He is delighted and will not say so |
 | f40 | Wide: the three of them far apart in a room too big for the scene | |
+
+---
+
+## Scene 6 — The Control (5:30–6:36)
+
+**The bus stop master is `ep02_sc06_f43`** — the view from the lab window, fourth floor, down onto the shelter. Mr. Ndlovu's wardrobe is fixed: grey bucket hat, olive field jacket, grey trousers, grey-flecked moustache. Do not restyle him.
+
+| Frame | Shot | Notes |
+|---|---|---|
+| f41 | Wide lab: Dev writing on an envelope, Marcus on the stool, Zoe at the sink | |
+| f42 | Insert: stopwatch in Dev's hand, dial angled away and out of focus | Numbers are text |
+| f43 | **Bus stop master.** From the window: Ndlovu small on the bench with the egg | Sign plate blank — see below |
+| f44 | Close on Ndlovu, egg up, total serenity | |
+| f45 | Insert: the milk jug gone over, pool spreading across the black bench | Jug plain, no branding |
+| f46 | Zoe knocking the rack of tubes off the sink edge, wincing | |
+| f47 | Dev at the window, both arms up, marshalling a plane | Comedy in the silhouette |
+| f48 | Ndlovu on his feet, arms folded, watching the bus leave without interest | The egg's foil square in his hand |

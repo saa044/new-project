@@ -12,12 +12,17 @@
 | Casting | Zoe added as `voice-05` |
 | Narration | **10/10 recorded** (468.6 s) |
 | Dialogue | **46/46 recorded** (123.6 s) |
-| Frames | **40/80** — Scenes 1–5 complete |
+| Frames | **48/80** — Scenes 1–6 complete |
 | Scene audio | **Built** — 660.00 s, every scene on its exact slot |
 | Silence check | **Passed** — 90% voice, longest silence 2.83 s |
 | Build | Awaiting frames |
 
 ## Log
+
+- **2026-12-29** — **Scene 6 complete** (48/80), sheet at `qc/ep02_scene06_sheet.jpg`. Bus-stop master shot from the window; Mr. Ndlovu holds his fixed wardrobe across both frames.
+  - **Rejected and reshot (2):** `f43` and `f44` both came back with a filled-in timetable on the bus-stop pole — small, but real lettering, and exactly the kind of background detail the rule exists for. Both reshot with a blank rectangular plate. This is the third text catch of the episode and the second one hiding in the background rather than the subject.
+  - `f42` keeps the stopwatch dial soft and angled away. Legible numerals would break the rule on an object whose whole function is numerals.
+  - `f47` is the joke of the scene in silhouette: Dev in his lab coat at the window, both arms up, marshalling a plane onto a runway, while a seventy-year-old man below continues to eat an egg.
 
 - **2026-12-29** — **Scene 5 complete** (40/80), sheet at `qc/ep02_scene05_sheet.jpg`. Every frame built against the lab master; the corridor beyond matches the Scene 3 lobby.
   - No rejects. `f37` carries the sleeve-over-knuckles gesture exactly as the bible specifies — this is the plant that pays off in Episode 6 when Zoe sabotages the grounding rig, so it had to be legible rather than decorative.
