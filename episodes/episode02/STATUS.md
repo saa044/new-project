@@ -12,12 +12,17 @@
 | Casting | Zoe added as `voice-05` |
 | Narration | **10/10 recorded** (468.6 s) |
 | Dialogue | **46/46 recorded** (123.6 s) |
-| Frames | **24/80** — Scenes 1–3 complete |
+| Frames | **32/80** — Scenes 1–4 complete |
 | Scene audio | **Built** — 660.00 s, every scene on its exact slot |
 | Silence check | **Passed** — 90% voice, longest silence 2.83 s |
 | Build | Awaiting frames |
 
 ## Log
+
+- **2026-12-29** — **Scene 4 complete** (32/80), sheet at `qc/ep02_scene04_sheet.jpg`. **The lab master is shot and locked** (`f25`): four benches, one window, shelf wall, blank whiteboard, kettle, speckled floor, no figures. Every frame in this room from Episode 6 onwards references it.
+  - **Rejected and reshot:** `f27`, the CRT insert, came back with a small brand-style marking printed on the bezel. Small enough to argue about, which is exactly why the rule says no exception for small text. Reshot with a plain casing; the screen is one flat white trace and nothing else.
+  - `f28` is the episode's visual gag and came out exactly right: the muffin under cling film on a square of velvet with a blank card on a tiny easel, lit like a crown jewel.
+  - The electrodes read as small pads with wires at the temples, which is correct for the period and avoids looking like a headset.
 
 - **2026-12-29** — **Scene 3 complete** (24/80), sheet at `qc/ep02_scene03_sheet.jpg`. Corridor master shot first; Dev, Marcus and Zoe all built against it. Zoe's first appearance holds the wardrobe spec exactly: cream oversized knit, black camisole, tortoiseshell rounds, binder clip in the fringe, ink on the fingers.
   - No rejects this scene. `f22`, the aftermath insert, was checked at full size specifically because a dark object on the floor could have been a phone showing content — it is the upturned mug, and the clipboard sheets are genuinely blank.

@@ -58,3 +58,20 @@ Corridor and lift lobby on the lab floor. Cold fluorescent palette, speckled vin
 | f22 | High-angle aftermath insert: glass, tea, upturned mug, clipboard flat with its sheet **blank** | The blank sheet is the point |
 | f23 | Dev close, still facing the wrong way entirely, mouth mid-word; Zoe behind him on her knees | He has not turned around |
 | f24 | Dev's hands squaring the clipboard against his palm | Plant for "have you considered a career in sales" |
+
+---
+
+## Scene 4 — The Specimen (3:18–4:24)
+
+**The lab master is `ep02_sc04_f25`.** Empty room, four benches, one window, shelf wall, blank whiteboard, kettle on the corner bench, speckled floor. This room returns in Episodes 6 and 9 — everything shot in it from now on references f25.
+
+| Frame | Shot | Notes |
+|---|---|---|
+| f25 | **Lab master.** Empty room, no figures | Series set authority |
+| f26 | Marcus on a stool in the middle, electrodes on his temples, room empty around him | |
+| f27 | Insert: the CRT showing one flat white trace | Casing must stay plain — no brand lettering |
+| f28 | **The muffin** on its velvet cushion with a blank card on a tiny easel | The visual gag; shot with absurd reverence |
+| f29 | Marcus staring flatly at it, deadpan | |
+| f30 | Dev leaning in, adjusting an electrode, clicker pen in hand | |
+| f31 | Wide from the window: Marcus small on the stool, Dev at the monitor | Only two figures — the room dominates |
+| f32 | Tight close: eyes shut, jaw set, thinking about nothing | |
