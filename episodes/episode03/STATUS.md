@@ -21,8 +21,8 @@
 | Masters | **7 of 7 accepted** | f57 reshoot held |
 | Scene 1 — The Lift | **8/8 accepted** | f06 reshot once (mask came back blue) |
 | Scene 2 — Open Plan | **8/8 accepted** | f11 and f15 reshot once each |
-| Scene 3 — The Collision | f17 ✗, f18 ✗ | **style collapsed to flat 2D — reshoot both** |
-| Scene 4 — The Promotion | f25 ✅ | |
+| Scene 3 — The Collision | **8/8 accepted** | master reshot for style; f17 retouched to kill a sign; f24 reshot for geography |
+| Scene 4 — The Promotion | f25 ✅ | chain continues f26–f32 |
 | Scene 5 — The Glass Room | f33 ✅ | |
 | Scene 6 — The Client | f41 ✅ | |
 | Scene 7 — The Asset | — | |
@@ -48,6 +48,12 @@
 - **Ruan is the first unprompted role since Episode 2** — no reference image exists for him, so his look was fixed in f11 and chained through f13, f14 and f15. Front of hair and shirt held; his face is the least consistent element across the four frames.
 
 - **2026-12-29 — Scene 3 opened and immediately pulled.** f17 (the collision) came back as **flat 2D cel-shaded illustration with black outlines** — the precise failure the user locked the series style against — and f18 inherited it through the chain. Both rejected before any other frame in the scene was shot; nothing about them is salvageable, the finish is wrong from the first stroke. Diagnosis: the prompt carried four reference images (style, Elena, Marcus, the floor master) *and* described a complex action beat, and the model resolved the ambiguity toward illustration. Reshoot with fewer references and an explicit anti-outline clause. This is the argument for shooting the master and checking it before the rest of the scene exists: one bad frame would have become eight.
+
+- **2026-12-29 — Scene 3 reshot and accepted 8/8.** The master was regenerated with three references instead of four and a finish clause written as a prohibition ("no line art, no ink outlines, no flat colour fills, no cel shading, no illustration"), described as a live-action 35mm frame with anime-designed characters. It landed on-model. Three further corrections after that:
+  - **f17 retouch** — an exit sign with white lettering appeared at the upper right, the only legible text in the episode so far. Retouched in place rather than reshot: everything else in the frame was right.
+  - **f18** — the overhead pagess shot landed on white tile instead of the corridor carpet. Accepted; the floor is not the subject and the paper reads.
+  - **f24** — the closing wide came back in a **different building**: a long glass gallery instead of the brick corridor the scene had been shot in all the way through. Reshot from f21 with the brick wall, printer and stain named explicitly. This is the geography drift the guide warns about, and the wide is where it shows worst.
+- **Style relapse is the standing risk in this episode.** Two of three shots that collapsed to flat 2D did so on prompts describing an action beat with four or more reference images. The working rule from here: **two references maximum on any frame with movement in it**, plus the prohibition clause.
 
 ## Sync discipline applied
 
