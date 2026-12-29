@@ -24,3 +24,20 @@
 | f06 | Dev's side of the call — tight two-thirds on Dev at a bench, phone to ear, clicker pen in the other hand, lanyard stain | Deliberately tight so the lab is not invented before its master frame exists |
 | f07 | Marcus pulling a hoodie over his head, stubble, wardrobe door open | |
 | f08 | Flat doorway from inside, door ajar with the chain hanging, scarf in his hand | Ends on the exit |
+
+---
+
+## Scene 2 — Fifteen Feet (1:06–2:12)
+
+Street master authority: `ep01_sc03_f17.jpg` — exposed red brick fronts, one green municipal bin, one black lamppost, one dead traffic light, jacaranda over the pavement.
+
+| Frame | Shot | Notes |
+|---|---|---|
+| f09 | **Street master, reprised.** Wide, Marcus alone mid-pavement holding a coiled tape measure | Passed as reference to the rest of the scene |
+| f10 | Low insert: the tape stretched on the paving, angled away and out of focus | Markings must stay unreadable — numbers are text |
+| f11 | Medium tracking shot, Marcus walking, hands half raised in apology, two pedestrians far off | |
+| f12 | Down-the-pavement two-shot: the woman with the pram frozen fifteen feet away | Pram is blank — no branding |
+| f13 | Close on her face: dazed, fond, mid-sentence and stuck | She is the joke and she is not ridiculous |
+| f14 | Low insert: the ridgeback sitting flat on the paving, lead taut, refusing | The episode's best still |
+| f15 | Marcus crouched, palm out, apologising to a dog that will not look at him | |
+| f16 | Wide over his shoulder: five people stopped at five different distances | Built as small figures, none in close-up — crowds collapse into illustration otherwise |

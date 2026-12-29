@@ -12,12 +12,17 @@
 | Casting | Zoe added as `voice-05` |
 | Narration | **10/10 recorded** (468.6 s) |
 | Dialogue | **46/46 recorded** (123.6 s) |
-| Frames | **8/80** — Scene 1 complete |
+| Frames | **16/80** — Scenes 1–2 complete |
 | Scene audio | **Built** — 660.00 s, every scene on its exact slot |
 | Silence check | **Passed** — 90% voice, longest silence 2.83 s |
 | Build | Awaiting frames |
 
 ## Log
+
+- **2026-12-29** — **Scene 2 complete** (16/80), sheet at `qc/ep02_scene02_sheet.jpg`. Street built from Episode 1's master, so the bin, lamppost and dead traffic light stand in the same places.
+  - **Rejected and reshot:** `f16` first came back in a cold blue dusk palette on a different street, with the crowd staged as a line of figures facing camera — it broke morning continuity and the crowd rule at once. Reshot warm, with Marcus over-the-shoulder in the near foreground and the five figures small and mostly seen from behind.
+  - **Accepted, noted:** `f14` keeps a faint recycling triangle on the bin. It is a symbol rather than lettering, it is pale, and the frame is the best still in the episode — the dog is the joke.
+  - The tape measure in `f10` is deliberately out of focus: numbers are text, and a legible tape would break the rule in the most boring possible way.
 
 - **2026-12-29** — **Scene 1 complete** (8/80 frames), contact sheet at `qc/ep02_scene01_sheet.jpg`. The flat uses Episode 1's master as layout authority: bed on the brick wall, desk with the dark monitor, three plants with the dead one in the middle, plus three days of mess.
   - **Rejected and reshot:** `f04` came back with cursive scribbles on the paper — illegible, but clearly writing, which breaks the no-readable-text rule. Reshot as a completely blank ruled sheet.
