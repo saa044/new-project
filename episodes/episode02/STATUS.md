@@ -12,12 +12,17 @@
 | Casting | Zoe added as `voice-05` |
 | Narration | **10/10 recorded** (468.6 s) |
 | Dialogue | **46/46 recorded** (123.6 s) |
-| Frames | **72/80** — Scenes 1–9 complete |
+| Frames | **80/80 complete** |
 | Scene audio | **Built** — 660.00 s, every scene on its exact slot |
 | Silence check | **Passed** — 90% voice, longest silence 2.83 s |
-| Build | Awaiting frames |
+| Build | **Draft built** — 660.00 s, 720p24, mean −26.0 dB |
 
 ## Log
+
+- **2026-12-29** — **Scene 10 complete and the episode is shot: 80/80 frames.** Full board at `qc/ep02_full_board.jpg`.
+  - **Build bug caught and fixed:** `build_episode02.py` was still globbing `ep01_scNN_*` for segment frames and reported "expected 8 frames, found 0". One-line fix; worth recording because the failure was silent in effect and loud in message — had it defaulted instead of erroring, every scene would have rendered the wrong episode's stills.
+  - **Draft built:** 10 segments of exactly 66.00 s, concatenated to 660.00 s, mixed with the series underscore ducked under speech, normalised to a mean of −26.0 dB with a −7.1 dB peak. Verified 1280×720, 24 fps, H.264, AAC 48 kHz stereo at 193 kb/s. Uploaded to Drive as `magnetic_ep02_draft_v1.mp4` (`1LZ1g3ciNXqIX6zP6xZkFPi_bAX_W5QNU`).
+  - `f80` is the final image of the episode and does the hook's work without a word: the marker circle empty on the floor in the foreground, Marcus small at the window, and Zoe standing very still behind a bench across the room.
 
 - **2026-12-29** — **Scene 9 complete** (72/80), sheet at `qc/ep02_scene09_sheet.jpg`. No jokes in this scene and none needed; the distance between them — six measured paces of bench — is the content.
   - No rejects. The mug and the kettle were both specified plain; the kettle carries its limescale and its trailing cable, which is the running detail the script makes a joke of in Scene 4.

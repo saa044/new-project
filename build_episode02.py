@@ -206,7 +206,7 @@ def stage_audio():
 def scene_segment(n, seconds, preset="veryfast"):
     """8 stills, slow alternating zooms, 0.6 s cross-fades, exact scene length."""
     frames = sorted(f for f in os.listdir(f"{EP}/images")
-                    if f.startswith(f"ep01_sc{n:02d}_"))
+                    if f.startswith(f"ep02_sc{n:02d}_"))
     if len(frames) != FRAMES:
         raise SystemExit(f"scene {n}: expected {FRAMES} frames, found {len(frames)}")
     hold = (seconds + (FRAMES - 1) * XFADE) / FRAMES

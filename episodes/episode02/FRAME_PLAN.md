@@ -160,3 +160,18 @@ The quiet scene. Nothing is funny here and nothing needs to be — the comedy re
 | f70 | Zoe, unguarded, suppressing a smile, saying thank you | The scene's payoff |
 | f71 | Insert: the old kettle, never switched off, limescale at the base | The running detail from the script |
 | f72 | Wide: two small figures at opposite ends of a long bench | |
+
+---
+
+## Scene 10 — The Sphere (9:54–11:00)
+
+| Frame | Shot | Notes |
+|---|---|---|
+| f73 | Wide: Dev crouched, drawing the circle on the floor, Marcus watching | |
+| f74 | High angle on the circle itself, sneakers just outside it | The circle is the only marking allowed on the floor |
+| f75 | Marcus standing inside the circle, nothing happening | The anticlimax is the joke |
+| f76 | Deep focus: Marcus at the window, Zoe stopping behind a bench | |
+| f77 | Zoe frozen mid-sentence, hand flat on the bench | |
+| f78 | Dev, for the first time all day, not enjoying himself | |
+| f79 | Two-shot at the window, Dev talking urgently | |
+| f80 | **Final frame.** The empty circle in the foreground, Marcus small at the window, Zoe still across the room | The hook, wordless |
