@@ -24,7 +24,7 @@
 | Scene 3 — The Collision | **8/8 accepted** | master reshot for style; f17 retouched to kill a sign; f24 reshot for geography |
 | Scene 4 — The Promotion | **8/8 accepted** | f26 reshot (door read as a dance kick) |
 | Scene 5 — The Glass Room | **8/8 accepted** | f34 reshot so the marker belongs to the same hand as f35 |
-| Scene 6 — The Client | f41 ✅ | chain continues f42–f48 |
+| Scene 6 — The Client | f41 ✅, f42 ✅, f45 ✅; f43 and f44 pending retouch | both contract frames came back with simulated print |
 | Scene 7 — The Asset | — | |
 | Scene 8 — Two Hundred Roses | f57 ✅ | reshoot fixed the repeated faces |
 | Scene 9 — The Terms | f69 ✅ | |
@@ -61,6 +61,8 @@
 - **2026-12-29 — Scene 5 accepted 8/8.** f34 reshot with a man's forearm and rolled sleeve so the marker is held by the same person as in f35. The whiteboard survived the reshoot intact: heart, box, arrow, blank rectangle, timeline, no lettering.
 - **f40 note** — the closing wide of the corridor came back with the meeting room glowing at sunset, which is warmer and later than the rest of the scene. Accepted: it is the last frame of the scene and reads as the afternoon turning.
 - **f37 / f39 note** — both rely on reflections in the glass. The reflection in f37 reads as a double exposure across the hoodie rather than a true mirror image. Acceptable at speed; it would not survive a freeze-frame.
+
+- **2026-12-29 — Scene 6 opened.** f42 (Chloe close, white blazer, sunglasses in her hair) and f45 (Elena being looked straight past) accepted. **f43 and f44 both came back with simulated print on the contract** — faint grey lines where text should be. Not legible, but it is the one rule the series holds absolutely, and both are queued for a retouch that blanks the paper and keeps the composition. Generation cap for the session's turn hit before the retouch could run.
 
 ## Sync discipline applied
 
