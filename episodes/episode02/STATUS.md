@@ -12,12 +12,17 @@
 | Casting | Zoe added as `voice-05` |
 | Narration | **10/10 recorded** (468.6 s) |
 | Dialogue | **46/46 recorded** (123.6 s) |
-| Frames | **48/80** — Scenes 1–6 complete |
+| Frames | **56/80** — Scenes 1–7 complete |
 | Scene audio | **Built** — 660.00 s, every scene on its exact slot |
 | Silence check | **Passed** — 90% voice, longest silence 2.83 s |
 | Build | Awaiting frames |
 
 ## Log
+
+- **2026-12-29** — **Scene 7 complete** (56/80), sheet at `qc/ep02_scene07_sheet.jpg`.
+  - **Rejected and reshot:** `f51` came back as a medium shot of Marcus holding his phone over a stack of papers — wrong shot entirely, and a phone in hand is a screen in the edit. Reshot as the intended high-angle insert: blank pages face down, brass clip, pen, envelope, no people.
+  - The paper is never shown legibly in this scene by design. It appears face down, blank side to camera, or soft. The joke is Dev's description of it, not the document.
+  - `f56` is the scene's turn: the one moment in the episode where Marcus is quietly flattered, by a man who has no idea he has done it.
 
 - **2026-12-29** — **Scene 6 complete** (48/80), sheet at `qc/ep02_scene06_sheet.jpg`. Bus-stop master shot from the window; Mr. Ndlovu holds his fixed wardrobe across both frames.
   - **Rejected and reshot (2):** `f43` and `f44` both came back with a filled-in timetable on the bus-stop pole — small, but real lettering, and exactly the kind of background detail the rule exists for. Both reshot with a blank rectangular plate. This is the third text catch of the episode and the second one hiding in the background rather than the subject.

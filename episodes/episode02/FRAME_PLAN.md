@@ -109,3 +109,20 @@ All frames reference the lab master `ep02_sc04_f25`; the corridor beyond is the 
 | f46 | Zoe knocking the rack of tubes off the sink edge, wincing | |
 | f47 | Dev at the window, both arms up, marshalling a plane | Comedy in the silhouette |
 | f48 | Ndlovu on his feet, arms folded, watching the bus leave without interest | The egg's foil square in his hand |
+
+---
+
+## Scene 7 — The Paper (6:36–7:42)
+
+The paper itself is never seen legibly. Every page is either face down, blank side to camera, or out of focus — the joke is what Dev says about it, not what it looks like.
+
+| Frame | Shot | Notes |
+|---|---|---|
+| f49 | Dev at the bench, both hands explaining, laptop closed | |
+| f50 | Marcus on the stool, flat disbelief | |
+| f51 | Insert: the paper stack face down, bulldog clip, pen, envelope | No people; no printed matter |
+| f52 | Dev's hands holding a sheet, blank back to camera | |
+| f53 | Marcus on his feet, one flat hand up, electrodes still on | |
+| f54 | Dev close: infinite patience, no malice | |
+| f55 | Wide: two men, a bench between them, a lot of empty room | |
+| f56 | Tight on Marcus, softening — paid a compliment by accident | The scene's turn |
