@@ -20,8 +20,8 @@
 |---|---|---|
 | Masters | **7 of 7 accepted** | f57 reshoot held |
 | Scene 1 — The Lift | **8/8 accepted** | f06 reshot once (mask came back blue) |
-| Scene 2 — Open Plan | f09 ✅, f10 ✅ | chain continues f11–f16 |
-| Scene 3 — The Collision | — | |
+| Scene 2 — Open Plan | **8/8 accepted** | f11 and f15 reshot once each |
+| Scene 3 — The Collision | f17 ✅, f18 ✅ | chain continues f19–f24 |
 | Scene 4 — The Promotion | f25 ✅ | |
 | Scene 5 — The Glass Room | f33 ✅ | |
 | Scene 6 — The Client | f41 ✅ | |
@@ -43,6 +43,9 @@
 - **2026-12-29 — Scene 1 shot as a chain.** f02–f08 each generated from the frame before it. First pass: f06 returned the mask **light blue** instead of black while every other frame in the scene had it black — exactly the drift the chain is meant to catch, and it was obvious on the contact sheet even though f06 looked fine on its own. Reshot with the colour stated explicitly; now accepted 8/8.
 - **f02 note** — the blurred reflection in the dark glass was prompted as a smudge with no facial detail, to stop the mirror duplicating him as it did on the first f01. It reads as a reflection, but it is the one frame in the scene that could be mistaken for a second person at small size. Accepted.
 - **f57 accepted after reshoot** — eight or nine men, all distinct faces now, roses all over a beige finance floor. Tones run greener than the rest of the episode; accepted because the room is meant to be the ugly one.
+
+- **2026-12-29 — Scene 2 shot as a chain, accepted 8/8.** Two reshoots: **f11** (the pillar collision read as Ruan standing *beside* the pillar with one arm out — the gag needs his face actually squashed against concrete) and **f15** (the shoes-across-the-floor insert came back as bare legs and a single giant shoe, which read as a different scene entirely). f15 is still the weakest frame in the episode: the floor under the shoes came back as speckled concrete rather than grey carpet, and without feet the shoes read as hovering. Accepted because the narration carries the line and the frame is 8.85 s of held beat, but it is the first candidate if this episode is ever recut.
+- **Ruan is the first unprompted role since Episode 2** — no reference image exists for him, so his look was fixed in f11 and chained through f13, f14 and f15. Front of hair and shirt held; his face is the least consistent element across the four frames.
 
 ## Sync discipline applied
 
