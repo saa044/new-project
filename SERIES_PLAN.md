@@ -44,7 +44,7 @@ Dev scans him, finds nothing, then watches his own lab assistant drop a clipboar
 **Hook:** the radius is a sphere, and spheres move with the man.
 
 ### 3 — Corporate Chaos
-**Setting:** the design agency, Rosebank.
+**Setting:** the design agency, Rosebank. **Script draft written** (`episodes/episode03/DRAFT_ep03_script.md`, 620 s estimated, 94%) — awaiting approval.
 A surgical mask, a hoodie and sunglasses change nothing. Elena Sterling, who spent two years treating his work as wallpaper, promotes him to Creative Director after a corridor collision. Chloe Beaumont refuses to sign a multi-million-rand contract unless Marcus pitches her alone, in her penthouse.
 **Hook:** Elena and Chloe realise they are bidding for the same asset, and the agency becomes a battlefield.
 
@@ -95,4 +95,5 @@ The rig fires, the blue hum fades, and five women wake up appalled. Elena is hor
 |---|---|---|---|---|---|
 | 1 | Approved (v3 voice pass) | 80/80, accepted set | 37 clips, mixed | **Draft v3 (660 s)** | v3 uploaded |
 | 2 | Approved | 80/80 complete | 56 clips, mixed, 660 s | **Draft v1 (660 s)** | v1 uploaded |
-| 3–10 | Outline only | — | — | — | Folders created |
+| 3 | **Draft written, awaiting approval** | — | — | — | Folder created |
+| 4–10 | Outline only | — | — | — | Folders created |
