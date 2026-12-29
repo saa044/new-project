@@ -3,9 +3,9 @@
 | Item | Standard |
 |---|---|
 | Episodes per season | 10 |
-| Runtime per episode | 600 s (10:00) — 660 s (11:00) only if a script overruns and the user approves the extended cut |
+| Runtime per episode | **660 s (11:00)** — locked by the user on 2026-12-29 |
 | Scenes per episode | 10 |
-| Scene length | 60 s nominal (66 s in an 11-minute cut) |
+| Scene length | 66 s nominal |
 | Frames per scene | 8 |
 | Frames per episode | 80 |
 | Image aspect | 16:9 |
@@ -17,7 +17,7 @@
 ## Timing model
 
 - Each scene holds its frames evenly, with ~0.6 s cross-fades between them.
-- Scene length = max(60 s, audio length + 1.2 s). If the audio for a scene runs past 58.8 s, the scene and the episode grow; log the change in the episode's `STATUS.md` and `scene_seconds.json`.
+- Scene length = max(66 s, audio length + 1.2 s). If the audio for a scene runs past 64.8 s, the scene and the episode grow; log the change in the episode's `STATUS.md` and `scene_seconds.json`.
 - Scene audio = narration clip, then that scene's character lines in script order, with short gaps.
 
 ## Script standard
@@ -30,7 +30,7 @@
 
 ## Frame rules
 
-- Style: realistic 3D anime, 16:9, natural lighting, bright consistent palette (see [`CHARACTER_BIBLE.md`](CHARACTER_BIBLE.md) for the open style decision).
+- Style: **realistic 3D anime**, 16:9, natural lighting, bright consistent palette. Locked 2026-12-29; the key art is an identity reference only, not a style reference.
 - Every prompt carries the series style reference frame plus the per-character reference for anyone in the frame.
 - No readable text anywhere: phone screens, notification stacks, TV graphics, coffee cups, notebooks, signage and vehicle plates are blank, blurred or angled away.
 - Check every frame at full size, not just on the contact sheet.

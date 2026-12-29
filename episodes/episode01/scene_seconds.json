@@ -1,20 +1,60 @@
 {
   "episode": 1,
   "title": "The Anomaly",
-  "target_total_seconds": 600,
+  "target_total_seconds": 660,
   "frames_per_scene": 8,
   "cross_fade_seconds": 0.6,
   "scenes": [
-    { "scene": 1, "title": "Forty-Seven", "seconds": 60 },
-    { "scene": 2, "title": "Three Plants, One Dead", "seconds": 60 },
-    { "scene": 3, "title": "Everyone Is Looking", "seconds": 60 },
-    { "scene": 4, "title": "The Threshold", "seconds": 60 },
-    { "scene": 5, "title": "Keys", "seconds": 60 },
-    { "scene": 6, "title": "Outside, Backwards", "seconds": 60 },
-    { "scene": 7, "title": "The Robot", "seconds": 60 },
-    { "scene": 8, "title": "Three Locks", "seconds": 60 },
-    { "scene": 9, "title": "Dev", "seconds": 60 },
-    { "scene": 10, "title": "The Peephole", "seconds": 60 }
+    {
+      "scene": 1,
+      "title": "Forty-Seven",
+      "seconds": 66
+    },
+    {
+      "scene": 2,
+      "title": "Three Plants, One Dead",
+      "seconds": 66
+    },
+    {
+      "scene": 3,
+      "title": "Everyone Is Looking",
+      "seconds": 66
+    },
+    {
+      "scene": 4,
+      "title": "The Threshold",
+      "seconds": 66
+    },
+    {
+      "scene": 5,
+      "title": "Keys",
+      "seconds": 66
+    },
+    {
+      "scene": 6,
+      "title": "Outside, Backwards",
+      "seconds": 66
+    },
+    {
+      "scene": 7,
+      "title": "The Robot",
+      "seconds": 66
+    },
+    {
+      "scene": 8,
+      "title": "Three Locks",
+      "seconds": 66
+    },
+    {
+      "scene": 9,
+      "title": "Dev",
+      "seconds": 66
+    },
+    {
+      "scene": 10,
+      "title": "The Peephole",
+      "seconds": 66
+    }
   ],
-  "notes": "Nominal values. Each scene is rebuilt as max(60, audio + 1.2) at build time; update this file with the measured lengths after audio QA."
+  "notes": "660 s cut, locked 2026-12-29. Each scene is rebuilt as max(66, audio + 1.2) at build time; update with measured lengths after audio QA."
 }

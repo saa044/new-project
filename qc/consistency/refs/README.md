@@ -1,12 +1,25 @@
 # Reference frames
 
 ## magnetic_cast_keyart.jpg
-User-supplied key art, 16:9, six leads left to right: Dev Patel, Elena Sterling, Maya Lin, Marcus Vance, Chloe Beaumont, Zoe Miller. Rooftop bar, Johannesburg skyline at night.
+User-supplied key art, 2688×1512, six leads left to right: Dev Patel, Elena Sterling, Maya Lin, Marcus Vance, Chloe Beaumont, Zoe Miller. Rooftop bar, Johannesburg skyline at night.
 
-Use it for **identity** — hair, face shape, wardrobe language, relative heights, jewellery. Do **not** copy its finish: it is stylised 2D anime, and the production guide specifies realistic 3D anime for the series. The locked style decision is tracked in `../../PROJECT_CONTEXT.md`.
+Use it for **identity** — hair, face shape, wardrobe language, relative heights, jewellery. Do **not** copy its finish: it is stylised 2D anime. The user locked **realistic 3D anime** as the series style on 2026-12-29; `style_ref_ep01.jpg` is the finish authority.
 
 ## Per-character references (to be created once the style is locked)
 
-`marcus.png`, `maya.png`, `dev.png`, `elena.png`, `chloe.png`, `zoe.png`, `mrs_vance.png`, `naledi.png`
+All built 2026-12-29 in the locked realistic 3D anime style, generated from the key art plus `keyart_crops/`:
 
-Each must be a single, clean, front-facing frame at 16:9 with no readable text, generated in the locked style and approved before it is used as a reference input.
+| File | Character | Checked |
+|---|---|---|
+| `style_ref_ep01.jpg` | series style frame — Marcus's flat, dawn | 16:9, no text |
+| `marcus.jpg` | Marcus Vance | on-model; scar faintly visible |
+| `maya.jpg` | Maya Lin | on-model (pen in bun, chains, watch) |
+| `dev.jpg` | Dev Patel | on-model (lab coat, lanyard, pen) |
+| `elena.jpg` | Elena Sterling | on-model (bob, waistcoat, beauty mark) |
+| `chloe.jpg` | Chloe Beaumont | on-model (sunglasses in hair, leather) |
+| `zoe.jpg` | Zoe Miller | on-model (round frames, knit slipping off shoulder) |
+| `mrs_vance.jpg` | Mrs. Vance | on-model (rollers, burgundy robe, blank lasagna dish) |
+| `naledi.jpg` | Naledi Mokoena | on-model (mustard tee, denim apron, blank tag) |
+| `_ref_sheet.jpg` | contact sheet of all eight | for quick identity checks |
+
+`keyart_crops/` holds the six head-and-shoulders crops cut from the key art; they are identity inputs for generation only, never used as frames.

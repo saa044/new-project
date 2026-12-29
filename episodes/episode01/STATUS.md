@@ -8,14 +8,14 @@
 |---|---|---|
 | Season outline | Done | [`../../SERIES_PLAN.md`](../../SERIES_PLAN.md) |
 | Episode 1 script draft | **Done — v1 for review** | `DRAFT_ep01_script.md` |
-| Script approved by user | **Not yet** | Blocks everything below |
-| Script stored as `script.txt` | Pending approval | |
+| Script approved by user | **Yes — 2026-12-29** | 660 s cut, realistic 3D anime |
+| Script stored as `script.txt` | **Done** | Timings reset to 66 s scenes |
 | Series character bible | Done | [`../../CHARACTER_BIBLE.md`](../../CHARACTER_BIBLE.md) |
 | Episode character bible | Done (draft) | `CHARACTER_BIBLE.md` |
-| Character reference frames | Blocked | Waiting on the render-style decision |
+| Character reference frames | **Done** | 8 character refs + series style frame in `qc/consistency/refs/` |
 | Voice auditions (Marcus, Naledi, Dev, Mrs. Vance) | **Done** | `voice-00` Marcus, `voice-01` Naledi, `voice-02` Dev, `voice-03` Mrs. Vance |
-| Frame plan (80 frames) | Not started | Written after script approval |
-| Frames generated | — | |
+| Frame plan (80 frames) | **Done** | `FRAME_PLAN.md` |
+| Frames generated | 1 of 80 | Scene 1 frame f01 generated and checked; hit the 10-image-per-turn cap |
 | Contact sheets reviewed | — | |
 | Scene acceptance (10 scenes) | — | |
 | Narration + dialogue audio | — | |
@@ -25,12 +25,12 @@
 
 ## Log
 
+- **2026-12-29** — Script approved. Format reset to the 660 s cut (10 × 66 s). Style locked to realistic 3D anime. Eight character references and the series style frame generated and checked. 80-frame plan written. Scene 1 started.
 - **2026-12-29** — Four Episode 1 voices auditioned and cast: `voice-00` Marcus/narrator, `voice-01` Naledi, `voice-02` Dev, `voice-03` Mrs. Vance. Recorded in `../../VOICE_CAST.md` and `../../DIALOGUE_PLAN.json`.
 - **2026-12-29** — Season outline and cast locked. Workspace scaffolded from the production guide. Episode 1 drafted to the 10-scene / 8-frame / 600 s format. Drive tree created for all ten episodes. Four Episode 1 voices sent to audition. No generation started, per the approval rule.
 
-## Open items for the user
+## Open items
 
-1. Approve or mark up `DRAFT_ep01_script.md`.
-2. Rule on render style (key art 2D vs guide's realistic 3D anime).
-3. Confirm runtime: 600 s or 660 s.
-4. Confirm accent for the cast (South African English or neutral).
+1. Scene 1 is mid-generation: f01 exists, f02–f08 need the next turn (image cap is 10 per turn).
+2. Title card / end card: keep the guide's default, or open straight on the cold open? Not yet decided.
+3. Frame note: in f01 the desk monitor reads as a bright blank screen. Harmless (no text), but the set rule is a dark monitor, so f01 can be regenerated for continuity if preferred.

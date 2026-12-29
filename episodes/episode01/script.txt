@@ -1,15 +1,15 @@
 # EPISODE 1 — "The Anomaly"
 
-**Format:** 10 scenes × 60 s = 600 s · 8 frames per scene (80 frames) · 1280×720, 24 fps
+**Format:** 10 scenes × 66 s = 660 s (11:00) · 8 frames per scene (80 frames) · 1280×720, 24 fps
 **POV / narrator:** Marcus Vance, first person, past tense, dry.
 **Rule:** no readable text in any frame or video. Marcus's phone notifications, the TV broadcast, the coffee shop menu board, the name tag, the lasagna dish and the lock plate are all blank, blurred or angled away. No exception for "small" text.
-**Status:** DRAFT v1 — awaiting the user's explicit approval. No frames, narration or audio exist yet.
+**Status:** APPROVED 2026-12-29 by the user (660 s cut, realistic 3D anime). This is the production script.
 
-**Speaking roles:** MARCUS (narrator voice), NALEDI the barista, DEV (phone, Scene 9), MRS. VANCE (Scene 10). All four are in audition.
+**Cast:** MARCUS `voice-00` (narration and dialogue), NALEDI `voice-01`, DEV `voice-02`, MRS. VANCE `voice-03`.
 
 ---
 
-## Scene 1 — Forty-Seven (00:00–01:00)
+## Scene 1 — Forty-Seven (0:00–1:06)
 
 **NARRATION**
 The storm hit Johannesburg at fourteen minutes past two in the morning, and I slept through all of it. What woke me was my phone walking itself off the nightstand. Forty-seven notifications. I want to be clear that I am a man who gets four notifications a week, and one of them is my mother asking whether I have eaten. I had not installed any of the apps that were so desperate to speak to me. I checked twice. The phone disagreed.
@@ -19,7 +19,7 @@ MARCUS: "No. No, no, no. Who are you people?"
 
 ---
 
-## Scene 2 — Three Plants, One Dead (01:00–02:00)
+## Scene 2 — Three Plants, One Dead (1:06–2:12)
 
 **NARRATION**
 My flat has three plants on the windowsill and I have been meaning to water the same one of them for a month. The television was doing the thing it does at seven in the morning, talking to a room that is not listening. A rare geomagnetic storm, the presenter said, the strongest in forty years, no reason to panic, and the city had apparently slept through the whole light show. I made a mental note to care about that later. My coffee machine had other plans.
@@ -29,7 +29,7 @@ MARCUS: "Okay. Coffee first. Panic after."
 
 ---
 
-## Scene 3 — Everyone Is Looking (02:00–03:00)
+## Scene 3 — Everyone Is Looking (2:12–3:18)
 
 **NARRATION**
 Braamfontein at eight in the morning is normally a hundred people pretending very hard not to look at each other. That day, everybody was looking at me. A woman walking a ridgeback stopped dead in the middle of the pavement, and the dog stopped with her. A car reversed into a bin because the driver could not take her eyes off my face. I assumed I looked ill. In fairness, I did look ill.
@@ -39,7 +39,7 @@ MARCUS: "Morning. Sorry. Morning."
 
 ---
 
-## Scene 4 — The Threshold (03:00–04:00)
+## Scene 4 — The Threshold (3:18–4:24)
 
 **NARRATION**
 The coffee shop on the corner is my one reliable place. Same table, same order, same barista who has never once remembered my name. I got exactly one step inside. A mug hit the tiles and did not survive it. The music kept playing. Everything else stopped. Three tables of women, three separate conversations, all of them finished at the same time, and every single one of them facing me.
@@ -49,7 +49,7 @@ NALEDI: "Sorry — sorry, hi. That was — I'll be with you in one second. Or te
 
 ---
 
-## Scene 5 — Keys (04:00–05:00)
+## Scene 5 — Keys (4:24–5:30)
 
 **NARRATION**
 The woman at the window table stood up. Business suit, expensive watch, a laptop she had been shouting at ninety seconds earlier. She walked over, put her car keys into my hand, closed my fingers around them, and went back to her seat. She did not say one word. Naledi arrived with my flat white and a muffin I had not ordered.
@@ -62,7 +62,7 @@ MARCUS: "I want somebody to explain what is happening."
 
 ---
 
-## Scene 6 — Outside, Backwards (05:00–06:00)
+## Scene 6 — Outside, Backwards (5:30–6:36)
 
 **NARRATION**
 I put the keys back on her table, apologised to a room that had stopped listening to anything else, and left. Outside, a cyclist braked so hard he nearly went over the bars. Two women on the pavement turned toward me at the same moment, like sunflowers realising the sun had changed shifts. My phone started buzzing again in my pocket. Forty-seven was a number I would come to miss.
@@ -72,7 +72,7 @@ MARCUS: "Okay. Okay, that's a pattern."
 
 ---
 
-## Scene 7 — The Robot (06:00–07:00)
+## Scene 7 — The Robot (6:36–7:42)
 
 **NARRATION**
 I took the long way home, past the traffic light that has not worked once in the five years I have lived here. A delivery scooter pulled onto the pavement with the engine running and the rider got off and held her helmet out to me the way another person might hold out a ring. My phone rang. Unknown number. I declined it fourteen times in four minutes, which is not a healthy number of declines, and then I walked into a lamppost.
@@ -82,7 +82,7 @@ MARCUS: "Sorry. Sorry, I'm not — I have to go. I'm so sorry."
 
 ---
 
-## Scene 8 — Three Locks (07:00–08:00)
+## Scene 8 — Three Locks (7:42–8:48)
 
 **NARRATION**
 I have three locks on my front door and a chair I have never once needed to put under the handle. I used all four. Then I stood in front of the mirror and tried to see it. Same face. Same eyebrow scar. Same man who has been told by two separate managers that he is, quote, a lot of listening. I played back a voice note I had recorded that morning, and heard exactly my own voice.
@@ -92,7 +92,7 @@ MARCUS: "Hello? ... No. That is an insane thing to do."
 
 ---
 
-## Scene 9 — Dev (08:00–09:00)
+## Scene 9 — Dev (8:48–9:54)
 
 **NARRATION**
 Dev called back at nine, having seen fourteen missed calls and concluded I was dead in a car. I gave him the facts in order, like a report, because that is the only way he accepts facts. He asked four questions, thought about it for eleven seconds, and delivered his diagnosis.
@@ -106,7 +106,7 @@ DEV: "There are always keys. Get to the lab tomorrow. And Marcus — do not stan
 
 ---
 
-## Scene 10 — The Peephole (09:00–10:00)
+## Scene 10 — The Peephole (9:54–11:00)
 
 **NARRATION**
 At ten past nine, someone knocked. Three, pause, two. My landlord has owned this building for thirty years and has never once knocked like she was nervous. I put my eye to the peephole. Burgundy silk robe. Velcro rollers under a scarf. A lasagna held up like a trophy. Then a key slid into the lock — her key, on her ring — and the door began to open.

@@ -4,7 +4,7 @@
 
 **Tone.** Dry, warm, fast. The comedy comes from Marcus's mortified interior voice and from competent women behaving catastrophically. The drama comes from the fact that none of it is real — and everybody ends up embarrassed.
 
-**Structure.** 10 episodes × 600 s, 10 scenes each. Every episode ends on a hook or a turn. Episodes 1–3 escalate the power, 4–7 complicate it, 8–10 resolve the man.
+**Structure.** 10 episodes × 660 s, 10 scenes of 66 s each. Every episode ends on a hook or a turn. Episodes 1–3 escalate the power, 4–7 complicate it, 8–10 resolve the man.
 
 ## Season arc
 
@@ -74,5 +74,5 @@ The rig fires, the blue hum fades, and five women wake up appalled. Elena is hor
 
 | Ep | Script | Frames | Audio | Video | Drive |
 |---|---|---|---|---|---|
-| 1 | Draft v1 in review | — | — | — | Folder created |
+| 1 | Approved | Building | — | — | Folder created |
 | 2–10 | Outline only | — | — | — | Folders created |

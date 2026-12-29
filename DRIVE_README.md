@@ -27,7 +27,7 @@ Created 2026-12-29. Moving a file keeps its ID, so these links stay valid.
 | Production folder | `1QD_ho-xEwoSo5hwCH3ZjCt1syxPQ5IX7` |
 | Production / Archive | `1eFzu4dgCUqYaPLWMDdnuVbHdaAPDgQIq` |
 | START_HERE.md (root index) | `1PqFrLN_J4cSrCCtRnkEz2bwQCanviepg` |
-| EP01 DRAFT script v1.md | `1nKw1vdu6cejRbGRfvfiMYuHlwvzBNR8h` |
+| EP01 DRAFT script v1.md | `1nKw1vdu6cejRbGRfvfiMYuHlwvzBNR8h` (superseded by the approved 660 s script in the repo) |
 
 ## What goes where
 

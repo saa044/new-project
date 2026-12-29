@@ -1,8 +1,8 @@
 # Magnetic
 
-**Format:** modern-day urban fantasy romantic comedy-drama · 10 episodes × ~10 minutes
+**Format:** modern-day urban fantasy romantic comedy-drama · 10 episodes × 11 minutes
 **Setting:** Johannesburg, South Africa (present day)
-**Status:** development — season outline locked, Episode 1 script in draft review. No frames, narration or audio generated yet.
+**Status:** in production — Episode 1 script approved (660 s cut), cast voiced, character references being built in the locked realistic-3D-anime style.
 
 > After a geomagnetic storm rolls over Johannesburg, an ordinary, socially awkward graphic designer wakes up with an involuntary superpower: pheromonal attraction. Every woman within fifteen feet of him falls hopelessly, temporarily in love. He has to survive the attention, find a cure, and work out what he actually wants — which turns out to be the one person who never felt the pull.
 
@@ -28,7 +28,7 @@ Full descriptions: [`CHARACTER_BIBLE.md`](CHARACTER_BIBLE.md).
 
 | # | Title | Status |
 |---|---|---|
-| 1 | The Anomaly | Script draft v1 — in review |
+| 1 | The Anomaly | Script approved — references and frames in progress |
 | 2 | The Rules of Attraction | Outline only |
 | 3 | Corporate Chaos | Outline only |
 | 4 | The Ex-Factor | Outline only |
@@ -53,7 +53,7 @@ Season detail: [`SERIES_PLAN.md`](SERIES_PLAN.md).
 | [`SERIES_PRODUCTION_GUIDE.md`](SERIES_PRODUCTION_GUIDE.md) | The reusable production system this series follows |
 | [`DRIVE_README.md`](DRIVE_README.md) | Google Drive folder links and file IDs |
 | [`CLEANUP_LOG.md`](CLEANUP_LOG.md) | Every cleanup action, with reason |
-| [`episodes/episode01/DRAFT_ep01_script.md`](episodes/episode01/DRAFT_ep01_script.md) | Episode 1 script, draft for approval |
+| [`episodes/episode01/script.txt`](episodes/episode01/script.txt) | Episode 1 approved script |
 | [`episodes/episode01/STATUS.md`](episodes/episode01/STATUS.md) | Episode 1 running status log |
 
 ## References
@@ -63,7 +63,7 @@ Season detail: [`SERIES_PLAN.md`](SERIES_PLAN.md).
 
 ## Working rules
 
-1. No frames, narration or audio until a script is explicitly approved. "Continue" is not approval.
+1. Nothing is generated until its episode's script is explicitly approved. Episode 1 was approved on 2026-12-29.
 2. No readable text in any frame — screens, notifications, signs, labels and lower-thirds are all blank or blurred.
 3. Adults only. Sensual but non-graphic: charged moments and a final kiss are fine.
 4. One authoritative cast file. Every new speaking role is auditioned before its audio is generated.

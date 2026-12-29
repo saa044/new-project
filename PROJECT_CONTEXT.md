@@ -9,7 +9,7 @@ Season 1 of **Magnetic**: 10 episodes, ~10 minutes each, Johannesburg. Developme
 | Stage | State |
 |---|---|
 | Season outline | Locked (10 episodes, per [`SERIES_PLAN.md`](SERIES_PLAN.md)) |
-| Episode 1 script | Draft v1 written, awaiting user review |
+| Episode 1 script | **Approved** 2026-12-29 — stored as `episodes/episode01/script.txt` |
 | Series character bible | Written |
 | Character reference frames | Not started — blocked on the style decision below |
 | Voice casting | Episode 1 speaking roles cast: `voice-00`–`voice-03` |
@@ -26,7 +26,7 @@ Season 1 of **Magnetic**: 10 episodes, ~10 minutes each, Johannesburg. Developme
 
 ## Open questions for the user
 
-1. **Render style.** The supplied key art is stylised 2D anime; the production guide specifies realistic 3D anime. Which is the season's locked style? Everything downstream depends on this.
-2. **Runtime.** 600 s (10 scenes × 60 s) as standard, or the 660 s cut?
+1. ~~**Render style.**~~ Resolved 2026-12-29: realistic 3D anime. The key art supplies identity only.
+2. ~~**Runtime.**~~ Resolved 2026-12-29: 660 s (10 scenes × 66 s).
 3. ~~**Accent.**~~ Resolved by the auditions: the picked voices are neutral English. Re-cast a role if a South African accent is preferred.
-4. **Title card.** Keep a title card and end card per episode (guide default), or go straight into the cold open?
+3. **Title card.** Keep a title card and end card per episode (guide default), or go straight into the cold open?
