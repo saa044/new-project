@@ -85,6 +85,15 @@ Reference image: `qc/consistency/refs/magnetic_cast_keyart.jpg` (user-supplied k
 - **Wardrobe:** denim apron over mustard tee, sleeves pushed up, a name tag with no legible writing on it.
 - **Note:** in Ep 10 she is the proof that the world is back to normal: flat, bored, and charging him $5.50.
 
+## Mr. Ndlovu — 70s — running random beat
+
+- **Build:** short, wide, entirely unbothered. Grey bucket hat, olive jacket, brown trousers, brown shoes, every appearance. No restyling, ever.
+- **Face:** deep brown skin, big moustache, deep laugh lines, heavy-lidded eyes that have seen it all and rated it two out of ten.
+- **Prop:** something to eat. Pie, boiled egg, crisps, ice cream, biltong, lasagna. He chews slowly.
+- **Function:** he appears at the worst moment of every episode, does nothing, and is never explained. Immune by seniority.
+- **Dialogue:** none until Episode 10, where he gets exactly one word: "Morning." Cast a voice for that line at the time, distinct from all others.
+- **Framing:** always mid-ground or background, never the subject, never lit specially, never commented on by anyone.
+
 ## Background cast rules
 
 - The "affected" women in the crowd are always individual and specific — different ages, body types, dress, and reactions. Never a matching set of models.

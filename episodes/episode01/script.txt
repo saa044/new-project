@@ -2,27 +2,28 @@
 
 **Format:** 10 scenes × 66 s = 660 s (11:00) · 8 frames per scene (80 frames) · 1280×720, 24 fps
 **POV / narrator:** Marcus Vance, first person, past tense, dry.
+**Comedy:** dialogue gag, visual gag and one unexplained random beat per episode (see `../../GAG_BANK.md`). Episode 1's random beat is the man in the bucket hat, who turns up twice and never reacts.
 **Rule:** no readable text in any frame or video. Marcus's phone notifications, the TV broadcast, the coffee shop menu board, the name tag, the lasagna dish and the lock plate are all blank, blurred or angled away. No exception for "small" text.
-**Status:** APPROVED 2026-12-29 by the user (660 s cut, realistic 3D anime). This is the production script.
+**Status:** APPROVED 2026-12-29 (660 s cut, realistic 3D anime). **v2, same day: comedy pass per the user's note — "there must be super funny moments, and they must arrive randomly."** Scene timings unchanged; Scene 1 frames still valid because only the narration text changed.
 
-**Cast:** MARCUS `voice-00` (narration and dialogue), NALEDI `voice-01`, DEV `voice-02`, MRS. VANCE `voice-03`.
+**Cast:** MARCUS `voice-00` (narration and dialogue), NALEDI `voice-01`, DEV `voice-02`, MRS. VANCE `voice-03`. Mr. Ndlovu is silent in this episode.
 
 ---
 
 ## Scene 1 — Forty-Seven (0:00–1:06)
 
 **NARRATION**
-The storm hit Johannesburg at fourteen minutes past two in the morning, and I slept through all of it. What woke me was my phone walking itself off the nightstand. Forty-seven notifications. I want to be clear that I am a man who gets four notifications a week, and one of them is my mother asking whether I have eaten. I had not installed any of the apps that were so desperate to speak to me. I checked twice. The phone disagreed.
+The storm hit Johannesburg at fourteen minutes past two in the morning, and I slept through all of it. What woke me was my phone walking itself off the nightstand. Forty-seven notifications. I am a man who gets four notifications a week, and one of them is my mother asking whether I have eaten. Forty-seven is the number of people who would have to care about me at the same time. I picked the phone up. It had been charging for six hours and was somehow on four percent.
 
 **DIALOGUE**
-MARCUS: "No. No, no, no. Who are you people?"
+MARCUS: "No. No, no, no. Who are you people? I have a data package for emergencies."
 
 ---
 
 ## Scene 2 — Three Plants, One Dead (1:06–2:12)
 
 **NARRATION**
-My flat has three plants on the windowsill and I have been meaning to water the same one of them for a month. The television was doing the thing it does at seven in the morning, talking to a room that is not listening. A rare geomagnetic storm, the presenter said, the strongest in forty years, no reason to panic, and the city had apparently slept through the whole light show. I made a mental note to care about that later. My coffee machine had other plans.
+My flat has three plants and I have been meaning to water the same one of them for a month. The television was doing the thing it does at seven in the morning, talking to a room that was not listening. A rare geomagnetic storm, the presenter said, the strongest in forty years, no reason to panic. Then she interviewed a man in a hard hat who described the sky as very exciting for the plants. I remember thinking that was the strangest sentence I would hear all day. It was fourteen minutes past seven. I had no idea what was coming.
 
 **DIALOGUE**
 MARCUS: "Okay. Coffee first. Panic after."
@@ -32,17 +33,17 @@ MARCUS: "Okay. Coffee first. Panic after."
 ## Scene 3 — Everyone Is Looking (2:12–3:18)
 
 **NARRATION**
-Braamfontein at eight in the morning is normally a hundred people pretending very hard not to look at each other. That day, everybody was looking at me. A woman walking a ridgeback stopped dead in the middle of the pavement, and the dog stopped with her. A car reversed into a bin because the driver could not take her eyes off my face. I assumed I looked ill. In fairness, I did look ill.
+Braamfontein at eight in the morning is normally a hundred people pretending very hard not to look at each other. That day, everybody was looking at me. A woman walking a ridgeback stopped dead in the middle of the pavement, and the dog stopped with her. That dog weighed more than I do. It sat down. It refused to move. She did not look at the dog once. Behind me, a car reversed into a bin because the driver could not take her eyes off my face. I assumed I looked ill. In fairness, I did look ill.
 
 **DIALOGUE**
-MARCUS: "Morning. Sorry. Morning."
+MARCUS: "Morning. Sorry. Morning. Is everyone — is that bin okay?"
 
 ---
 
 ## Scene 4 — The Threshold (3:18–4:24)
 
 **NARRATION**
-The coffee shop on the corner is my one reliable place. Same table, same order, same barista who has never once remembered my name. I got exactly one step inside. A mug hit the tiles and did not survive it. The music kept playing. Everything else stopped. Three tables of women, three separate conversations, all of them finished at the same time, and every single one of them facing me.
+The coffee shop on the corner is my one reliable place. Same table, same order, same barista who has never once remembered my name. I got exactly one step inside. A mug hit the tiles and did not survive it. The music kept playing. Everything else stopped. Three tables of women, three separate conversations, all finished at the same time, and every single one of them facing me. I have never been the most interesting thing in a room. I have rarely been the third most interesting thing in a room. At a wedding once, I was mistaken for the coat rack, and I did not correct anyone.
 
 **DIALOGUE**
 NALEDI: "Sorry — sorry, hi. That was — I'll be with you in one second. Or ten years."
@@ -52,20 +53,21 @@ NALEDI: "Sorry — sorry, hi. That was — I'll be with you in one second. Or te
 ## Scene 5 — Keys (4:24–5:30)
 
 **NARRATION**
-The woman at the window table stood up. Business suit, expensive watch, a laptop she had been shouting at ninety seconds earlier. She walked over, put her car keys into my hand, closed my fingers around them, and went back to her seat. She did not say one word. Naledi arrived with my flat white and a muffin I had not ordered.
+The woman at the window table stood up. Business suit, expensive watch, a laptop she had been shouting at ninety seconds earlier. She walked over, put her car keys into my hand, closed my fingers around them, and went back to her seat. She did not say one word. Behind her, a woman at the till started writing on a receipt and did not stop writing for a very long time. Naledi arrived with my flat white and a muffin I had not ordered.
 
 **DIALOGUE**
 NALEDI: "Your coffee is free. Forever."
 MARCUS: "I'm sorry?"
 NALEDI: "Forever. I made the muffins. Do you want two muffins?"
 MARCUS: "I want somebody to explain what is happening."
+NALEDI: "Three muffins."
 
 ---
 
 ## Scene 6 — Outside, Backwards (5:30–6:36)
 
 **NARRATION**
-I put the keys back on her table, apologised to a room that had stopped listening to anything else, and left. Outside, a cyclist braked so hard he nearly went over the bars. Two women on the pavement turned toward me at the same moment, like sunflowers realising the sun had changed shifts. My phone started buzzing again in my pocket. Forty-seven was a number I would come to miss.
+I put the keys back on her table, apologised to a room that had stopped listening to anything else, and left. Outside, a cyclist braked so hard he nearly went over the bars. Two women on the pavement turned toward me at the same moment, like sunflowers realising the sun had changed shifts. A pigeon landed on the bin, looked directly at me, and flew away. I am aware that is not evidence of anything. It was that kind of morning. My phone started buzzing again. Forty-seven was a number I would come to miss.
 
 **DIALOGUE**
 MARCUS: "Okay. Okay, that's a pattern."
@@ -75,7 +77,7 @@ MARCUS: "Okay. Okay, that's a pattern."
 ## Scene 7 — The Robot (6:36–7:42)
 
 **NARRATION**
-I took the long way home, past the traffic light that has not worked once in the five years I have lived here. A delivery scooter pulled onto the pavement with the engine running and the rider got off and held her helmet out to me the way another person might hold out a ring. My phone rang. Unknown number. I declined it fourteen times in four minutes, which is not a healthy number of declines, and then I walked into a lamppost.
+I took the long way home, past the traffic light that has not worked once in the five years I have lived here. A delivery scooter pulled onto the pavement with the engine running, and the rider got off and held her helmet out to me with both hands, the way another person might hold out a ring. Behind her, an old man in a bucket hat was eating a pie and watching the whole thing with the calm of a man who has seen worse. My phone rang. Unknown number. I declined it fourteen times in four minutes, which is not a healthy number of declines, and then I walked into a lamppost.
 
 **DIALOGUE**
 MARCUS: "Sorry. Sorry, I'm not — I have to go. I'm so sorry."
@@ -85,7 +87,7 @@ MARCUS: "Sorry. Sorry, I'm not — I have to go. I'm so sorry."
 ## Scene 8 — Three Locks (7:42–8:48)
 
 **NARRATION**
-I have three locks on my front door and a chair I have never once needed to put under the handle. I used all four. Then I stood in front of the mirror and tried to see it. Same face. Same eyebrow scar. Same man who has been told by two separate managers that he is, quote, a lot of listening. I played back a voice note I had recorded that morning, and heard exactly my own voice.
+I have three locks on my front door and a chair I have never once needed to put under the handle. I used all four. Then I stood in front of the mirror and tried to see it. Same face. Same eyebrow scar. Same man who has been told by two separate managers that he is, quote, a lot of listening. I snapped my fingers at myself. Nothing happened, which is what I expected, but I had run out of ideas. I apologised to the mirror, which is a sentence I would like to take back. Then I played back a voice note from that morning and heard exactly my own voice.
 
 **DIALOGUE**
 MARCUS: "Hello? ... No. That is an insane thing to do."
@@ -102,17 +104,19 @@ DEV: "Okay. First: you are not handsome. I have seen your school photos."
 MARCUS: "Dev."
 DEV: "Second: that is not how pheromones work, which is the only interesting thing about it. Third: do not touch anyone. Fourth: do not touch the keys."
 MARCUS: "What keys?"
-DEV: "There are always keys. Get to the lab tomorrow. And Marcus — do not stand near my assistant."
+DEV: "There are always keys. Also I have already named the paper."
+MARCUS: "You have already — Dev, I have been like this for six hours."
+DEV: "Pheromonal anomaly in the urban male: a case study of one. I am the co-author. Get to the lab tomorrow. And Marcus — do not stand near my assistant."
 
 ---
 
 ## Scene 10 — The Peephole (9:54–11:00)
 
 **NARRATION**
-At ten past nine, someone knocked. Three, pause, two. My landlord has owned this building for thirty years and has never once knocked like she was nervous. I put my eye to the peephole. Burgundy silk robe. Velcro rollers under a scarf. A lasagna held up like a trophy. Then a key slid into the lock — her key, on her ring — and the door began to open.
+At ten past nine, someone knocked. Three, pause, two. My landlord has owned this building for thirty years and has never once knocked like she was nervous. I put my eye to the peephole. Burgundy silk robe. Velcro rollers under a scarf. A lasagna held up like a trophy. And behind her, in the corridor, the man in the bucket hat, eating a second pie. Then a key slid into the lock — her key, on her ring — and the door began to open.
 
 **DIALOGUE**
-MRS. VANCE: "Marcus. Sweetheart. I made you a lasagna. I am not leaving this floor until you have had a slice."
+MRS. VANCE: "Marcus. Sweetheart. I made you a lasagna. I am not leaving this floor until you have had a slice. There is also a side salad, but I am not proud of it."
 
 ---
 
@@ -120,12 +124,12 @@ MRS. VANCE: "Marcus. Sweetheart. I made you a lasagna. I am not leaving this flo
 
 | Role | Scenes | Voice |
 |---|---|---|
-| MARCUS | 1–10 (narration), 1, 3, 5, 6, 7, 8, 9 | narrator voice — see `VOICE_CAST.md` |
-| NALEDI | 4, 5 | own voice |
-| DEV | 9 | own voice |
-| MRS. VANCE | 10 | own voice |
+| MARCUS | 1–10 (narration), 1, 3, 5, 6, 7, 8, 9 | `voice-00` |
+| NALEDI | 4, 5 | `voice-01` |
+| DEV | 9 | `voice-02` |
+| MRS. VANCE | 10 | `voice-03` |
 
-No other character speaks in Episode 1. Background women react physically, never verbally.
+Mr. Ndlovu does not speak. He is not cast until Episode 10, where he gets one word.
 
 ## Continuity notes for the frame plan
 
@@ -134,3 +138,4 @@ No other character speaks in Episode 1. Background women react physically, never
 - Marcus's eyebrow scar sits on his **left** brow and must be visible in Scenes 1, 8 and 10.
 - Naledi's name tag is a plain rectangle with no legible marking.
 - The street outside the flat must match Scene 3 and Scene 7: one bin, one lamppost, one dead traffic light.
+- Mr. Ndlovu wears the same grey bucket hat, olive jacket and brown trousers in every appearance. Do not restyle him.

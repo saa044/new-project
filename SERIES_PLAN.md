@@ -6,6 +6,23 @@
 
 **Structure.** 10 episodes × 660 s, 10 scenes of 66 s each. Every episode ends on a hook or a turn. Episodes 1–3 escalate the power, 4–7 complicate it, 8–10 resolve the man.
 
+## Comedy engine
+
+Per the user's note: super funny moments, arriving randomly. The full rules, the running gag and the open gag bank live in [`GAG_BANK.md`](GAG_BANK.md). Each episode carries a dialogue gag, a visual gag and one unexplained random beat, unevenly placed — sometimes two in forty seconds, sometimes one in the middle of a sincere scene. No scene is allowed to run without a laugh.
+
+| Ep | Dialogue gag | Visual gag | Random beat |
+|---|---|---|---|
+| 1 | "Three muffins." Naledi escalating while Marcus asks for an explanation | The ridgeback sitting down and refusing to move while its owner stares at Marcus | The man in the bucket hat, with a pie, twice |
+| 2 | Dev has already named the paper and made himself co-author | A muffin on a velvet cushion beside a lab bench of instruments | Mr. Ndlovu eating a boiled egg at a bus stop outside the lab |
+| 3 | Elena scheduling a "mandatory romance sync" in a level voice | A glass meeting room where an entire romance is being planned on a whiteboard of diagrams | 200 roses delivered to the wrong floor |
+| 4 | "You're not a celebrity. You're a weather event." | Marcus in a full trench coat in 28-degree heat, visibly steaming | A flash-mob proposal twenty metres away that the crowd watches instead of him |
+| 5 | The council debating his favourite colour while he hides in the bathroom | A woman who brought her own folding chair to the intervention | Every phone in the flat ringing at once; nobody answers |
+| 6 | "That is not a cure. That is a bigger problem." | A single muffin, now with its own small glass case | The lab's microwave running by itself, unattended, for the whole scene |
+| 7 | An influencer asking for a collab mid-crisis | Twenty women walking down the CBD in step behind him | A brass band rounding the corner mid-chase |
+| 8 | Dev reading out his own romantic-tension telemetry | A cabin whose previous owner left a stuffed owl watching the bed | An ostrich on the Magaliesberg road at midnight |
+| 9 | Elena attempting to acquire the grounding rig as an asset | The lasagna arriving by drone, still warm, during the showdown | Two men carrying a sofa past the porch in the dark |
+| 10 | "That'll be $5.50." — Naledi, flat, cured | Twenty women waking up and sprinting for their cars | Mr. Ndlovu: "Morning." His only line in the season |
+
 ## Season arc
 
 1. **The gift looks like a gift** (Eps 1–3): attention arrives, and it is briefly, horribly flattering.

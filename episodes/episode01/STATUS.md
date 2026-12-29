@@ -9,7 +9,7 @@
 | Season outline | Done | [`../../SERIES_PLAN.md`](../../SERIES_PLAN.md) |
 | Episode 1 script draft | **Done — v1 for review** | `DRAFT_ep01_script.md` |
 | Script approved by user | **Yes — 2026-12-29** | 660 s cut, realistic 3D anime |
-| Script stored as `script.txt` | **Done** | Timings reset to 66 s scenes |
+| Script stored as `script.txt` | **Done** | v2 comedy pass applied 2026-12-29; same timings |
 | Series character bible | Done | [`../../CHARACTER_BIBLE.md`](../../CHARACTER_BIBLE.md) |
 | Episode character bible | Done (draft) | `CHARACTER_BIBLE.md` |
 | Character reference frames | **Done** | 8 character refs + series style frame in `qc/consistency/refs/` |
@@ -25,6 +25,7 @@
 
 ## Log
 
+- **2026-12-29** — Comedy pass (v2) per the user: gag-bank engine written, Mr. Ndlovu added as the running random beat, Episode 1 rewritten with stronger laughs and a "three muffins" button. Frame plan updated for the new visual gags. Scene 1's frames remain valid — only its narration text changed.
 - **2026-12-29** — Scene 1 frames generated. Three (f03, f05, f08) were regenerated against f01 as the set reference after the first pass flipped the flat's layout — bed on the wall, desk with dark monitor, three plants on the right sill. Contact sheet reviewed; acceptance still pending.
 - **2026-12-29** — Script approved. Format reset to the 660 s cut (10 × 66 s). Style locked to realistic 3D anime. Eight character references and the series style frame generated and checked. 80-frame plan written. Scene 1 started.
 - **2026-12-29** — Four Episode 1 voices auditioned and cast: `voice-00` Marcus/narrator, `voice-01` Naledi, `voice-02` Dev, `voice-03` Mrs. Vance. Recorded in `../../VOICE_CAST.md` and `../../DIALOGUE_PLAN.json`.
