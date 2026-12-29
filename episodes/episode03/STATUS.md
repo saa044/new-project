@@ -25,8 +25,8 @@
 | Scene 4 — The Promotion | **8/8 accepted** | f26 reshot (door read as a dance kick) |
 | Scene 5 — The Glass Room | **8/8 accepted** | f34 reshot so the marker belongs to the same hand as f35 |
 | Scene 6 — The Client | **8/8 accepted** | f43/f44 retouched blank |
-| Scene 7 — The Asset | f49 ✅, f50 ✅, f51 ✅; f52 ✗ | f52's face drifts off-model |
-| Scene 8 — Two Hundred Roses | f57 ✅ | reshoot fixed the repeated faces |
+| Scene 7 — The Asset | f49–f56 shot; f52 pending one retouch | f52's over-shoulder figure is in a suit, not the hoodie |
+| Scene 8 — Two Hundred Roses | f57 ✅, f59 ✅; f58 and f60 need a style pass | both drifted flatter than the rest of the episode |
 | Scene 9 — The Terms | f69 ✅ | |
 | Scene 10 — The Battlefield | — | |
 
@@ -68,6 +68,15 @@
 - **2026-12-29 — Scene 7 opened.** f49 (Elena at the window, back to camera, Marcus's hood soft in the foreground) and f51 (her mid-turn) accepted. Two catches:
   - **f50 rejected first time** — the reflection in the windowpane came back with a complete, sharply featured face looking out, which read as a second woman standing outside on the glass. Reshot with the reflection specified as a featureless dark shape. It now reads as what it is.
   - **f52 rejected** — the extreme close-up of Elena is a visibly different face from f51 and f41: heavier liner, larger eyes, more stylised. The beauty mark moved. Chained close-ups are the weakest link in this pipeline, because at that scale there is nothing else in the frame for the eye to read.
+
+- **2026-12-29 — Scene 7 shot.** f53 (Marcus at the dark monitor with his own dim reflection), f54 (the blank brass plate), f55 (her rings on the window frame) and f56 (the dusk wide, two figures a room apart) all accepted first time.
+- **f52 took three attempts, and the lesson is about the shot, not the prompt.**
+  1. Extreme close-up: came back a different woman — heavier liner, bigger eyes, beauty mark moved.
+  2. Same framing with the character sheet as the *primary* reference: still glossy, still a slightly different face.
+  3. Framing changed to a backlit profile with the face mostly in shadow — accepted, because there is no longer a face close enough to contradict the rest of the scene.
+  Extreme close-ups of a recurring character are close to unwinnable in this pipeline. Either shoot them in silhouette/shadow, or don't shoot them.
+- **f52's open defect:** the over-the-shoulder foreground figure came back as a man in a suit with a white collar, not Marcus's black hoodie. Needs a retouch that swaps the jacket for a hood, or the frame is wrong about who is watching.
+- **2026-12-29 — Scene 8 started (f57–f60).** f57 (reception) and f59 (the man with the rose behind his ear, doing paperwork with total private satisfaction) accepted. **f58 and f60 drifted** — the finance floor and the stairwell both came back flatter and more cartoonish than the rest of the episode, because "flat fluorescent light" plus a wide comic beat reads as illustration. They need a restyle pass with the prohibition clause before the scene is signed off.
 
 ## Sync discipline applied
 
