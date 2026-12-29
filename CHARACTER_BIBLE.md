@@ -21,6 +21,8 @@ Reference image: `qc/consistency/refs/magnetic_cast_keyart.jpg` (user-supplied k
 - **Ep 3 disguise:** black surgical mask, oversized black hoodie with the hood up, dark sunglasses. Reads as a man about to rob a pharmacy.
 - **Ep 7:** same hoodie, now genuinely filthy from a week of hiding, plus a cap.
 - **Distinguishing:** a small scar on his left eyebrow. Do not remove it — it is the fastest identity check across episodes.
+- **Surname (canon, see `CONTINUITY.md`):** Vance. Not related to his landlady Mrs. Vance, a coincidence acknowledged once, flatly, in Episode 5.
+- **Employment (canon):** a freelancer on a rolling monthly contract, seated full-time at the Rosebank agency. Permanent desk, no permanent title. Says "freelance" when bitter, "the agency" when polite.
 - **Body language:** hands in pockets, shoulders in, apologising with his posture. Under pressure he goes very still.
 
 ## Maya Lin — 28 — co-lead
@@ -30,6 +32,7 @@ Reference image: `qc/consistency/refs/magnetic_cast_keyart.jpg` (user-supplied k
 - **Face:** fair-to-light olive skin, sharp dark eyes, straight brows, a mouth that is always one second from a verdict. No makeup.
 - **Wardrobe:** olive utility vest over a black crop top (key art), black jeans, boots; a long grey trench coat for Ep 4; a heavy parka for the cabin. Silver rings, a thin chain, a chunky sports watch.
 - **Distinguishing:** the pen in the bun, the tote, a small burn scar on her right forearm from a childhood experiment.
+- **Immunity (canon, see `CONTINUITY.md`):** Maya is anosmic — she lost her sense of smell at nine in the same childhood experiment that left the burn scar. The field works through the olfactory channel, so she cannot receive it. She is not strong-willed or supernatural; she simply cannot smell him. Plant the scar as a throwaway in Episode 4 before the immunity is explained.
 - **Body language:** squared shoulders, direct eye contact, occupies space without asking. The only character who never leans toward Marcus.
 
 ## Dev Patel — 29 — series regular
@@ -75,7 +78,13 @@ Reference image: `qc/consistency/refs/magnetic_cast_keyart.jpg` (user-supplied k
 - **Face:** strong features, arched brows drawn on with confidence, deep red lip.
 - **Wardrobe (Ep 1):** deep burgundy silk robe, tied with intent; gold hoop earrings; fluffy slippers she denies owning.
 - **Prop:** a lasagna in a white ceramic dish, held like a sceptre. No text or pattern on the dish.
+- **Surname (canon):** shared with Marcus by coincidence only. She has owned the building for thirty years and has been his landlady for four. Her Episode 5 answer: "We're not related. I checked. Twice."
+- **Council role (canon):** convenor of the Harem Council and provider of its venue — the venue is Marcus's flat, because she owns the building.
 - **Body language:** knocks in rhythm and does not stop.
+
+## The Harem Council — fixed roster of five (Ep 5 → Ep 10)
+
+Elena Sterling (chair, runs it as a merger) · Chloe Beaumont (funder) · Zoe Miller (secretary, takes the minutes, which become evidence in Ep 9) · Naledi Mokoena (catering, muffins escalating) · Mrs. Vance (convenor, provides the venue). Nobody joins, leaves or is replaced. Five cars and five excuses in the finale, all of them present since Episode 5.
 
 ## Naledi Mokoena — 24 — barista (Ep 1, callback Ep 10)
 

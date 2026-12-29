@@ -1,5 +1,7 @@
 # Magnetic — Season 1 plan
 
+**Continuity:** the four open inconsistencies (the Vance surname, freelance vs agency, council membership, Maya's immunity) are ruled on in [`CONTINUITY.md`](CONTINUITY.md) and written into the character bible.
+
 **Logline.** After a geomagnetic storm rolls over Johannesburg, a socially awkward graphic designer wakes up with an involuntary superpower: everyone within fifteen feet of him falls helplessly, temporarily in love. He has ten weeks to break the curse before his career, his friendships and his sanity collapse under the weight of too much attention.
 
 **Tone.** Dry, warm, fast. The comedy comes from Marcus's mortified interior voice and from competent women behaving catastrophically. The drama comes from the fact that none of it is real — and everybody ends up embarrassed.
