@@ -3,6 +3,10 @@
 **Runtime target:** 660 s · 10 scenes × 66 s · 80 frames · 1280×720, 24 fps.
 **Script:** APPROVED 2026-12-29 (`script.txt`). Voice budget checked before approval: 624 s estimated (95%), no scene under 55 s.
 
+## Sign-off
+
+**Accepted by the user 2026-12-29:** "1 and 2 is good, some in between images are out of sync, but not worth doing them over." Episode 2 is approved as delivered; the in-between sync drift is accepted rather than reshot. The wordless image card at the open and the absent end card were approved with the episode.
+
 ## Progress
 
 | Stage | State |

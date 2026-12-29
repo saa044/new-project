@@ -23,6 +23,12 @@
 | Final build | Awaiting sign-off on draft v3 |
 | Uploaded to Drive | Draft uploaded to the Episode 01 folder |
 
+## Sign-off
+
+**Accepted by the user 2026-12-29:** "1 and 2 is good, some in between images are out of sync, but not worth doing them over." Episodes 1 and 2 are approved as delivered, with the in-between sync drift accepted rather than reshot.
+
+The drift note is recorded as a production lesson, not an episode defect: see `SERIES_PRODUCTION_GUIDE.md` section 5 (still-to-still sync) and the per-scene sync register now required in each episode's `FRAME_PLAN.md`.
+
 ## Log
 
 - **2026-12-29** — Draft build assembled with `build_episode01.py`: 10 scene segments of exactly 66.00 s each (8 stills, alternating 6% zoom, 0.6 s cross-fades), concatenated to 660.00 s, underscore synthesised by `compose_music.py` (original, 660 s, mean −27 dB) and ducked under speech with a sidechain compressor. Final mix normalised to a mean of −26.0 dB, peak −7.2 dB. Output verified with ffprobe: 1280x720, 24 fps, H.264 High, AAC 48 kHz stereo at 193 kb/s. Draft uploaded to Drive as `magnetic_ep01_draft_v1.mp4` (`1l_c_VC5eStLoraUTtG-6GrhKPdag5oa_`). Renders are gitignored — they live in Drive.

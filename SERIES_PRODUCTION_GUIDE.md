@@ -47,7 +47,7 @@ Keep scene timing in `scene_seconds.json` per episode. Each scene holds its fram
 ## 4. Review and acceptance process
 
 1. Generate the frames for one scene (8 frames).
-2. Build a contact sheet (`qc/epN_sceneNN_sheet.jpg`) and view it.
+2. Build a contact sheet (`qc/epN_sceneNN_sheet.jpg`) and view it. Scan it as a flipbook first, left to right, looking only for sync drift between adjacent frames (section 5) — geography, wardrobe state, props, light. Judge the frames themselves afterwards; the drift is invisible frame by frame.
 3. Read any frame that is flagged at full size.
 4. Fix flagged frames, then re-check the changed frames at full size.
 5. Get the user's acceptance for the scene and record it in `STATUS.md`.
@@ -56,7 +56,32 @@ Keep scene timing in `scene_seconds.json` per episode. Each scene holds its fram
 
 Track what is done in each episode's `STATUS.md`: scripts, frame status by scene, fixes, acceptance, audio checks, build and upload.
 
-## 5. Voice casting
+## 5. Still-to-still sync
+
+The format holds each still for about 8.85 s and zooms 1.0→1.06, so the audience reads eight independently generated images as one continuous minute. Any variable a viewer tracks across a scene therefore has to stay put unless the script moves it. This is the format's dominant defect class: **six of the seven defects accepted in Episodes 1 and 2 were continuity drift, not rendering failures.** The user's note on the first two episodes — "some in-between images are out of sync, but not worth doing them over" — is this, and it is worth designing against rather than fixing after.
+
+**The eight things that drift, in order of how visible they are:**
+
+1. **Geography.** He is at the desk in one frame and at the window in the next, with no path between them. The most jarring, because the room is the one thing the eye is anchoring on.
+2. **Body position and eyeline.** Who is facing whom, and who is looking at whom, flips between adjacent frames.
+3. **Wardrobe state.** Hood up, hood down, jacket on, sleeves rolled — within one scene.
+4. **Props.** The cup changes hand, the phone vanishes, the folder appears, the roses are a different number.
+5. **Light direction and time of day.** Each prompt says "warm light" and the sun comes from a different compass point in each frame.
+6. **Surface state.** Monitor on or off, whiteboard empty or complete, bed made or unmade.
+7. **Hair and face.** Fringe, glasses on or off, stubble length, which brow carries the scar.
+8. **Extras.** The same three background figures teleport or change clothes.
+
+**Rules that stop it:**
+
+- **Shoot a scene as a chain, not a batch.** Generate the master, then pass the master as a reference to the next frame, then that frame to the one after it. Parallel batches are the cause: eight prompts written from the same script paragraph each invent their own room. Slower, and the only thing that reliably holds position and props.
+- **Write each prompt as a delta from the previous frame, not a fresh description.** Say what changed and what must not: "same desk, same window behind camera-left, cup now in his left hand."
+- **One room, one horizon, per scene.** Keep the camera inside a 90° arc of the master, and repeat the standing positions verbatim in every prompt of the scene ("he is at the desk; the door is behind him; the window is camera-left").
+- **A light compass and a props register per scene.** Both go in the frame plan before any generation: where the light comes from, and every prop in play with its position. A prop moves only when the script moves it.
+- **Check the sheet like a flipbook before judging any frame.** Place the eight frames side by side and scan for teleports first. The contact sheet is the only place this error is visible — each frame is convincing on its own, which is exactly why it survives full-size review.
+- **Design beats that do not need to be continuous.** Two stills cannot show continuous action, so write the scene so nothing has to cross the frame: hold on the *reaction* rather than the movement, and if a character must move, cut to a wide and establish a new master afterwards. Half of the sync errors seen so far were shot lists asking a still to depict motion.
+- **Accept and record the residue.** With eight stills a scene, some drift is inherent. When it is small and the frame is otherwise right, log it in the episode's `STATUS.md` under accepted-not-fixed rather than reshoot — but only for drift the audience will read as a beat, never for a costume change or a teleport.
+
+## 6. Voice casting
 
 - The narrator keeps one fixed voice ID across the whole series.
 - The point-of-view character usually uses the narrator's voice for their own dialogue, unless the series changes point of view for a particular episode. If it does, record that change in the cast record.
@@ -69,7 +94,7 @@ Track what is done in each episode's `STATUS.md`: scripts, frame status by scene
   - Lead female: `voice-01`.
   - Supporting roles were assigned `voice-02` to `voice-09`, `voice-11`, `voice-12` and `voice-13` as they were introduced. See `VOICE_CAST.md`.
 
-## 6. Build pipeline
+## 7. Build pipeline
 
 - **Narration:** one speech call per scene for narration-only text, plus one call per quoted line for each character. Narration clips use the narrator's voice with all quoted speech removed.
 - **Scene audio:** each scene is its narration clip followed by that scene's character lines in script order, with short gaps. Scene length is the larger of the target scene length and the audio length plus about 1.2 s.
@@ -80,7 +105,7 @@ Track what is done in each episode's `STATUS.md`: scripts, frame status by scene
 - **Verification:** check the output with ffprobe (duration, resolution, codec) and volumedetect (mean and peak levels). Typical targets were mean around −25 to −28 dB and peak below 0 dB.
 - **Audio QA:** measure narration and dialogue clip lengths. Confirm that clips with the same text are not identical. Check distinct voices for distinct characters.
 
-## 7. Google Drive organisation
+## 8. Google Drive organisation
 
 - Project root folder for the series, with one subfolder per episode, named `Episode NN - Title`.
 - Each episode folder contains: the final MP4, the sources ZIP (frames and scripts), and the cast/status notes.
@@ -90,7 +115,7 @@ Track what is done in each episode's `STATUS.md`: scripts, frame status by scene
 - **Replacing a file:** replace the file under the same ID only when the user approves the re-render.
 - Keep the current finals and sources in every episode folder.
 
-## 8. Workspace layout
+## 9. Workspace layout
 
 ```
 <series-root>/
@@ -120,14 +145,14 @@ Track what is done in each episode's `STATUS.md`: scripts, frame status by scene
     <final>.mp4              approved final video
 ```
 
-## 9. Workspace cleanup rules
+## 10. Workspace cleanup rules
 
 - Remove only regenerable intermediates (caches, scene segments that the build script regenerates), verified byte-identical duplicates, and superseded drafts or versions.
 - Keep all finals, approved sources, scripts, accepted frames and the user's templates.
 - Log every removal in `CLEANUP_LOG.md`: what was removed, why, and how it was verified.
 - Do not clean up without user request.
 
-## 10. Lessons learned
+## 11. Lessons learned
 
 - Confirm the frame count and runtime before building. Early episodes changed format several times (2 to 4 to 8 frames per scene; 11 to 10 minutes), so each format change needs a written standard.
 - Check frames at full size for unreadable text and style drift. Contact sheets alone miss blank or garbled labels.
@@ -135,10 +160,11 @@ Track what is done in each episode's `STATUS.md`: scripts, frame status by scene
 - When a frame is regenerated, rebuild its contact sheet. Stale sheets caused confusion.
 - Keep a single authoritative cast file. The cast was updated mid-series, and the status notes were the only way to find which voice was used where.
 - Log all fixes and acceptance in `STATUS.md` as they happen, not at the end.
+- Generate each scene as a reference chain, not a parallel batch. In Episodes 1 and 2 nearly every defect that survived to the draft was a still that disagreed with its neighbour about where someone was standing or what they were holding, and the cause was eight prompts written in parallel from one script paragraph. See section 5.
 - Long generation batches can fail on individual frames. Retry the failed frame and verify it, rather than rebuilding the whole batch.
 - Drive listings are truncated for large folders. Use per-folder queries (by parent folder ID) when checking contents.
 
-## 11. Checklist for a new series
+## 12. Checklist for a new series
 
 1. Agree the format: episode count, runtime, scenes per episode, frames per scene, resolution and frame rate.
 2. Write the season outline. Keep it as an outline until each episode's script is drafted.

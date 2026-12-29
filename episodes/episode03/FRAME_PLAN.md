@@ -6,6 +6,10 @@
 
 **Numbering:** per-scene, `ep03_scNN_f01.jpg`–`f08.jpg`, the same as Episode 2. (Episode 1 runs one global f01–f80 across the episode, which is why a naive per-scene check reports it as mostly missing. From Episode 2 on, per-scene.) Frames must be normalised to 1280×720 immediately after generation — five reshot Episode 1 frames missed that pass and sat at 1365×768 for weeks. See `qc/QC_REPORT.md`.
 
+**Sync discipline:** this episode is shot as **chains, not batches** — within a scene each frame is generated with the previous frame as reference, and each prompt is written as a delta from it. The user's note on Episodes 1 and 2 was that some in-between frames read as out of sync; the cause is eight prompts per scene written in parallel from one paragraph, so Episode 3 does not do that. See `SERIES_PRODUCTION_GUIDE.md` section 5.
+
+**Per-scene sync register (fill in before generating that scene):** standing positions, light compass, and every prop in play with its position. Nothing moves between frames unless the beat moves it.
+
 **Reference discipline:** every prompt carries `qc/consistency/refs/style_ref_ep01.jpg` plus the per-character reference. Set masters are passed as layout authority so rooms do not reinvent themselves.
 
 **Set masters — shoot these before anything else in their set:**
@@ -172,5 +176,5 @@ The random beat. Wide, bright, and played completely straight.
 ## Shot order
 
 1. Masters first: f01 (lift), f09 (floor), f25 (office), f33 (glass room), f41 (boardroom), f57 (reception), plus f69 (corner office) — seven frames, one batch.
-2. Then per scene, in order, 8 frames at a time, contact sheet, full-size check, fix, then log acceptance.
+2. Then per scene, in order: fill in that scene's sync register, generate f01, then chain f02→f08 off their predecessors. Contact sheet, flipbook scan for drift, full-size check, fix, then log acceptance.
 3. Text-hazard frames reviewed at full size individually even when their sheet passes: f07, f18, f29, f34, f43, f54, f61, f67, f76.
