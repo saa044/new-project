@@ -11,13 +11,13 @@
 | Voice budget check | **Passed** — `check_script_budget.py` |
 | Casting | Zoe added as `voice-05` |
 | Narration | **10/10 recorded** (468.6 s) |
-| Dialogue | **20/46 recorded** — scenes 1–4 complete, scene 5 three-quarters (46.6 s) |
+| Dialogue | **20/46 recorded** — scenes 1–4 complete, scene 5 three-quarters (54.3 s) |
 | Frames | Not started |
 | Build | Not started |
 
 ## Log
 
-- **2026-12-29** — Dialogue pass 2: scene 3 closed, scene 4 complete (the six-line muffin exchange, which is the visual gag's whole script), scene 5 up to Zoe's "and the other thing?". 20/46 clips, 46.6 s.
+- **2026-12-29** — Dialogue pass 2: scene 3 closed, scene 4 complete (the six-line muffin exchange, which is the visual gag's whole script), scene 5 up to Zoe's "and the other thing?". 20/46 clips, 54.3 s.
 
 - **2026-12-29** — Dialogue pass 1: scene 1 complete (six-line Dev/Marcus exchange), scene 2's single line, and the first three lines of scene 3 including Zoe's clipboard proposal (6.2 s, the longest single line so far). 26.9 s across ten clips. Measured pace is running nearer 2.2 words/s for dialogue than the 3.1 used for narration, because each clip carries its own lead-in — the projected episode voice share is therefore 92–95%, not 88%, and may need a small tempo fit on the densest scenes.
 
