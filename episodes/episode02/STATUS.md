@@ -12,12 +12,17 @@
 | Casting | Zoe added as `voice-05` |
 | Narration | **10/10 recorded** (468.6 s) |
 | Dialogue | **46/46 recorded** (123.6 s) |
-| Frames | **32/80** — Scenes 1–4 complete |
+| Frames | **40/80** — Scenes 1–5 complete |
 | Scene audio | **Built** — 660.00 s, every scene on its exact slot |
 | Silence check | **Passed** — 90% voice, longest silence 2.83 s |
 | Build | Awaiting frames |
 
 ## Log
+
+- **2026-12-29** — **Scene 5 complete** (40/80), sheet at `qc/ep02_scene05_sheet.jpg`. Every frame built against the lab master; the corridor beyond matches the Scene 3 lobby.
+  - No rejects. `f37` carries the sleeve-over-knuckles gesture exactly as the bible specifies — this is the plant that pays off in Episode 6 when Zoe sabotages the grounding rig, so it had to be legible rather than decorative.
+  - `f34` is the closest work in the episode: the horror has to sit inside politeness. She is not a joke here; the situation is.
+  - `f40` stages the three of them far apart in a room that is visibly too big for the scene. That separation is the drama: the only person she cannot reach is the one she is standing in the same room with.
 
 - **2026-12-29** — **Scene 4 complete** (32/80), sheet at `qc/ep02_scene04_sheet.jpg`. **The lab master is shot and locked** (`f25`): four benches, one window, shelf wall, blank whiteboard, kettle, speckled floor, no figures. Every frame in this room from Episode 6 onwards references it.
   - **Rejected and reshot:** `f27`, the CRT insert, came back with a small brand-style marking printed on the bezel. Small enough to argue about, which is exactly why the rule says no exception for small text. Reshot with a plain casing; the screen is one flat white trace and nothing else.

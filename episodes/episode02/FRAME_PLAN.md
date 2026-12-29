@@ -75,3 +75,20 @@ Corridor and lift lobby on the lab floor. Cold fluorescent palette, speckled vin
 | f30 | Dev leaning in, adjusting an electrode, clicker pen in hand | |
 | f31 | Wide from the window: Marcus small on the stool, Dev at the monitor | Only two figures — the room dominates |
 | f32 | Tight close: eyes shut, jaw set, thinking about nothing | |
+
+---
+
+## Scene 5 — Outside the Radius (4:24–5:30)
+
+All frames reference the lab master `ep02_sc04_f25`; the corridor beyond is the Scene 3 lobby.
+
+| Frame | Shot | Notes |
+|---|---|---|
+| f33 | From inside the lab, through the wired glass door: Zoe and Dev in the corridor, the moment the effect stops | Mesh crosses the image |
+| f34 | Close on Zoe: dawning horror held inside politeness | The scene's emotional centre |
+| f35 | Close insert: her hands held up, checking they are still hers | |
+| f36 | Over her shoulder through the glass: Marcus small and lit inside the lab, waiting | |
+| f37 | Zoe behind the bench, not sitting, right sleeve pulled down over her knuckles | **The plant for Episode 6** |
+| f38 | Three-quarter from behind at the sink, washing glassware that is already clean | |
+| f39 | Dev watching her, clipboard to his chest, eyebrows up | He is delighted and will not say so |
+| f40 | Wide: the three of them far apart in a room too big for the scene | |
