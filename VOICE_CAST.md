@@ -2,7 +2,7 @@
 
 Authoritative record. One fixed narrator voice for the whole series; every other speaking role gets its own distinct ID. A role is cast by audition (two candidates, user picks) before any of its audio is generated.
 
-Status: all Episode 1 roles, Zoe (Ep 2), Elena and Chloe (Ep 3) are cast. Still uncast: Maya Lin (from Ep 4), Mr. Ndlovu (silent until Ep 10) and the radio presenter.
+Status: every speaking role through Episode 3 is cast — Marcus, Naledi, Dev, Mrs. Vance, Zoe, Elena, Chloe, Ruan, Mr. Ndlovu. Still uncast: Maya Lin (from Ep 4) and the radio presenter.
 
 | Role | Character | Type | Voice ID | Status |
 |---|---|---|---|---|
@@ -13,7 +13,9 @@ Status: all Episode 1 roles, Zoe (Ep 2), Elena and Chloe (Ep 3) are cast. Still 
 | Lead female | Maya Lin | Series (from Ep 4) | *not cast* | Not yet auditioned |
 | Supporting | Elena Sterling | Series (from Ep 3) | `voice-06` | **Cast** 2026-12-29 — audition text = Ep 3 Scene 3–4 promotion lines |
 | Supporting | Chloe Beaumont | Series (from Ep 3) | `voice-07` | **Cast** 2026-12-29 — audition text = Ep 3 Scene 6 boardroom lines |
-| Supporting | Zoe Miller | Series (from Ep 2) | *not cast* | Not yet auditioned |
+| Supporting | Zoe Miller | Series (from Ep 2) | `voice-05` | **Cast** 2026-12-29 |
+| Minor | Ruan (senior designer) | Ep 3 | `voice-08` | **Cast** 2026-12-29 — audition text = Ep 3 Scene 2 pillar apology |
+| Minor | Mr. Ndlovu (bucket hat) | Ep 3, Ep 10 | `voice-09` | **Cast** 2026-12-29 — two "Mm"s in Ep 3; his one word ("Morning") lands in Ep 10 |
 | Supporting | Radio / news presenter | Ep 1, 7 | *not cast* | Possibly dropped — Episode 1 paraphrases the broadcast in narration |
 
 ## ## Generated masters

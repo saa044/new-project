@@ -11,8 +11,9 @@
 |---|---|---|
 | Marcus / narrator | `voice-00` | existing |
 | Elena Sterling | `voice-06` | auditioned and cast 2026-12-29 |
+| Ruan | `voice-08` | auditioned and cast 2026-12-29 |
 | Chloe Beaumont | `voice-07` | auditioned and cast 2026-12-29 |
-| Mr. Ndlovu | — | two "Mm"s, no audition needed; treated as a non-speaking beat |
+| Mr. Ndlovu | `voice-09` | cast 2026-12-29; his two "Mm"s are real lines after all |
 
 ## Progress
 
@@ -21,6 +22,7 @@
 | Masters | **7 of 7 accepted** | f57 reshoot held |
 | **All frames** | **80/80 shot and accepted** | full board `qc/ep03_full_board.jpg` |
 | Narration | **10/10 recorded** | `voice-00`, 474.9 s (72% of the episode) |
+| Dialogue | 11 of 53 clips recorded | scenes 1 and 2 complete |
 | Scene 1 — The Lift | **8/8 accepted** | f06 reshot once (mask came back blue) |
 | Scene 2 — Open Plan | **8/8 accepted** | f11 and f15 reshot once each |
 | Scene 3 — The Collision | **8/8 accepted** | master reshot for style; f17 retouched to kill a sign; f24 reshot for geography |
@@ -110,6 +112,8 @@
 | **Total** | **474.9 s** | 660 s | 72% of the episode in narration alone |
 
 Measured pace is 3.35 words per second, which is why the script's word budget converts almost exactly to the estimate in `check_script_budget.py`. Narration takes 72% of the episode, leaving about 185 s for dialogue and gaps — a little over 100 s of speech plus gaps at 0.35 s between lines, which lands the episode near 89% voice, in line with Episode 2's 90% and far above Episode 1's 61%. Scene 10 is the tightest at 9.24 s of headroom before any dialogue; it may need a tempo fit at build time.
+
+**Dialogue, in progress.** Ruan (`voice-08`) and Mr. Ndlovu (`voice-09`) were auditioned and cast before a line was recorded. Scenes 1 and 2 are complete: 5 clips in scene 1 taking it to 59.85 s of 66 s, and 6 clips in scene 2 at 58.31 s. After gaps that leaves 4–6 s of air per scene, so the density is right — dense enough that no scene can fall back on music, with enough air that the jokes land.
 
 ## Sync discipline applied
 
