@@ -20,6 +20,7 @@
 |---|---|---|
 | Masters | **7 of 7 accepted** | f57 reshoot held |
 | **All frames** | **80/80 shot and accepted** | full board `qc/ep03_full_board.jpg` |
+| Narration | **10/10 recorded** | `voice-00`, 474.9 s (72% of the episode) |
 | Scene 1 — The Lift | **8/8 accepted** | f06 reshot once (mask came back blue) |
 | Scene 2 — Open Plan | **8/8 accepted** | f11 and f15 reshot once each |
 | Scene 3 — The Collision | **8/8 accepted** | master reshot for style; f17 retouched to kill a sign; f24 reshot for geography |
@@ -89,6 +90,26 @@
 - **f76 / f77 rejected — the hand.** Both frames put **readable handwriting** in the palm: it came back as cursive script, not the specified smudge. That is the one absolute rule in the series, and it fails worst in close-up, where there is nothing else to look at. Reshoot with the ink described as a smear with no letterforms at all, and with the mark smaller and partly in shadow.
 
 - **2026-12-29 — Episode 3 frames complete, 80/80, all 1280×720.** f76 and f77 reshot as rubbed-in ink stains rather than writing; they now read as marks on a hand, not text. f79 reshot because the first attempt gave Marcus an exposed face, no mask, and a phone in his hand; the second is a proper layered reflection of a hooded, masked silhouette over Elena at the glass. f80, the closing wide, puts him half out of frame at the left and her small and lit behind the glass on the right, with the empty corridor between them as the subject.
+
+## Audio
+
+**Narration, recorded 2026-12-29** with `voice-00`. Text lives in `narration_text/scNN.txt` so it can be re-cut without touching the script.
+
+| Scene | Narration | Slot | Headroom |
+|---|---|---|---|
+| 1 The Lift | 51.64 s | 66 s | 14.36 s |
+| 2 Open Plan | 47.60 s | 66 s | 18.40 s |
+| 3 The Collision | 43.76 s | 66 s | 22.24 s |
+| 4 The Promotion | 42.97 s | 66 s | 23.03 s |
+| 5 The Glass Room | 47.65 s | 66 s | 18.35 s |
+| 6 The Client | 47.33 s | 66 s | 18.67 s |
+| 7 The Asset | 50.39 s | 66 s | 15.61 s |
+| 8 Two Hundred Roses | 48.51 s | 66 s | 17.49 s |
+| 9 The Terms | 38.24 s | 66 s | 27.76 s |
+| 10 The Battlefield | 56.76 s | 66 s | 9.24 s |
+| **Total** | **474.9 s** | 660 s | 72% of the episode in narration alone |
+
+Measured pace is 3.35 words per second, which is why the script's word budget converts almost exactly to the estimate in `check_script_budget.py`. Narration takes 72% of the episode, leaving about 185 s for dialogue and gaps — a little over 100 s of speech plus gaps at 0.35 s between lines, which lands the episode near 89% voice, in line with Episode 2's 90% and far above Episode 1's 61%. Scene 10 is the tightest at 9.24 s of headroom before any dialogue; it may need a tempo fit at build time.
 
 ## Sync discipline applied
 
