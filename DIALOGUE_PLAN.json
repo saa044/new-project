@@ -3,8 +3,8 @@
   "season": 1,
   "narrator": {
     "character": "Marcus Vance",
-    "voice_id": null,
-    "status": "pending_audition"
+    "voice_id": "voice-00",
+    "status": "cast"
   },
   "phone_or_effect_roles": [],
   "episodes": [
@@ -18,7 +18,10 @@
           "title": "Forty-Seven",
           "narration": "scene01",
           "lines": [
-            { "role": "MARCUS", "text": "No. No, no, no. Who are you people?" }
+            {
+              "role": "MARCUS",
+              "text": "No. No, no, no. Who are you people?"
+            }
           ]
         },
         {
@@ -26,7 +29,10 @@
           "title": "Three Plants, One Dead",
           "narration": "scene02",
           "lines": [
-            { "role": "MARCUS", "text": "Okay. Coffee first. Panic after." }
+            {
+              "role": "MARCUS",
+              "text": "Okay. Coffee first. Panic after."
+            }
           ]
         },
         {
@@ -34,7 +40,10 @@
           "title": "Everyone Is Looking",
           "narration": "scene03",
           "lines": [
-            { "role": "MARCUS", "text": "Morning. Sorry. Morning." }
+            {
+              "role": "MARCUS",
+              "text": "Morning. Sorry. Morning."
+            }
           ]
         },
         {
@@ -42,7 +51,10 @@
           "title": "The Threshold",
           "narration": "scene04",
           "lines": [
-            { "role": "NALEDI", "text": "Sorry — sorry, hi. That was — I'll be with you in one second. Or ten years." }
+            {
+              "role": "NALEDI",
+              "text": "Sorry — sorry, hi. That was — I'll be with you in one second. Or ten years."
+            }
           ]
         },
         {
@@ -50,10 +62,22 @@
           "title": "Keys",
           "narration": "scene05",
           "lines": [
-            { "role": "NALEDI", "text": "Your coffee is free. Forever." },
-            { "role": "MARCUS", "text": "I'm sorry?" },
-            { "role": "NALEDI", "text": "Forever. I made the muffins. Do you want two muffins?" },
-            { "role": "MARCUS", "text": "I want somebody to explain what is happening." }
+            {
+              "role": "NALEDI",
+              "text": "Your coffee is free. Forever."
+            },
+            {
+              "role": "MARCUS",
+              "text": "I'm sorry?"
+            },
+            {
+              "role": "NALEDI",
+              "text": "Forever. I made the muffins. Do you want two muffins?"
+            },
+            {
+              "role": "MARCUS",
+              "text": "I want somebody to explain what is happening."
+            }
           ]
         },
         {
@@ -61,7 +85,10 @@
           "title": "Outside, Backwards",
           "narration": "scene06",
           "lines": [
-            { "role": "MARCUS", "text": "Okay. Okay, that's a pattern." }
+            {
+              "role": "MARCUS",
+              "text": "Okay. Okay, that's a pattern."
+            }
           ]
         },
         {
@@ -69,7 +96,10 @@
           "title": "The Robot",
           "narration": "scene07",
           "lines": [
-            { "role": "MARCUS", "text": "Sorry. Sorry, I'm not — I have to go. I'm so sorry." }
+            {
+              "role": "MARCUS",
+              "text": "Sorry. Sorry, I'm not — I have to go. I'm so sorry."
+            }
           ]
         },
         {
@@ -77,7 +107,10 @@
           "title": "Three Locks",
           "narration": "scene08",
           "lines": [
-            { "role": "MARCUS", "text": "Hello? ... No. That is an insane thing to do." }
+            {
+              "role": "MARCUS",
+              "text": "Hello? ... No. That is an insane thing to do."
+            }
           ]
         },
         {
@@ -85,11 +118,26 @@
           "title": "Dev",
           "narration": "scene09",
           "lines": [
-            { "role": "DEV", "text": "Okay. First: you are not handsome. I have seen your school photos." },
-            { "role": "MARCUS", "text": "Dev." },
-            { "role": "DEV", "text": "Second: that is not how pheromones work, which is the only interesting thing about it. Third: do not touch anyone. Fourth: do not touch the keys." },
-            { "role": "MARCUS", "text": "What keys?" },
-            { "role": "DEV", "text": "There are always keys. Get to the lab tomorrow. And Marcus — do not stand near my assistant." }
+            {
+              "role": "DEV",
+              "text": "Okay. First: you are not handsome. I have seen your school photos."
+            },
+            {
+              "role": "MARCUS",
+              "text": "Dev."
+            },
+            {
+              "role": "DEV",
+              "text": "Second: that is not how pheromones work, which is the only interesting thing about it. Third: do not touch anyone. Fourth: do not touch the keys."
+            },
+            {
+              "role": "MARCUS",
+              "text": "What keys?"
+            },
+            {
+              "role": "DEV",
+              "text": "There are always keys. Get to the lab tomorrow. And Marcus — do not stand near my assistant."
+            }
           ]
         },
         {
@@ -97,16 +145,25 @@
           "title": "The Peephole",
           "narration": "scene10",
           "lines": [
-            { "role": "MRS_VANCE", "text": "Marcus. Sweetheart. I made you a lasagna. I am not leaving this floor until you have had a slice." }
+            {
+              "role": "MRS_VANCE",
+              "text": "Marcus. Sweetheart. I made you a lasagna. I am not leaving this floor until you have had a slice."
+            }
           ]
         }
-      ]
+      ],
+      "voice_ids": {
+        "MARCUS": "voice-00",
+        "NALEDI": "voice-01",
+        "DEV": "voice-02",
+        "MRS_VANCE": "voice-03"
+      }
     }
   ],
   "notes": [
     "Every role uses a distinct voice ID; the narrator's ID covers Marcus's narration and his own dialogue.",
     "Narration clips contain no quoted dialogue.",
     "Scene audio = narration clip, then the scene's lines in the order listed here.",
-    "Voice IDs are filled in from VOICE_CAST.md once the auditions resolve."
+    "Voice IDs resolved 2026-12-29 and mirrored from VOICE_CAST.md; that file is authoritative."
   ]
 }

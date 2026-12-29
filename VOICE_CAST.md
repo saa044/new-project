@@ -2,14 +2,14 @@
 
 Authoritative record. One fixed narrator voice for the whole series; every other speaking role gets its own distinct ID. A role is cast by audition (two candidates, user picks) before any of its audio is generated.
 
-Status: auditions for Episode 1's four speaking roles are open.
+Status: all four Episode 1 speaking roles are cast (auditioned 2026-12-29). Series regulars from Episode 2 onward are not yet auditioned.
 
 | Role | Character | Type | Voice ID | Status |
 |---|---|---|---|---|
-| Narrator / POV | Marcus Vance | Series | *pending* | Auditioning |
-| Supporting | Naledi (barista) | Ep 1, Ep 10 | *pending* | Auditioning |
-| Supporting | Dev Patel | Series | *pending* | Auditioning |
-| Supporting | Mrs. Vance (landlord) | Ep 1, 5, 9 | *pending* | Auditioning |
+| Narrator / POV | Marcus Vance | Series | `voice-00` | **Cast** 2026-12-29 — audition text = Ep 1 Scene 1 opening |
+| Supporting | Naledi (barista) | Ep 1, Ep 10 | `voice-01` | **Cast** 2026-12-29 — audition text = Ep 1 Scenes 4–5 barista lines |
+| Supporting | Dev Patel | Series | `voice-02` | **Cast** 2026-12-29 — audition text = Ep 1 Scene 9 diagnosis |
+| Supporting | Mrs. Vance (landlord) | Ep 1, 5, 9 | `voice-03` | **Cast** 2026-12-29 — audition text = Ep 1 Scene 10 door speech |
 | Lead female | Maya Lin | Series (from Ep 4) | *not cast* | Not yet auditioned |
 | Supporting | Elena Sterling | Series (from Ep 3) | *not cast* | Not yet auditioned |
 | Supporting | Chloe Beaumont | Series (from Ep 3) | *not cast* | Not yet auditioned |

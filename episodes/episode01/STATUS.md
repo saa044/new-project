@@ -13,7 +13,7 @@
 | Series character bible | Done | [`../../CHARACTER_BIBLE.md`](../../CHARACTER_BIBLE.md) |
 | Episode character bible | Done (draft) | `CHARACTER_BIBLE.md` |
 | Character reference frames | Blocked | Waiting on the render-style decision |
-| Voice auditions (Marcus, Naledi, Dev, Mrs. Vance) | Sent | IDs recorded in `VOICE_CAST.md` when chosen |
+| Voice auditions (Marcus, Naledi, Dev, Mrs. Vance) | **Done** | `voice-00` Marcus, `voice-01` Naledi, `voice-02` Dev, `voice-03` Mrs. Vance |
 | Frame plan (80 frames) | Not started | Written after script approval |
 | Frames generated | — | |
 | Contact sheets reviewed | — | |
@@ -25,6 +25,7 @@
 
 ## Log
 
+- **2026-12-29** — Four Episode 1 voices auditioned and cast: `voice-00` Marcus/narrator, `voice-01` Naledi, `voice-02` Dev, `voice-03` Mrs. Vance. Recorded in `../../VOICE_CAST.md` and `../../DIALOGUE_PLAN.json`.
 - **2026-12-29** — Season outline and cast locked. Workspace scaffolded from the production guide. Episode 1 drafted to the 10-scene / 8-frame / 600 s format. Drive tree created for all ten episodes. Four Episode 1 voices sent to audition. No generation started, per the approval rule.
 
 ## Open items for the user
