@@ -18,15 +18,15 @@
 
 | | Frames | Note |
 |---|---|---|
-| Masters | 6 of 7 accepted | f57 rejected, reshoot queued |
-| Scene 1 — The Lift | f01 ✅ | chain f02–f08 next |
-| Scene 2 — Open Plan | f09 ✅ | |
+| Masters | **7 of 7 accepted** | f57 reshoot held |
+| Scene 1 — The Lift | **8/8 accepted** | f06 reshot once (mask came back blue) |
+| Scene 2 — Open Plan | f09 ✅, f10 ✅ | chain continues f11–f16 |
 | Scene 3 — The Collision | — | |
 | Scene 4 — The Promotion | f25 ✅ | |
 | Scene 5 — The Glass Room | f33 ✅ | |
 | Scene 6 — The Client | f41 ✅ | |
 | Scene 7 — The Asset | — | |
-| Scene 8 — Two Hundred Roses | f57 ✗ | identical faces repeated across nine men — reshoot |
+| Scene 8 — Two Hundred Roses | f57 ✅ | reshoot fixed the repeated faces |
 | Scene 9 — The Terms | f69 ✅ | |
 | Scene 10 — The Battlefield | — | |
 
@@ -39,6 +39,10 @@
   - **f25 (first attempt)** — plastic sheen, cartoon materials, and a window that reflected the room instead of looking into it. Reshot.
   - **f69 (first attempt)** — the window came out visibly rotated, the desk floated. Reshot with "level camera, straight verticals, square window frame".
   - **f57** — nine finance men with identical faces, repeated like a stamp. Reads as a rendering fault rather than a crowd. Queued for reshoot with varied faces, heights and builds.
+
+- **2026-12-29 — Scene 1 shot as a chain.** f02–f08 each generated from the frame before it. First pass: f06 returned the mask **light blue** instead of black while every other frame in the scene had it black — exactly the drift the chain is meant to catch, and it was obvious on the contact sheet even though f06 looked fine on its own. Reshot with the colour stated explicitly; now accepted 8/8.
+- **f02 note** — the blurred reflection in the dark glass was prompted as a smudge with no facial detail, to stop the mirror duplicating him as it did on the first f01. It reads as a reflection, but it is the one frame in the scene that could be mistaken for a second person at small size. Accepted.
+- **f57 accepted after reshoot** — eight or nine men, all distinct faces now, roses all over a beige finance floor. Tones run greener than the rest of the episode; accepted because the room is meant to be the ugly one.
 
 ## Sync discipline applied
 
