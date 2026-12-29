@@ -12,12 +12,17 @@
 | Casting | Zoe added as `voice-05` |
 | Narration | **10/10 recorded** (468.6 s) |
 | Dialogue | **46/46 recorded** (123.6 s) |
-| Frames | Not started |
+| Frames | **8/80** — Scene 1 complete |
 | Scene audio | **Built** — 660.00 s, every scene on its exact slot |
 | Silence check | **Passed** — 90% voice, longest silence 2.83 s |
 | Build | Awaiting frames |
 
 ## Log
+
+- **2026-12-29** — **Scene 1 complete** (8/80 frames), contact sheet at `qc/ep02_scene01_sheet.jpg`. The flat uses Episode 1's master as layout authority: bed on the brick wall, desk with the dark monitor, three plants with the dead one in the middle, plus three days of mess.
+  - **Rejected and reshot:** `f04` came back with cursive scribbles on the paper — illegible, but clearly writing, which breaks the no-readable-text rule. Reshot as a completely blank ruled sheet.
+  - **Logged, not fixed:** `f06` (Dev on the phone) has a softly blurred background of glassware that reads closer to a bar than a laboratory. It was deliberately shot tight so the room would not be invented before its master frame. When the lab master is shot in scene 4, `f06` can be re-shot against it for free consistency.
+  - **Logged, not fixed:** `f03` has the duvet draped on the sofa rather than around his waist, and `f07` stages him on the bed instead of at an open wardrobe. Both read correctly; neither is worth a generation unless you disagree.
 
 - **2026-12-29** — Dialogue pass 5 complete: all 46 clips in (123.6 s). Scene audio built with `build_episode02.py`. **No tempo fitting was needed** — unlike Episode 1, every scene fit its 66 s slot on the first pass, because the script was written to the measured budget instead of to a page count.
 - **2026-12-29** — **Silence check passed before a single frame was generated.** 592.1 s of voice in 660 s (90%), longest single silence 2.83 s, against Episode 1's original 61% and 33.6 s. This is the check that should have existed before Episode 1 was built; it now runs at the audio stage, before frames are paid for.
