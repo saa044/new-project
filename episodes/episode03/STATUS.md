@@ -22,7 +22,7 @@
 | Masters | **7 of 7 accepted** | f57 reshoot held |
 | **All frames** | **80/80 shot and accepted** | full board `qc/ep03_full_board.jpg` |
 | Narration | **10/10 recorded** | `voice-00`, 474.9 s (72% of the episode) |
-| Dialogue | 11 of 53 clips recorded | scenes 1 and 2 complete |
+| Dialogue | 21 of 53 clips recorded | scenes 1–3 complete, scene 4 one line short |
 | Scene 1 — The Lift | **8/8 accepted** | f06 reshot once (mask came back blue) |
 | Scene 2 — Open Plan | **8/8 accepted** | f11 and f15 reshot once each |
 | Scene 3 — The Collision | **8/8 accepted** | master reshot for style; f17 retouched to kill a sign; f24 reshot for geography |
@@ -113,7 +113,18 @@
 
 Measured pace is 3.35 words per second, which is why the script's word budget converts almost exactly to the estimate in `check_script_budget.py`. Narration takes 72% of the episode, leaving about 185 s for dialogue and gaps — a little over 100 s of speech plus gaps at 0.35 s between lines, which lands the episode near 89% voice, in line with Episode 2's 90% and far above Episode 1's 61%. Scene 10 is the tightest at 9.24 s of headroom before any dialogue; it may need a tempo fit at build time.
 
-**Dialogue, in progress.** Ruan (`voice-08`) and Mr. Ndlovu (`voice-09`) were auditioned and cast before a line was recorded. Scenes 1 and 2 are complete: 5 clips in scene 1 taking it to 59.85 s of 66 s, and 6 clips in scene 2 at 58.31 s. After gaps that leaves 4–6 s of air per scene, so the density is right — dense enough that no scene can fall back on music, with enough air that the jokes land.
+**Dialogue, in progress.** Scenes 1–3 are complete and scene 4 is one line short: 21 clips, 531.8 s recorded, 81% of the runtime with six scenes still to voice.
+
+| Scene | Recorded | Clips | Air after gaps |
+|---|---|---|---|
+| 1 The Lift | 59.85 s | 5 | 4.75 s |
+| 2 Open Plan | 58.31 s | 6 | 5.94 s |
+| 3 The Collision | 61.02 s | 6 | 3.23 s |
+| 4 The Promotion | 63.71 s | 7 | 0.19 s (one line still to add — will need a ~1.02× tempo fit) |
+
+Scene 4 is the first scene that will not fit without a tempo fit. That is fine and expected — Episode 1 fitted three scenes at up to 1.034× and it is inaudible — but it is worth recording, because the alternative (cutting a line of Elena's) would cost the joke about the difference being meetings.
+
+**Dialogue notes.** Ruan (`voice-08`) and Mr. Ndlovu (`voice-09`) were auditioned and cast before a line was recorded. Scenes 1 and 2 are complete: 5 clips in scene 1 taking it to 59.85 s of 66 s, and 6 clips in scene 2 at 58.31 s. After gaps that leaves 4–6 s of air per scene, so the density is right — dense enough that no scene can fall back on music, with enough air that the jokes land.
 
 ## Sync discipline applied
 
