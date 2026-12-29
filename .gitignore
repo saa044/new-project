@@ -10,3 +10,6 @@ __pycache__/
 # draft and final renders are delivered to Drive, not committed
 episodes/*/*.mp4
 assets/*.wav
+
+# source archives are delivered to Drive, not committed
+*.zip
