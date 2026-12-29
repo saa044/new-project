@@ -220,8 +220,107 @@
           "seconds": 35.2
         }
       ],
-      "audio_status": "narration generated 2026-12-29; dialogue clips pending",
-      "narration_total_seconds": 304.5
+      "audio_status": "narration complete (10); dialogue 10/17 clips generated 2026-12-29",
+      "narration_total_seconds": 304.5,
+      "dialogue_clips": [
+        {
+          "scene": 1,
+          "role": "MARCUS",
+          "file": "audio/dlg_s01_marcus.mp3",
+          "seconds": 6.4
+        },
+        {
+          "scene": 3,
+          "role": "MARCUS",
+          "file": "audio/dlg_s03_marcus.mp3",
+          "seconds": 6.48
+        },
+        {
+          "scene": 4,
+          "role": "NALEDI",
+          "file": "audio/dlg_s04_naledi.mp3",
+          "seconds": 7.94
+        },
+        {
+          "scene": 5,
+          "role": "NALEDI",
+          "file": "audio/dlg_s05_naledi_a.mp3",
+          "seconds": 3.29
+        },
+        {
+          "scene": 5,
+          "role": "MARCUS",
+          "file": "audio/dlg_s05_marcus_a.mp3",
+          "seconds": 0.97
+        },
+        {
+          "scene": 5,
+          "role": "NALEDI",
+          "file": "audio/dlg_s05_naledi_b.mp3",
+          "seconds": 4.73
+        },
+        {
+          "scene": 5,
+          "role": "MARCUS",
+          "file": "audio/dlg_s05_marcus_b.mp3",
+          "seconds": 2.66
+        },
+        {
+          "scene": 5,
+          "role": "NALEDI",
+          "file": "audio/dlg_s05_naledi_c.mp3",
+          "seconds": 1.97
+        },
+        {
+          "scene": 6,
+          "role": "MARCUS",
+          "file": "audio/dlg_s06_marcus.mp3",
+          "seconds": 3.16
+        },
+        {
+          "scene": 7,
+          "role": "MARCUS",
+          "file": "audio/dlg_s07_marcus.mp3",
+          "seconds": 5.2
+        }
+      ],
+      "dialogue_pending": [
+        {
+          "scene": 8,
+          "role": "MARCUS",
+          "text": "Hello? ... No. That is an insane thing to do."
+        },
+        {
+          "scene": 9,
+          "role": "DEV",
+          "text": "Okay. First: you are not handsome. I have seen your school photos."
+        },
+        {
+          "scene": 9,
+          "role": "MARCUS",
+          "text": "Dev."
+        },
+        {
+          "scene": 9,
+          "role": "DEV",
+          "text": "Second: that is not how pheromones work, which is the only interesting thing about it. Third: do not touch anyone. Fourth: do not touch the keys."
+        },
+        {
+          "scene": 9,
+          "role": "MARCUS",
+          "text": "What keys?"
+        },
+        {
+          "scene": 9,
+          "role": "DEV",
+          "text": "There are always keys. Get to the lab tomorrow. And Marcus, do not stand near my assistant."
+        },
+        {
+          "scene": 10,
+          "role": "MRS_VANCE",
+          "text": "Marcus. Sweetheart. I made you a lasagna. I am not leaving this floor until you have had a slice. There is also a side salad, but I am not proud of it."
+        }
+      ]
     }
   ],
   "notes": [

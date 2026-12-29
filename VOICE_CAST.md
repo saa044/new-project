@@ -16,6 +16,11 @@ Status: all four Episode 1 speaking roles are cast (auditioned 2026-12-29). Seri
 | Supporting | Zoe Miller | Series (from Ep 2) | *not cast* | Not yet auditioned |
 | Supporting | Radio / news presenter | Ep 1, 7 | *not cast* | Possibly dropped — Episode 1 paraphrases the broadcast in narration |
 
+## ## Generated masters
+
+- `episodes/episode01/audio/narration_sc01..10.mp3` — narrator, `voice-00`, 304.5 s total.
+- `episodes/episode01/audio/dlg_*.mp3` — dialogue clips, named by scene and role. All 17 mapped in `DIALOGUE_PLAN.json`.
+
 ## Rules
 
 - Marcus narrates every episode in first person; his dialogue and narration share one voice ID.

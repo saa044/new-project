@@ -18,13 +18,14 @@
 | Frames generated | **80 of 80** | All rejects cleared; awaiting your acceptance of the set |
 | Contact sheets reviewed | **All 10 scenes** | `qc/ep01_scene01_sheet.jpg`, `ep01_scene02_sheet.jpg`, `ep01_scene03_sheet.jpg`; all frames checked at full size |
 | Scene acceptance (10 scenes) | Awaiting the user's acceptance |
-| Narration + dialogue audio | Narration done (10 clips, `voice-00`); dialogue pending |
+| Narration + dialogue audio | Narration 10/10; dialogue 10/17 clips |
 | Draft build | — | |
 | Final build | — | |
 | Uploaded to Drive | — | |
 
 ## Log
 
+- **2026-12-29** — Dialogue pass one: 10 of 17 clips generated — Marcus in scenes 1, 3, 5, 6, 7, Naledi in scenes 4 and 5 (the muffin escalation, ending on "Three muffins."). Clip lengths logged in `DIALOGUE_PLAN.json`. Remaining: Marcus scene 8, the five-line Dev alternation in scene 9, and Mrs. Vance's door speech in scene 10.
 - **2026-12-29** — f76 reshot with a young man's hand; the frame set is now clean of rejects. Narration generated for all ten scenes in `voice-00`. Measured with mutagen: 28.0, 31.9, 31.1, 35.0, 26.7, 30.4, 33.2, 35.7, 17.3, 35.2 s — 304.5 s total against 660 s of scene time.
 - **2026-12-29** — Scene 10 built and the frame set completed: 80/80. Corridor master first (f73), then the peephole run, the key turning, and the door opening. f67 and f71 were both fixed (blank screen, younger hand). **f76 is the last reject** — his hand braced on the door rendered old and wrinkled. One reshoot and the frame set is done.
 - **2026-12-29** — Scene 9 built at night. f64 fixed: the flat is no longer mirrored — bed on the brick wall, desk with the monitor along it, three plants on the right sill. f60's hair relaxed to dark brown rather than true black; logged as a minor drift and left, since it reads as lamp warmth. Two new rejects: **f67** shows faint content on the phone screen instead of a blank glow (a rule break, not just a taste call) and **f71**'s hand reads older than Marcus's. Also noted: f68's legs are bare where he should be in sweatpants.
