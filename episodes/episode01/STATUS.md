@@ -15,8 +15,8 @@
 | Character reference frames | **Done** | 8 character refs + series style frame in `qc/consistency/refs/` |
 | Voice auditions (Marcus, Naledi, Dev, Mrs. Vance) | **Done** | `voice-00` Marcus, `voice-01` Naledi, `voice-02` Dev, `voice-03` Mrs. Vance |
 | Frame plan (80 frames) | **Done** | `FRAME_PLAN.md` |
-| Frames generated | 1 of 80 | Scene 1 frame f01 generated and checked; hit the 10-image-per-turn cap |
-| Contact sheets reviewed | — | |
+| Frames generated | 8 of 80 | Scene 1 complete, awaiting acceptance |
+| Contact sheets reviewed | Scene 1 | `qc/ep01_scene01_sheet.jpg`, all 8 frames checked at full size |
 | Scene acceptance (10 scenes) | — | |
 | Narration + dialogue audio | — | |
 | Draft build | — | |
@@ -25,6 +25,7 @@
 
 ## Log
 
+- **2026-12-29** — Scene 1 frames generated. Three (f03, f05, f08) were regenerated against f01 as the set reference after the first pass flipped the flat's layout — bed on the wall, desk with dark monitor, three plants on the right sill. Contact sheet reviewed; acceptance still pending.
 - **2026-12-29** — Script approved. Format reset to the 660 s cut (10 × 66 s). Style locked to realistic 3D anime. Eight character references and the series style frame generated and checked. 80-frame plan written. Scene 1 started.
 - **2026-12-29** — Four Episode 1 voices auditioned and cast: `voice-00` Marcus/narrator, `voice-01` Naledi, `voice-02` Dev, `voice-03` Mrs. Vance. Recorded in `../../VOICE_CAST.md` and `../../DIALOGUE_PLAN.json`.
 - **2026-12-29** — Season outline and cast locked. Workspace scaffolded from the production guide. Episode 1 drafted to the 10-scene / 8-frame / 600 s format. Drive tree created for all ten episodes. Four Episode 1 voices sent to audition. No generation started, per the approval rule.
@@ -33,4 +34,6 @@
 
 1. Scene 1 is mid-generation: f01 exists, f02–f08 need the next turn (image cap is 10 per turn).
 2. Title card / end card: keep the guide's default, or open straight on the cold open? Not yet decided.
-3. Frame note: in f01 the desk monitor reads as a bright blank screen. Harmless (no text), but the set rule is a dark monitor, so f01 can be regenerated for continuity if preferred.
+3. **f03 fix pending:** the shoulder and back in f03 read as bare skin, but Marcus sleeps in a grey tee in f01, f04 and f05. Regenerate next turn against f01 as the set/wardrobe reference.
+4. **f01 note:** the desk monitor reads as a bright blank screen; every other frame has it dark. Harmless (no text) but flagged for a continuity regenerate if you want it consistent.
+5. **f08 note:** composition is weighted to the window and the plants; Marcus is small at the left of frame. Works as an establishing shot, but say the word and I will re-push him toward centre.
