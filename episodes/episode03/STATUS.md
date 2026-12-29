@@ -19,6 +19,7 @@
 | | Frames | Note |
 |---|---|---|
 | Masters | **7 of 7 accepted** | f57 reshoot held |
+| **All frames** | **80/80 shot and accepted** | full board `qc/ep03_full_board.jpg` |
 | Scene 1 — The Lift | **8/8 accepted** | f06 reshot once (mask came back blue) |
 | Scene 2 — Open Plan | **8/8 accepted** | f11 and f15 reshot once each |
 | Scene 3 — The Collision | **8/8 accepted** | master reshot for style; f17 retouched to kill a sign; f24 reshot for geography |
@@ -28,7 +29,7 @@
 | Scene 7 — The Asset | f49–f56 shot; f52 pending one retouch | f52's over-shoulder figure is in a suit, not the hoodie |
 | Scene 8 — Two Hundred Roses | **8/8 accepted** | f58 and f60 restyled with the prohibition clause |
 | Scene 9 — The Terms | **8/8 accepted** | |
-| Scene 10 — The Battlefield | f73, f74, f75, f78 ✅; **f76 and f77 ✗** | the palm came back as legible handwriting |
+| Scene 10 — The Battlefield | **8/8 accepted** | f76/f77 reshot as ink stains; f79 reshot (he had a phone and no mask) |
 
 ## Log
 
@@ -86,6 +87,8 @@
 - **2026-12-29 — Scene 9 accepted 8/8.** f68 (Elena perched on the edge of his desk), f70 (Marcus in the doorway of a room that is a car park and a chair), f71 (Elena pointing him at the stairs with total sincerity) and f72 (the floor emptying around him) all landed first time.
 - **2026-12-29 — Scene 10 mostly shot.** f73 (Elena alone in the glass room, the heart still on the board behind her), f74 (his hooded back in the corridor, her small and warm beyond the glass) and f75 (her phone lowered, looking straight out) are the strongest three frames in the episode.
 - **f76 / f77 rejected — the hand.** Both frames put **readable handwriting** in the palm: it came back as cursive script, not the specified smudge. That is the one absolute rule in the series, and it fails worst in close-up, where there is nothing else to look at. Reshoot with the ink described as a smear with no letterforms at all, and with the mark smaller and partly in shadow.
+
+- **2026-12-29 — Episode 3 frames complete, 80/80, all 1280×720.** f76 and f77 reshot as rubbed-in ink stains rather than writing; they now read as marks on a hand, not text. f79 reshot because the first attempt gave Marcus an exposed face, no mask, and a phone in his hand; the second is a proper layered reflection of a hooded, masked silhouette over Elena at the glass. f80, the closing wide, puts him half out of frame at the left and her small and lit behind the glass on the right, with the empty corridor between them as the subject.
 
 ## Sync discipline applied
 
