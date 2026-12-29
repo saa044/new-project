@@ -11,11 +11,13 @@
 | Voice budget check | **Passed** — `check_script_budget.py` |
 | Casting | Zoe added as `voice-05` |
 | Narration | **10/10 recorded** (468.6 s) |
-| Dialogue | 0/46 recorded |
+| Dialogue | **10/46 recorded** — scenes 1, 2, and half of 3 (26.9 s) |
 | Frames | Not started |
 | Build | Not started |
 
 ## Log
+
+- **2026-12-29** — Dialogue pass 1: scene 1 complete (six-line Dev/Marcus exchange), scene 2's single line, and the first three lines of scene 3 including Zoe's clipboard proposal (6.2 s, the longest single line so far). 26.9 s across ten clips. Measured pace is running nearer 2.2 words/s for dialogue than the 3.1 used for narration, because each clip carries its own lead-in — the projected episode voice share is therefore 92–95%, not 88%, and may need a small tempo fit on the densest scenes.
 
 - **2026-12-29** — Script approved. Narration recorded in ten clips, 468.6 s total (71% of runtime before dialogue is added). Dialogue is 46 lines across three speakers — Marcus 19, Dev 19, Zoe 8 — which is far denser than Episode 1's 17 lines; it needs five recording passes under the ten-clips-per-turn cap.
 - **2026-12-29** — Zoe auditioned and cast as `voice-05` (feminine, `en`). She carries the clipboard proposal in Scene 3 and the mortification in Scene 5, so her read must survive both.
