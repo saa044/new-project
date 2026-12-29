@@ -6,3 +6,7 @@ __pycache__/
 .DS_Store
 # scratch
 *.tmp
+
+# draft and final renders are delivered to Drive, not committed
+episodes/*/*.mp4
+assets/*.wav

@@ -18,13 +18,14 @@
 | Frames generated | **80 of 80** | All rejects cleared; awaiting your acceptance of the set |
 | Contact sheets reviewed | **All 10 scenes** | `qc/ep01_scene01_sheet.jpg`, `ep01_scene02_sheet.jpg`, `ep01_scene03_sheet.jpg`; all frames checked at full size |
 | Scene acceptance (10 scenes) | Awaiting the user's acceptance |
-| Narration + dialogue audio | Narration 10/10; dialogue 10/17 clips |
-| Draft build | — | |
-| Final build | — | |
-| Uploaded to Drive | — | |
+| Narration + dialogue audio | **Complete**: 10 narration + 17 dialogue clips, 10 scene mixes |
+| Draft build | **Done** — 660.00 s, 720p24, mean −26.0 dB |
+| Final build | Awaiting approval of the draft |
+| Uploaded to Drive | Draft uploaded to the Episode 01 folder |
 
 ## Log
 
+- **2026-12-29** — Draft build assembled with `build_episode01.py`: 10 scene segments of exactly 66.00 s each (8 stills, alternating 6% zoom, 0.6 s cross-fades), concatenated to 660.00 s, underscore synthesised by `compose_music.py` (original, 660 s, mean −27 dB) and ducked under speech with a sidechain compressor. Final mix normalised to a mean of −26.0 dB, peak −7.2 dB. Output verified with ffprobe: 1280x720, 24 fps, H.264 High, AAC 48 kHz stereo at 193 kb/s. Draft uploaded to Drive as `magnetic_ep01_draft_v1.mp4` (`1l_c_VC5eStLoraUTtG-6GrhKPdag5oa_`). Renders are gitignored — they live in Drive.
 - **2026-12-29** — Dialogue pass one: 10 of 17 clips generated — Marcus in scenes 1, 3, 5, 6, 7, Naledi in scenes 4 and 5 (the muffin escalation, ending on "Three muffins."). Clip lengths logged in `DIALOGUE_PLAN.json`. Remaining: Marcus scene 8, the five-line Dev alternation in scene 9, and Mrs. Vance's door speech in scene 10.
 - **2026-12-29** — f76 reshot with a young man's hand; the frame set is now clean of rejects. Narration generated for all ten scenes in `voice-00`. Measured with mutagen: 28.0, 31.9, 31.1, 35.0, 26.7, 30.4, 33.2, 35.7, 17.3, 35.2 s — 304.5 s total against 660 s of scene time.
 - **2026-12-29** — Scene 10 built and the frame set completed: 80/80. Corridor master first (f73), then the peephole run, the key turning, and the door opening. f67 and f71 were both fixed (blank screen, younger hand). **f76 is the last reject** — his hand braced on the door rendered old and wrinkled. One reshoot and the frame set is done.
@@ -59,6 +60,12 @@
 | 10 | 35.2 s | 66 s |
 
 304.5 s of narration in a 660 s cut, and dialogue adds roughly 55 s more. The cut will therefore breathe: frames hold, the underscore carries the gaps. That suits the dry tone, but it is a choice worth seeing once before we commit to it. If it feels slack, the fix is shorter scene holds, not faster narration.
+
+## Draft build notes
+
+- Every scene lands on its exact 66.00 s slot, so the episode is exactly 11:00.
+- Speech occupies 32–47 s of each scene; the rest is held frames and underscore. This is the pacing choice flagged earlier — it plays deliberate rather than rushed, but it is the first thing to judge when you watch.
+- Encoder preset for the draft was `veryfast`; the final pass re-encodes at `medium` for a cleaner still-image render.
 
 ## Open items
 

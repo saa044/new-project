@@ -220,7 +220,7 @@
           "seconds": 35.2
         }
       ],
-      "audio_status": "narration complete (10); dialogue 10/17 clips generated 2026-12-29",
+      "audio_status": "complete: 10 narration + 17 dialogue clips, scene mixes built, draft mix at -26 dB mean",
       "narration_total_seconds": 304.5,
       "dialogue_clips": [
         {
@@ -282,45 +282,51 @@
           "role": "MARCUS",
           "file": "audio/dlg_s07_marcus.mp3",
           "seconds": 5.2
-        }
-      ],
-      "dialogue_pending": [
+        },
         {
           "scene": 8,
           "role": "MARCUS",
-          "text": "Hello? ... No. That is an insane thing to do."
+          "file": "audio/dlg_s08_marcus.mp3",
+          "seconds": 4.05
         },
         {
           "scene": 9,
           "role": "DEV",
-          "text": "Okay. First: you are not handsome. I have seen your school photos."
+          "file": "audio/dlg_s09_dev_a.mp3",
+          "seconds": 3.94
         },
         {
           "scene": 9,
           "role": "MARCUS",
-          "text": "Dev."
+          "file": "audio/dlg_s09_marcus_a.mp3",
+          "seconds": 0.84
         },
         {
           "scene": 9,
           "role": "DEV",
-          "text": "Second: that is not how pheromones work, which is the only interesting thing about it. Third: do not touch anyone. Fourth: do not touch the keys."
+          "file": "audio/dlg_s09_dev_b.mp3",
+          "seconds": 8.78
         },
         {
           "scene": 9,
           "role": "MARCUS",
-          "text": "What keys?"
+          "file": "audio/dlg_s09_marcus_b.mp3",
+          "seconds": 1.36
         },
         {
           "scene": 9,
           "role": "DEV",
-          "text": "There are always keys. Get to the lab tomorrow. And Marcus, do not stand near my assistant."
+          "file": "audio/dlg_s09_dev_c.mp3",
+          "seconds": 12.7
         },
         {
           "scene": 10,
           "role": "MRS_VANCE",
-          "text": "Marcus. Sweetheart. I made you a lasagna. I am not leaving this floor until you have had a slice. There is also a side salad, but I am not proud of it."
+          "file": "audio/dlg_s10_vance.mp3",
+          "seconds": 9.95
         }
-      ]
+      ],
+      "dialogue_pending": []
     }
   ],
   "notes": [
