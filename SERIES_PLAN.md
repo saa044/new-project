@@ -91,5 +91,5 @@ The rig fires, the blue hum fades, and five women wake up appalled. Elena is hor
 
 | Ep | Script | Frames | Audio | Video | Drive |
 |---|---|---|---|---|---|
-| 1 | Approved (v2, comedy pass) | 80/80, accepted set | 27 clips, mixed | **Draft built (660 s)** | Draft uploaded |
+| 1 | Approved (v3 voice pass) | 80/80, accepted set | 37 clips, mixed | **Draft v3 (660 s)** | v3 uploaded |
 | 2–10 | Outline only | — | — | — | Folders created |

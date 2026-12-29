@@ -19,8 +19,8 @@
 | Contact sheets reviewed | **All 10 scenes** | `qc/ep01_scene01_sheet.jpg`, `ep01_scene02_sheet.jpg`, `ep01_scene03_sheet.jpg`; all frames checked at full size |
 | Scene acceptance (10 scenes) | Awaiting the user's acceptance |
 | Narration + dialogue audio | **Complete**: 10 narration + 17 dialogue clips, 10 scene mixes |
-| Draft build | **Done** — 660.00 s, 720p24, mean −26.0 dB |
-| Final build | Awaiting approval of the draft |
+| Draft build | **v3 done** — 660.00 s, 720p24, max silence 2.5 s, mean −26.0 dB |
+| Final build | Awaiting sign-off on draft v3 |
 | Uploaded to Drive | Draft uploaded to the Episode 01 folder |
 
 ## Log
@@ -69,6 +69,23 @@
 
 1. **Mix fault (fixed).** The underscore sat only about 5 dB under speech, so the gaps read as "a music track playing by itself" rather than room air. Music bed lowered 11 dB (`MUSIC_GAIN_DB`), mix rebuilt and remuxed → `magnetic_ep01_draft_v2.mp4`.
 2. **Script fault (fix drafted, awaiting approval).** The v2 script is written at 3.1 words/s, which cannot fill 66 s scenes. Remedy is roughly 180 s of added narration, one paragraph per scene — see `script_v3_voice_pass.md`. Nothing recorded is discarded and no frames change.
+
+## Voice pass v3 — what changed
+
+User note: too much air, music playing on its own. Fixed in three moves:
+
+1. **Ten added narration paragraphs recorded** (`nar_extra_scNN.mp3`, 220.4 s total), appended inside their own scenes. No existing clip moved, no frame regenerated.
+2. **Scene audio rebalanced.** Three scenes overran their 66 s slot after the addition; each was pulled back with a 0.5–3.4% pitch-preserving tempo fit (`atempo`), which keeps the runtime exact and is not audible at these ratios.
+3. **Air redistributed.** `spread_pauses()` in `build_episode01.py` takes each scene's remaining slack and pushes it into the natural sentence pauses, capped at 1.35 s per gap. Previously all the slack piled up at the end of the scene, which is why it felt like the episode kept stopping.
+
+| | Before (v2) | After (v3) |
+|---|---|---|
+| Voice in 660 s | 400.9 s (61%) | 645.7 s (98%) |
+| Longest stillness | 33.6 s | **2.5 s** |
+| Gaps over 5 s | 10 | **0** |
+| Runtime | 660.00 s | 660.00 s |
+
+Draft v3: `magnetic_ep01_draft_v3.mp4`, uploaded to Drive.
 
 ## Draft build notes
 

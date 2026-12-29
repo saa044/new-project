@@ -1,6 +1,6 @@
 # EPISODE 1 — Voice pass v3 (fix for the "long blank spaces" note)
 
-**Status:** DRAFT — needs approval before any audio is generated.
+**Status:** APPROVED and recorded 2026-12-29. All ten paragraphs are in `audio/nar_extra_scNN.mp3` and mixed into draft v3.
 
 ## The problem, measured
 

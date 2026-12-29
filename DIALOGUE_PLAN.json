@@ -218,10 +218,80 @@
           "file": "audio/narration_sc10.mp3",
           "voice_id": "voice-00",
           "seconds": 35.2
+        },
+        {
+          "scene": 1,
+          "role": "MARCUS",
+          "file": "audio/nar_extra_sc01.mp3",
+          "seconds": 27.98,
+          "note": "voice pass v3 addition"
+        },
+        {
+          "scene": 2,
+          "role": "MARCUS",
+          "file": "audio/nar_extra_sc02.mp3",
+          "seconds": 25.23,
+          "note": "voice pass v3 addition"
+        },
+        {
+          "scene": 3,
+          "role": "MARCUS",
+          "file": "audio/nar_extra_sc03.mp3",
+          "seconds": 27.9,
+          "note": "voice pass v3 addition"
+        },
+        {
+          "scene": 4,
+          "role": "MARCUS",
+          "file": "audio/nar_extra_sc04.mp3",
+          "seconds": 22.23,
+          "note": "voice pass v3 addition"
+        },
+        {
+          "scene": 5,
+          "role": "MARCUS",
+          "file": "audio/nar_extra_sc05.mp3",
+          "seconds": 14.37,
+          "note": "voice pass v3 addition"
+        },
+        {
+          "scene": 6,
+          "role": "MARCUS",
+          "file": "audio/nar_extra_sc06.mp3",
+          "seconds": 25.16,
+          "note": "voice pass v3 addition"
+        },
+        {
+          "scene": 7,
+          "role": "MARCUS",
+          "file": "audio/nar_extra_sc07.mp3",
+          "seconds": 23.77,
+          "note": "voice pass v3 addition"
+        },
+        {
+          "scene": 8,
+          "role": "MARCUS",
+          "file": "audio/nar_extra_sc08.mp3",
+          "seconds": 20.19,
+          "note": "voice pass v3 addition"
+        },
+        {
+          "scene": 9,
+          "role": "MARCUS",
+          "file": "audio/nar_extra_sc09.mp3",
+          "seconds": 15.23,
+          "note": "voice pass v3 addition"
+        },
+        {
+          "scene": 10,
+          "role": "MARCUS",
+          "file": "audio/nar_extra_sc10.mp3",
+          "seconds": 18.36,
+          "note": "voice pass v3 addition"
         }
       ],
-      "audio_status": "complete: 10 narration + 17 dialogue clips, scene mixes built, draft mix at -26 dB mean",
-      "narration_total_seconds": 304.5,
+      "audio_status": "voice pass v3 applied: max silence 2.5 s, voice 647.9/660 s (98%)",
+      "narration_total_seconds": 647.9,
       "dialogue_clips": [
         {
           "scene": 1,

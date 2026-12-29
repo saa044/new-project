@@ -22,6 +22,7 @@ EP = "episodes/episode01"
 TARGET_SCENE = 66.0
 PAD_AFTER_AUDIO = 1.2
 GAP_NARRATION = 0.60
+GAP_EXTRA = 0.55            # between the original narration and the voice-pass addition
 GAP_LINE = 0.35
 TAIL = 0.50
 RATE = 48000
@@ -89,11 +90,66 @@ def write_wav(path, data):
         w.writeframes(data)
 
 
+def spread_pauses(data, target_seconds, max_gap=1.35):
+    """Even out the air: instead of one long silence at the end of the scene,
+    push it into the natural pauses between sentences (capped per gap) so no
+    single stillness lasts longer than ~1.35 s."""
+    import numpy as np
+    audio = np.frombuffer(data, dtype="<i2").reshape(-1, CH)
+    dur = len(audio) / RATE
+    leftover = target_seconds - dur
+    if leftover <= 0.15:
+        return data
+
+    hop = int(RATE * 0.01)                       # 10 ms envelope
+    frames = len(audio) // hop
+    env = np.abs(audio[: frames * hop]).reshape(frames, hop, CH).max(axis=(1, 2))
+    quiet = env < 300                            # ~ -41 dBFS
+    runs, start = [], None
+    for i, q in enumerate(quiet):
+        if q and start is None:
+            start = i
+        elif not q and start is not None:
+            runs.append((start * hop, i * hop))
+            start = None
+    if start is not None:
+        runs.append((start * hop, frames * hop))
+
+    pad = int(0.40 * RATE)
+    gaps = [(s, e) for s, e in runs
+            if (e - s) / RATE >= 0.18 and s > pad and e < len(audio) - pad]
+    gaps.sort(key=lambda r: (r[1] - r[0]), reverse=True)   # longest first
+
+    inserts = {}
+    for s, e in gaps:
+        if leftover <= 0.02:
+            break
+        room = max_gap - (e - s) / RATE
+        if room <= 0.05:
+            continue
+        add = min(room, leftover)
+        inserts[e] = add
+        leftover -= add
+
+    if not inserts:
+        return data
+    out, prev = [], 0
+    for pos in sorted(inserts):
+        out.append(audio[prev:pos])
+        out.append(np.zeros((int(inserts[pos] * RATE), CH), dtype="<i2"))
+        prev = pos
+    out.append(audio[prev:])
+    return np.concatenate(out).tobytes()
+
+
 def stage_audio():
     os.makedirs(f"{EP}/build", exist_ok=True)
     scenes, total = [], 0.0
     for n in range(1, 11):
         parts = [pcm(f"{EP}/audio/narration_sc{n:02d}.mp3")]
+        extra = f"{EP}/audio/nar_extra_sc{n:02d}.mp3"
+        if os.path.exists(extra):
+            parts += [silence(GAP_EXTRA), pcm(extra)]
         lines = DIALOGUE_ORDER[n]
         if lines:
             parts.append(silence(GAP_NARRATION))
@@ -104,6 +160,21 @@ def stage_audio():
         parts.append(silence(TAIL))
         data = b"".join(parts)
         audio = len(data) / (RATE * CH * WIDTH)
+        if audio + PAD_AFTER_AUDIO > TARGET_SCENE:
+            factor = audio / (TARGET_SCENE - PAD_AFTER_AUDIO - 0.02)
+            tmp_in, tmp_out = f"{EP}/build/_fit_in.wav", f"{EP}/build/_fit_out.wav"
+            write_wav(tmp_in, data)
+            subprocess.run([FFMPEG, "-y", "-v", "error", "-i", tmp_in,
+                            "-filter:a", f"atempo={factor:.5f}",
+                            "-ar", str(RATE), "-ac", str(CH), tmp_out], check=True)
+            with wave.open(tmp_out) as w:
+                data = w.readframes(w.getnframes())
+            os.remove(tmp_in); os.remove(tmp_out)
+            audio = len(data) / (RATE * CH * WIDTH)
+            print(f"  scene {n}: overrun, fitted at {factor:.3f}x tempo")
+        if audio + PAD_AFTER_AUDIO <= TARGET_SCENE:
+            data = spread_pauses(data, TARGET_SCENE - PAD_AFTER_AUDIO)
+            audio = len(data) / (RATE * CH * WIDTH)
         length = round(max(TARGET_SCENE, audio + PAD_AFTER_AUDIO), 2)
         write_wav(f"{EP}/build/scene{n:02d}.wav", data)
         scenes.append({"scene": n, "title": SCENE_TITLES[n],
