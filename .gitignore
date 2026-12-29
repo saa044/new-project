@@ -1,0 +1,8 @@
+# regenerable build intermediates
+episodes/*/build/*
+!episodes/*/build/.gitkeep
+__pycache__/
+*.pyc
+.DS_Store
+# scratch
+*.tmp

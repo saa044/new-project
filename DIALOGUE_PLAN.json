@@ -1,0 +1,112 @@
+{
+  "series": "Magnetic",
+  "season": 1,
+  "narrator": {
+    "character": "Marcus Vance",
+    "voice_id": null,
+    "status": "pending_audition"
+  },
+  "phone_or_effect_roles": [],
+  "episodes": [
+    {
+      "episode": 1,
+      "title": "The Anomaly",
+      "scene_seconds": 60,
+      "scenes": [
+        {
+          "scene": 1,
+          "title": "Forty-Seven",
+          "narration": "scene01",
+          "lines": [
+            { "role": "MARCUS", "text": "No. No, no, no. Who are you people?" }
+          ]
+        },
+        {
+          "scene": 2,
+          "title": "Three Plants, One Dead",
+          "narration": "scene02",
+          "lines": [
+            { "role": "MARCUS", "text": "Okay. Coffee first. Panic after." }
+          ]
+        },
+        {
+          "scene": 3,
+          "title": "Everyone Is Looking",
+          "narration": "scene03",
+          "lines": [
+            { "role": "MARCUS", "text": "Morning. Sorry. Morning." }
+          ]
+        },
+        {
+          "scene": 4,
+          "title": "The Threshold",
+          "narration": "scene04",
+          "lines": [
+            { "role": "NALEDI", "text": "Sorry — sorry, hi. That was — I'll be with you in one second. Or ten years." }
+          ]
+        },
+        {
+          "scene": 5,
+          "title": "Keys",
+          "narration": "scene05",
+          "lines": [
+            { "role": "NALEDI", "text": "Your coffee is free. Forever." },
+            { "role": "MARCUS", "text": "I'm sorry?" },
+            { "role": "NALEDI", "text": "Forever. I made the muffins. Do you want two muffins?" },
+            { "role": "MARCUS", "text": "I want somebody to explain what is happening." }
+          ]
+        },
+        {
+          "scene": 6,
+          "title": "Outside, Backwards",
+          "narration": "scene06",
+          "lines": [
+            { "role": "MARCUS", "text": "Okay. Okay, that's a pattern." }
+          ]
+        },
+        {
+          "scene": 7,
+          "title": "The Robot",
+          "narration": "scene07",
+          "lines": [
+            { "role": "MARCUS", "text": "Sorry. Sorry, I'm not — I have to go. I'm so sorry." }
+          ]
+        },
+        {
+          "scene": 8,
+          "title": "Three Locks",
+          "narration": "scene08",
+          "lines": [
+            { "role": "MARCUS", "text": "Hello? ... No. That is an insane thing to do." }
+          ]
+        },
+        {
+          "scene": 9,
+          "title": "Dev",
+          "narration": "scene09",
+          "lines": [
+            { "role": "DEV", "text": "Okay. First: you are not handsome. I have seen your school photos." },
+            { "role": "MARCUS", "text": "Dev." },
+            { "role": "DEV", "text": "Second: that is not how pheromones work, which is the only interesting thing about it. Third: do not touch anyone. Fourth: do not touch the keys." },
+            { "role": "MARCUS", "text": "What keys?" },
+            { "role": "DEV", "text": "There are always keys. Get to the lab tomorrow. And Marcus — do not stand near my assistant." }
+          ]
+        },
+        {
+          "scene": 10,
+          "title": "The Peephole",
+          "narration": "scene10",
+          "lines": [
+            { "role": "MRS_VANCE", "text": "Marcus. Sweetheart. I made you a lasagna. I am not leaving this floor until you have had a slice." }
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "Every role uses a distinct voice ID; the narrator's ID covers Marcus's narration and his own dialogue.",
+    "Narration clips contain no quoted dialogue.",
+    "Scene audio = narration clip, then the scene's lines in the order listed here.",
+    "Voice IDs are filled in from VOICE_CAST.md once the auditions resolve."
+  ]
+}
