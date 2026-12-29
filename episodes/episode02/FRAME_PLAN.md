@@ -126,3 +126,20 @@ The paper itself is never seen legibly. Every page is either face down, blank si
 | f54 | Dev close: infinite patience, no malice | |
 | f55 | Wide: two men, a bench between them, a lot of empty room | |
 | f56 | Tight on Marcus, softening — paid a compliment by accident | The scene's turn |
+
+---
+
+## Scene 8 — The Rules (7:42–8:48)
+
+**The whiteboard is never legible.** Four rules are written on it and none of them is readable: the board is edge-on, cropped, glared out, or cut by the frame. The dialogue carries the rules; the frame carries Dev's conviction.
+
+| Frame | Shot | Notes |
+|---|---|---|
+| f57 | Wide: Dev at the board, arm up, lecturing; Marcus standing off | Board oblique, glare only |
+| f58 | Over Marcus's shoulder: Dev at the board, board cropped by the frame edge | |
+| f59 | Tight insert: the marker poised above a surface cropped at the top edge | |
+| f60 | Marcus, arms folded, listening to a rule he knows he will break | |
+| f61 | Out the window: Ndlovu four floors down, folding the egg foil into a square | The random beat, unfussed |
+| f62 | Dev turning to point the marker at camera like a stern teacher | The rule-four setup |
+| f63 | Zoe behind the bench, pulling her sleeve over her knuckles, eyes down | **The answer to rule four** |
+| f64 | Tight on Marcus, eyes sliding sideways | He has worked out who rule four is about |

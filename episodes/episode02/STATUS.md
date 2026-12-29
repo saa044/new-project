@@ -12,12 +12,16 @@
 | Casting | Zoe added as `voice-05` |
 | Narration | **10/10 recorded** (468.6 s) |
 | Dialogue | **46/46 recorded** (123.6 s) |
-| Frames | **56/80** — Scenes 1–7 complete |
+| Frames | **64/80** — Scenes 1–8 complete |
 | Scene audio | **Built** — 660.00 s, every scene on its exact slot |
 | Silence check | **Passed** — 90% voice, longest silence 2.83 s |
 | Build | Awaiting frames |
 
 ## Log
+
+- **2026-12-29** — **Scene 8 complete** (64/80), sheet at `qc/ep02_scene08_sheet.jpg`. Four rules are written on the whiteboard and none of them is legible — the board is oblique, cropped or glared out in every frame. Dev's conviction carries it; the dialogue carries the rules.
+  - No rejects. All three whiteboard frames were checked at full size for stray writing, which is the highest-risk surface in the episode: a board is an object that exists to be written on.
+  - `f63` answers rule four — Zoe pulling her sleeve over her knuckles while Dev points a marker at camera. Second legible use of the tell, and it is now firmly planted for Episode 6.
 
 - **2026-12-29** — **Scene 7 complete** (56/80), sheet at `qc/ep02_scene07_sheet.jpg`.
   - **Rejected and reshot:** `f51` came back as a medium shot of Marcus holding his phone over a stack of papers — wrong shot entirely, and a phone in hand is a screen in the edit. Reshot as the intended high-angle insert: blank pages face down, brass clip, pen, envelope, no people.
