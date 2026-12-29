@@ -61,6 +61,15 @@
 
 304.5 s of narration in a 660 s cut, and dialogue adds roughly 55 s more. The cut will therefore breathe: frames hold, the underscore carries the gaps. That suits the dry tone, but it is a choice worth seeing once before we commit to it. If it feels slack, the fix is shorter scene holds, not faster narration.
 
+## User feedback on the draft (2026-12-29)
+
+> "The voice on episode 1 does not work, too many long blank spaces where you only hear background music play."
+
+**Confirmed by measurement.** Voice is 400.9 s of 660 s (61%). Dead air per scene ran 18.8–33.6 s, sitting at the end of each scene. Two separate faults:
+
+1. **Mix fault (fixed).** The underscore sat only about 5 dB under speech, so the gaps read as "a music track playing by itself" rather than room air. Music bed lowered 11 dB (`MUSIC_GAIN_DB`), mix rebuilt and remuxed → `magnetic_ep01_draft_v2.mp4`.
+2. **Script fault (fix drafted, awaiting approval).** The v2 script is written at 3.1 words/s, which cannot fill 66 s scenes. Remedy is roughly 180 s of added narration, one paragraph per scene — see `script_v3_voice_pass.md`. Nothing recorded is discarded and no frames change.
+
 ## Draft build notes
 
 - Every scene lands on its exact 66.00 s slot, so the episode is exactly 11:00.

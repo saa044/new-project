@@ -29,6 +29,7 @@ CH = 2
 WIDTH = 2
 FPS = 24
 XFADE = 0.6
+MUSIC_GAIN_DB = -11.0   # bed sits well under speech so gaps do not read as "music only"
 FRAMES = 8
 OUT_W, OUT_H = 1280, 720
 
@@ -220,7 +221,7 @@ def stage_assemble(preset="veryfast", out=None, normalise=True):
     music = "assets/underscore_ep01.wav"
     total = probe_duration(video)
     mix = f"{EP}/build/final_mix.wav"
-    duck = ("[1:a]volume=1.0[mus];"
+    duck = (f"[1:a]volume={MUSIC_GAIN_DB}dB[mus];"
             "[0:a]asplit=2[speech][key];"
             "[mus][key]sidechaincompress=threshold=0.04:ratio=9:attack=15:release=500[ducked];"
             "[speech][ducked]amix=inputs=2:weights=1 1:normalize=0,"
