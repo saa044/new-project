@@ -6,7 +6,7 @@
 |---|---|---|
 | Script | `DRAFT_ep04_script.md` — 10 scenes, est. 609 s voice (92%) | Awaiting approval |
 | Frame plan | `FRAME_PLAN.md` — 80 frames, 8 per scene, set masters named | Awaiting approval |
-| Casting | Maya **uncast** | Audition in progress; no line may be recorded before it resolves |
+| Casting | Maya **cast** — `voice-10` (2026-12-29) | Level, dry, unimpressed; auditioned on the Scene 6 "weather event" line |
 | Frames | 0 / 80 | |
 | Audio | 0 clips | |
 | Build | — | |
