@@ -22,7 +22,7 @@
 | Masters | **7 of 7 accepted** | f57 reshoot held |
 | **All frames** | **80/80 shot and accepted** | full board `qc/ep03_full_board.jpg` |
 | Narration | **10/10 recorded** | `voice-00`, 474.9 s (72% of the episode) |
-| Dialogue | 21 of 53 clips recorded | scenes 1–3 complete, scene 4 one line short |
+| Dialogue | 40 of 53 clips recorded | scenes 1–6 voiced, scene 6 two lines short |
 | Scene 1 — The Lift | **8/8 accepted** | f06 reshot once (mask came back blue) |
 | Scene 2 — Open Plan | **8/8 accepted** | f11 and f15 reshot once each |
 | Scene 3 — The Collision | **8/8 accepted** | master reshot for style; f17 retouched to kill a sign; f24 reshot for geography |
@@ -120,9 +120,13 @@ Measured pace is 3.35 words per second, which is why the script's word budget co
 | 1 The Lift | 59.85 s | 5 | 4.75 s |
 | 2 Open Plan | 58.31 s | 6 | 5.94 s |
 | 3 The Collision | 61.02 s | 6 | 3.23 s |
-| 4 The Promotion | 63.71 s | 7 | 0.19 s (one line still to add — will need a ~1.02× tempo fit) |
+| 4 The Promotion | 66.08 s | 8 | **−2.53 s (over)** |
+| 5 The Glass Room | 58.93 s | 5 | 5.67 s |
+| 6 The Client | 60.05 s | 6 | 4.20 s |
 
-Scene 4 is the first scene that will not fit without a tempo fit. That is fine and expected — Episode 1 fitted three scenes at up to 1.034× and it is inaudible — but it is worth recording, because the alternative (cutting a line of Elena's) would cost the joke about the difference being meetings.
+**Scene 4 does not fit.** 66.08 s of speech plus eight gaps against a 66.00 s slot is a 2.5 s overrun, and the only way to close it is a ~1.038× tempo fit — just past the 1.034× that Episode 1 used, and audible on a close voice. Two ways out, and this is a decision for the user rather than a technical fix: accept the fit, or cut four seconds of narration from Scene 4 and re-record it once. The candidate cut is the sentence about the whiteboard and the eleven people about to have a difficult week, which is the scene's funniest image and the reason the frame exists at all. My recommendation is the tempo fit, because four percent on one scene of eleven minutes is not detectable, and that sentence is worth more than it.
+
+**Measurement tool.** `measure_audio.py` reports every scene against its slot with gaps included. Run it after each recording batch rather than trusting the word budget — the difference between the estimate and the recorded take was up to 4 s a scene.
 
 **Dialogue notes.** Ruan (`voice-08`) and Mr. Ndlovu (`voice-09`) were auditioned and cast before a line was recorded. Scenes 1 and 2 are complete: 5 clips in scene 1 taking it to 59.85 s of 66 s, and 6 clips in scene 2 at 58.31 s. After gaps that leaves 4–6 s of air per scene, so the density is right — dense enough that no scene can fall back on music, with enough air that the jokes land.
 
