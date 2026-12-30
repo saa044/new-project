@@ -25,6 +25,7 @@ Created 2026-12-29. Moving a file keeps its ID, so these links stay valid.
 | Item | ID |
 |---|---|
 | Production folder | `1QD_ho-xEwoSo5hwCH3ZjCt1syxPQ5IX7` |
+| Production guide | `1CY_QK-JlmtqEh4yspgNZ9pd7ZV7W1dke` — `Magnetic_Production_Guide.md` (mirror of `SERIES_PRODUCTION_GUIDE.md`) |
 | EP03 folder | `1vw_mArwTiCGsiDF4kLJPhAqcApICcgos` — `Episode 03 - Corporate Chaos` |
 | Production / Archive | `1eFzu4dgCUqYaPLWMDdnuVbHdaAPDgQIq` |
 | START_HERE.md (root index) | `1PqFrLN_J4cSrCCtRnkEz2bwQCanviepg` |
