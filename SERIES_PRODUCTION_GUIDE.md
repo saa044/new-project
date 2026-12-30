@@ -227,7 +227,8 @@ The format holds each still for ~8.85 s and pushes in slowly, so the audience re
 - **Drive listings truncate.** Query by parent folder ID.
 - **An ambiguous "continue" is not an approval (HL-8).** A session where the user says "continue" after a script is presented will be read as permission if the agent is not strict about it; one episode's first two scenes were shot that way and had to be flagged afterwards. When approval is genuinely unclear, ask in one line rather than generating.
 - **Expect the local git history to be reset under you.** The remote is authoritative: fetch, compare, re-apply, commit, push. Never force-push (HL-10).
-- **Generated files are large.** Video and audio stay out of Git; the package goes to Drive.
+- **Generated files are large.** Video and audio stay out of Git; the package goes to Drive. **Package and upload in the same sitting** — a sources ZIP that is built but not uploaded does not exist anywhere safe, because untracked files do not survive a workspace rebuild. One episode's ZIP was built, logged as done, and lost exactly this way.
+- **A cleanup pass starts with an audit, not a `rm`.** Compare what the scripts and logs actually reference before removing a file: an intermediate that a build reads, or a sheet an acceptance log names, is not spare.
 
 ## 12. Checklist for a new series
 

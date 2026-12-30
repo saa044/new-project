@@ -7,7 +7,7 @@ Use it for **identity** — hair, face shape, wardrobe language, relative height
 
 ## Per-character references (to be created once the style is locked)
 
-All built 2026-12-29 in the locked realistic 3D anime style, generated from the key art plus `keyart_crops/`:
+All built 2026-12-29 in the locked realistic 3D anime style, generated from the key art (the six head-and-shoulders crops cut from it were deleted as regenerable intermediates on 2026-12-30; `magnetic_cast_keyart.jpg` is the retained original):
 
 | File | Character | Checked |
 |---|---|---|
@@ -23,4 +23,4 @@ All built 2026-12-29 in the locked realistic 3D anime style, generated from the 
 | `mr_ndlovu.jpg` | Mr. Ndlovu | built 2026-12-29 for Scene 7; bucket hat, olive jacket, pie (blank) |
 | `_ref_sheet.jpg` | contact sheet of all eight | for quick identity checks |
 
-`keyart_crops/` holds the six head-and-shoulders crops cut from the key art; they are identity inputs for generation only, never used as frames.
+`magnetic_cast_keyart.jpg` is the only retained copy of the user-supplied key art and is the source of every character reference. The six head-and-shoulders crops cut from it were identity inputs for generation only, never used as frames, and were deleted on 2026-12-30 — they regenerate from the key art in one crop command.

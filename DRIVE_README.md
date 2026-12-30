@@ -31,6 +31,7 @@ Created 2026-12-29. Moving a file keeps its ID, so these links stay valid.
 | EP01 sources ZIP | `1ZjuIZYpNkwLMvf2Mi4Yv3nXP2Rw3bGEO` — `magnetic_ep01_sources.zip`, 15 MB, replaced in place 2026-12-29 with the five corrected frames (same ID) |
 | EP02 sources ZIP | `1WOrOuhBYkucUfYnWSsNH9ANSjCJlZKn3` — `magnetic_ep02_sources.zip`, 16 MB; audited clean, no re-upload needed |
 | EP03 draft build v1 | `1ZLpjd8m78u8sWwOQn2u5QUDDFAe1JD8D` — `magnetic_ep03_draft_v1.mp4`, 660 s, 87.5 MB |
+| EP03 sources ZIP | `1IY6xVAkM3wpd4LPRUdvjRNDf7FGSYOIC` — `magnetic_ep03_sources.zip`, 18.9 MB |
 | EP01 draft build v3 | `1TIMcHja0YKtLiO-CutoEHEscOJJFCQVH` — `magnetic_ep01_draft_v3.mp4`, 660 s, 90 MB; content replaced in place 2026-12-29 after the frame fix (same ID) |
 | EP02 draft build v1 | `1LZ1g3ciNXqIX6zP6xZkFPi_bAX_W5QNU` — `magnetic_ep02_draft_v1.mp4`, 660 s |
 | EP01 draft build v1 | `1l_c_VC5eStLoraUTtG-6GrhKPdag5oa_` — `magnetic_ep01_draft_v1.mp4`, 660 s, 90 MB |
