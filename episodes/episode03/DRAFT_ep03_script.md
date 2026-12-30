@@ -57,7 +57,7 @@ ELENA: "Not any more. Congratulations. You're staff."
 ## Scene 4 — The Promotion (3:18–4:24)
 
 **NARRATION**
-She walked me into an empty office and closed the door with her foot, which is the most decisive thing I have ever seen a human being do with a door. She talked for six minutes without a single pause for a response, and I understood roughly a third of it: creative leadership, a restructure, a title that had been vacant since March. I asked what the salary was. She said we would discuss the package once I had settled in, which in agency language means the number is going to be worse than the number I am currently imagining. The office she used was empty except for a table, two chairs and a whiteboard with a single word on it, underlined twice, which is the agency's way of saying that eleven people were about to have a difficult week.
+She walked me into an empty office and closed the door with her foot, which is the most decisive thing I have ever seen a human being do with a door. She talked for six minutes without a single pause for a response, and I understood roughly a third of it. I asked what the salary was. She said we would discuss the package once I had settled in, which in agency language means the number is going to be worse than the number I am currently imagining. The office was empty except for a table, two chairs and a whiteboard with a single word on it, underlined twice, which is the agency's way of saying that eleven people were about to have a difficult week.
 
 **DIALOGUE**
 ELENA: "Creative Director. Effective immediately."
@@ -86,7 +86,7 @@ ELENA: "That's what we're going to find out."
 ## Scene 6 — The Client (5:30–6:36)
 
 **NARRATION**
-Chloe Beaumont arrived at eleven with two assistants and a car that was waiting downstairs with the engine running, because she does not believe in endings. She owns four restaurants, a hotel group, and — according to the agency's own deck — an appetite for disruption. The contract on the table was worth more than my mother's house. She read it for nine seconds. Then she put it down, looked directly past Elena, and said she would sign it on one condition, and the condition was me, alone, in her penthouse, on Thursday. She was wearing white, in the way that people with staff wear white. She did not sit down until somebody moved a chair for her, and then she sat down as though the chair had been her idea. She looked at the contract the way a person looks at a menu they have already decided not to order from.
+Chloe Beaumont arrived at eleven with two assistants and a car that was waiting downstairs with the engine running, because she does not believe in endings. She owns four restaurants, a hotel group, and, according to the agency's own deck, an appetite for disruption. The contract on the table was worth more than my mother's house. She read it for nine seconds. Then she put it down, looked directly past Elena, and said she would sign it on one condition, and the condition was me, alone, in her penthouse, on Thursday. She was wearing white, in the way that people with staff wear white. She did not sit down until somebody moved a chair for her, and then she sat down as though the chair had been her idea.
 
 **DIALOGUE**
 CHLOE: "Who's the man in the mask?"
@@ -144,7 +144,7 @@ ELENA: "Not any more. It's a brand asset. Take the stairs on your way out."
 ## Scene 10 — The Battlefield (9:54–11:00)
 
 **NARRATION**
-At five past five I found out that Chloe had called Elena directly, and that Elena had taken the call in the glass room, standing up, with her jacket still on, while Chloe's car idled downstairs with the engine running. I watched them from the corridor with the sound off. Two women, one asset, and a bidding war conducted entirely in small polite sentences. Then Elena put the phone down and looked at me through the glass, and I understood that I had stopped being a person at about eleven o'clock this morning, and that nobody in the building was going to tell me when it happened. I have never been fought over before. It is exactly as unpleasant as it sounds, and both of them were being extremely polite about it. Elena wrote something on her hand and then wrote something shorter. Through the glass I could see Chloe still on the phone, standing up now, pacing two steps and back like a woman waiting for a lift that she owns.
+At five past five I found out that Chloe had called Elena directly, and that Elena had taken the call in the glass room, standing up, with her jacket still on. I watched them from the corridor with the sound off. Two women, one asset, and a bidding war conducted entirely in small polite sentences. Then Elena put the phone down and looked at me through the glass, and I understood that I had stopped being a person at about eleven o'clock this morning, and that nobody in the building was going to tell me when it happened. I have never been fought over before. It is exactly as unpleasant as it sounds, and both of them were being extremely polite about it. Elena wrote something on her hand and then wrote something shorter. Through the glass I could see Chloe still on the phone, standing up now, pacing two steps and back like a woman waiting for a lift that she owns.
 
 **DIALOGUE**
 ELENA: "She wants you Thursday."

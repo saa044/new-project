@@ -49,7 +49,7 @@ A surgical mask, a hoodie and sunglasses change nothing. Elena Sterling, who spe
 **Hook:** Elena and Chloe realise they are bidding for the same asset, and the agency becomes a battlefield.
 
 ### 4 — The Ex-Factor
-**Setting:** a city park, afternoon.
+**Setting:** a city park, afternoon. **Script draft written** (`episodes/episode04/DRAFT_ep04_script.md`, 609 s estimated, 92%) and the 80-frame shot list prepared (`episodes/episode04/FRAME_PLAN.md`) — both awaiting approval. No frames or audio generated.
 Maya Lin — the ex who ended it two years ago — walks straight through the field without flinching. She is immune. She also has questions about the trench coat.
 **Hook:** for the first time in weeks, Marcus has someone who tells him the truth. They team up.
 
@@ -96,4 +96,5 @@ The rig fires, the blue hum fades, and five women wake up appalled. Elena is hor
 | 1 | Approved (v3 voice pass) | 80/80, **episode approved 2026-12-29** | 37 clips, mixed | **Draft v3 (660 s)** | v3 uploaded |
 | 2 | Approved | 80/80, **episode approved 2026-12-29** | 56 clips, mixed, 660 s | **Draft v1 (660 s)** | v1 uploaded |
 | 3 | Approved 2026-12-29 | **80/80, accepted** | 62 clips, 614.4 s, mixed | **Draft v1 (660 s)** | v1 uploaded |
+| 4 | Draft 2026-12-29 | — | — | — | script + frame plan for approval |
 | 4–10 | Outline only | — | — | — | Folders created |
