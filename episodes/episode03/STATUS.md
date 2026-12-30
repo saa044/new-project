@@ -22,7 +22,7 @@
 | Masters | **7 of 7 accepted** | f57 reshoot held |
 | **All frames** | **80/80 shot and accepted** | full board `qc/ep03_full_board.jpg` |
 | Narration | **10/10 recorded** | `voice-00`, 474.9 s (72% of the episode) |
-| Dialogue | 40 of 53 clips recorded | scenes 1–6 voiced, scene 6 two lines short |
+| Dialogue | 52 clips recorded of 64 total | scenes 1–7 complete; scene 8 one line short |
 | Scene 1 — The Lift | **8/8 accepted** | f06 reshot once (mask came back blue) |
 | Scene 2 — Open Plan | **8/8 accepted** | f11 and f15 reshot once each |
 | Scene 3 — The Collision | **8/8 accepted** | master reshot for style; f17 retouched to kill a sign; f24 reshot for geography |
@@ -122,7 +122,11 @@ Measured pace is 3.35 words per second, which is why the script's word budget co
 | 3 The Collision | 61.02 s | 6 | 3.23 s |
 | 4 The Promotion | 66.08 s | 8 | **−2.53 s (over)** |
 | 5 The Glass Room | 58.93 s | 5 | 5.67 s |
-| 6 The Client | 60.05 s | 6 | 4.20 s |
+| 6 The Client | 67.55 s | 8 | **−4.00 s (over)** |
+| 7 The Asset | 61.51 s | 6 | 2.74 s |
+| 8 Two Hundred Roses | 58.16 s | 4 of 5 | 6.79 s |
+
+**Scene 6 does not fit either, and worse.** 67.55 s against 66 s is a 4 s overrun — a 1.06× fit, which would be audible. The fix is a narration trim and a re-record: drop the closing sentence ("She looked at the contract the way a person looks at a menu they have already decided not to order from"), which is 6.3 s on its own and is the only line in the scene the frames do not need, since f44 already shows her reading it with the phone at her shoulder. That brings the scene to about 63.5 s with 2.5 s of air.
 
 **Scene 4 does not fit.** 66.08 s of speech plus eight gaps against a 66.00 s slot is a 2.5 s overrun, and the only way to close it is a ~1.038× tempo fit — just past the 1.034× that Episode 1 used, and audible on a close voice. Two ways out, and this is a decision for the user rather than a technical fix: accept the fit, or cut four seconds of narration from Scene 4 and re-record it once. The candidate cut is the sentence about the whiteboard and the eleven people about to have a difficult week, which is the scene's funniest image and the reason the frame exists at all. My recommendation is the tempo fit, because four percent on one scene of eleven minutes is not detectable, and that sentence is worth more than it.
 
