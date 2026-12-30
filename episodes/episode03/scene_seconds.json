@@ -1,0 +1,83 @@
+{
+  "episode": 3,
+  "title": "Corporate Chaos",
+  "target_total_seconds": 660,
+  "frames_per_scene": 8,
+  "cross_fade_seconds": 0.6,
+  "rate": 48000,
+  "channels": 2,
+  "scenes": [
+    {
+      "scene": 1,
+      "title": "The Lift",
+      "audio_seconds": 64.8,
+      "seconds": 66.0,
+      "lines": 4
+    },
+    {
+      "scene": 2,
+      "title": "Open Plan",
+      "audio_seconds": 64.8,
+      "seconds": 66.0,
+      "lines": 5
+    },
+    {
+      "scene": 3,
+      "title": "The Collision",
+      "audio_seconds": 64.8,
+      "seconds": 66.0,
+      "lines": 5
+    },
+    {
+      "scene": 4,
+      "title": "The Promotion",
+      "audio_seconds": 64.79,
+      "seconds": 66.0,
+      "lines": 7
+    },
+    {
+      "scene": 5,
+      "title": "The Glass Room",
+      "audio_seconds": 64.8,
+      "seconds": 66.0,
+      "lines": 4
+    },
+    {
+      "scene": 6,
+      "title": "The Client",
+      "audio_seconds": 64.76,
+      "seconds": 66.0,
+      "lines": 7
+    },
+    {
+      "scene": 7,
+      "title": "The Asset",
+      "audio_seconds": 64.8,
+      "seconds": 66.0,
+      "lines": 5
+    },
+    {
+      "scene": 8,
+      "title": "Two Hundred Roses",
+      "audio_seconds": 64.8,
+      "seconds": 66.0,
+      "lines": 4
+    },
+    {
+      "scene": 9,
+      "title": "The Terms",
+      "audio_seconds": 64.76,
+      "seconds": 66.0,
+      "lines": 6
+    },
+    {
+      "scene": 10,
+      "title": "The Battlefield",
+      "audio_seconds": 64.79,
+      "seconds": 66.0,
+      "lines": 5
+    }
+  ],
+  "total_seconds": 660.0,
+  "notes": "Measured from the real clips. Scene length = max(66, audio + 1.2)."
+}

@@ -22,7 +22,7 @@
 | Masters | **7 of 7 accepted** | f57 reshoot held |
 | **All frames** | **80/80 shot and accepted** | full board `qc/ep03_full_board.jpg` |
 | Narration | **10/10 recorded** | `voice-00`, 474.9 s (72% of the episode) |
-| Dialogue | 62 clips recorded of 64 total | only Scene 10's last two lines outstanding |
+| Dialogue | **62/62 clips recorded** | 52 dialogue + 10 narration |
 | Scene 1 — The Lift | **8/8 accepted** | f06 reshot once (mask came back blue) |
 | Scene 2 — Open Plan | **8/8 accepted** | f11 and f15 reshot once each |
 | Scene 3 — The Collision | **8/8 accepted** | master reshot for style; f17 retouched to kill a sign; f24 reshot for geography |
@@ -137,6 +137,21 @@ Measured pace is 3.35 words per second, which is why the script's word budget co
 **Measurement tool.** `measure_audio.py` reports every scene against its slot with gaps included. Run it after each recording batch rather than trusting the word budget — the difference between the estimate and the recorded take was up to 4 s a scene.
 
 **Dialogue notes.** Ruan (`voice-08`) and Mr. Ndlovu (`voice-09`) were auditioned and cast before a line was recorded. Scenes 1 and 2 are complete: 5 clips in scene 1 taking it to 59.85 s of 66 s, and 6 clips in scene 2 at 58.31 s. After gaps that leaves 4–6 s of air per scene, so the density is right — dense enough that no scene can fall back on music, with enough air that the jokes land.
+
+## Draft build
+
+**2026-12-29 — draft assembled.** `build_episode03.py --video --assemble`: ten segments of exactly 66.00 s, concatenated to **660.00 s**; underscore (660 s, original, `compose_music.py`) ducked under speech at −11 dB with a sidechain compressor; final mix normalised to **mean −26.1 dB, peak −8.0 dB**.
+
+| Item | Value |
+|---|---|
+| Runtime | 660.00 s |
+| Video | 1280×720, 24 fps, H.264 High, 862 kb/s |
+| Audio | AAC 48 kHz stereo, 192 kb/s |
+| Loudness | mean −26.1 dB, peak −8.0 dB |
+| Voice | 614.4 s of source across 62 clips (93%) |
+| Tempo fits | scene 6 at 1.034×, scene 9 at 1.024× |
+
+Two scenes needed a fit, both small and both under the 1.034× that Episode 1 used throughout. Scene 4 was heading for a 1.069× fit — audible — so its narration was rewritten to drop the list of agency jargon ("creative leadership, a restructure, a title vacant since March") and re-recorded 4.5 s shorter; the whiteboard joke was kept, because it is the one the frame is built around. That is the trade this episode kept asking for: **cut the words the pictures already say, keep the words only the voice can carry.**
 
 ## Sync discipline applied
 

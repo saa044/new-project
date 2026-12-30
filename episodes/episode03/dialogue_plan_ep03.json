@@ -1,0 +1,85 @@
+{
+  "episode": 3,
+  "title": "Corporate Chaos",
+  "cast": {
+    "marcus": "voice-00",
+    "elena": "voice-06",
+    "chloe": "voice-07",
+    "ruan": "voice-08",
+    "ndlovu": "voice-09"
+  },
+  "scenes": [
+    {"scene": 1, "title": "The Lift", "dialogue": [
+      {"role": "marcus", "text": "Thanks. I'm \u2014 thank you. That's the mask talking. It does that. It talks."},
+      {"role": "ndlovu", "text": "Mm."},
+      {"role": "marcus", "text": "Sorry?"},
+      {"role": "ndlovu", "text": "Mm."}
+    ]},
+    {"scene": 2, "title": "Open Plan", "dialogue": [
+      {"role": "ruan", "text": "Sorry. Sorry, mate. Sorry, pillar."},
+      {"role": "marcus", "text": "Are you okay?"},
+      {"role": "ruan", "text": "I'm great. You've got lovely eyes. Sorry."},
+      {"role": "marcus", "text": "Please stop saying that."},
+      {"role": "ruan", "text": "I'll try. I probably won't."}
+    ]},
+    {"scene": 3, "title": "The Collision", "dialogue": [
+      {"role": "elena", "text": "Marcus."},
+      {"role": "marcus", "text": "Elena. I'm so sorry. I'll get the pages."},
+      {"role": "elena", "text": "Leave the pages. Marcus, are you aware you've been on our books as a vendor for two years?"},
+      {"role": "marcus", "text": "I'm aware."},
+      {"role": "elena", "text": "Not any more. Congratulations. You're staff."}
+    ]},
+    {"scene": 4, "title": "The Promotion", "dialogue": [
+      {"role": "elena", "text": "Creative Director. Effective immediately."},
+      {"role": "marcus", "text": "I'm a freelancer."},
+      {"role": "elena", "text": "You were. Now you're leadership. There's a difference, and the difference is meetings."},
+      {"role": "marcus", "text": "What does the job actually involve?"},
+      {"role": "elena", "text": "Leadership. Vision. Availability."},
+      {"role": "marcus", "text": "What does it pay?"},
+      {"role": "elena", "text": "We'll discuss the package once you've settled in."}
+    ]},
+    {"scene": 5, "title": "The Glass Room", "dialogue": [
+      {"role": "marcus", "text": "Excuse me. Is that \u2014 are you planning a romance?"},
+      {"role": "elena", "text": "We're planning a campaign. The romance is the deliverable."},
+      {"role": "marcus", "text": "That's not how it works."},
+      {"role": "elena", "text": "That's what we're going to find out."}
+    ]},
+    {"scene": 6, "title": "The Client", "dialogue": [
+      {"role": "chloe", "text": "Who's the man in the mask?"},
+      {"role": "elena", "text": "Our Creative Director."},
+      {"role": "chloe", "text": "He'll pitch me himself. Thursday. My place."},
+      {"role": "elena", "text": "That's irregular."},
+      {"role": "chloe", "text": "So is the mask."},
+      {"role": "elena", "text": "The mask is a creative decision."},
+      {"role": "chloe", "text": "Then it's a good one. Thursday. Bring the creative decision."}
+    ]},
+    {"scene": 7, "title": "The Asset", "dialogue": [
+      {"role": "elena", "text": "You're not going to her penthouse."},
+      {"role": "marcus", "text": "It's a client meeting."},
+      {"role": "elena", "text": "It's a bidding war, Marcus, and you're the lot."},
+      {"role": "marcus", "text": "That's a horrible sentence."},
+      {"role": "elena", "text": "It's an accurate one."}
+    ]},
+    {"scene": 8, "title": "Two Hundred Roses", "dialogue": [
+      {"role": "marcus", "text": "Should somebody tell the third floor?"},
+      {"role": "elena", "text": "The third floor is having the best day of its financial year. Leave it."},
+      {"role": "marcus", "text": "There are roses in the lift."},
+      {"role": "elena", "text": "Then take the stairs."}
+    ]},
+    {"scene": 9, "title": "The Terms", "dialogue": [
+      {"role": "marcus", "text": "I'd like to take the mask off."},
+      {"role": "elena", "text": "Absolutely not. We're using the mask."},
+      {"role": "marcus", "text": "Using it for what?"},
+      {"role": "elena", "text": "The pitch. It's the whole idea. Mystery, restraint, a man who won't show his face."},
+      {"role": "marcus", "text": "It's a hay fever mask, Elena. It's from a pharmacy in Braamfontein."},
+      {"role": "elena", "text": "Not any more. It's a brand asset. Take the stairs on your way out."}
+    ]},
+    {"scene": 10, "title": "The Battlefield", "dialogue": [
+      {"role": "elena", "text": "She wants you Thursday."},
+      {"role": "marcus", "text": "And?"},
+      {"role": "elena", "text": "And I want you Thursday. So we're going to have to be sensible about this."},
+      {"role": "marcus", "text": "About me."},
+      {"role": "elena", "text": "About Thursday."}
+    ]}
+  ]
+}
