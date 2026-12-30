@@ -22,7 +22,7 @@
 | Masters | **7 of 7 accepted** | f57 reshoot held |
 | **All frames** | **80/80 shot and accepted** | full board `qc/ep03_full_board.jpg` |
 | Narration | **10/10 recorded** | `voice-00`, 474.9 s (72% of the episode) |
-| Dialogue | 52 clips recorded of 64 total | scenes 1–7 complete; scene 8 one line short |
+| Dialogue | 62 clips recorded of 64 total | only Scene 10's last two lines outstanding |
 | Scene 1 — The Lift | **8/8 accepted** | f06 reshot once (mask came back blue) |
 | Scene 2 — Open Plan | **8/8 accepted** | f11 and f15 reshot once each |
 | Scene 3 — The Collision | **8/8 accepted** | master reshot for style; f17 retouched to kill a sign; f24 reshot for geography |
@@ -124,7 +124,11 @@ Measured pace is 3.35 words per second, which is why the script's word budget co
 | 5 The Glass Room | 58.93 s | 5 | 5.67 s |
 | 6 The Client | 67.55 s | 8 | **−4.00 s (over)** |
 | 7 The Asset | 61.51 s | 6 | 2.74 s |
-| 8 Two Hundred Roses | 58.16 s | 4 of 5 | 6.79 s |
+| 8 Two Hundred Roses | 59.73 s | 5 | 4.87 s |
+| 9 The Terms | 63.49 s | 7 | 0.41 s |
+| 10 The Battlefield | 66.09 s | 4 of 6 | **−1.14 s (over)** |
+
+**Scene 10 will be over too.** 66.09 s with two lines still to record is a projected 68.5 s, so its narration has been trimmed: the clause about Chloe's car idling downstairs is gone (it recurs in the finale anyway) and the trim is written into `narration_text/sc10.txt`. Scene 9 lands at 63.49 s with 0.41 s of air, which is the tightest fit in the episode that needs no correction at all.
 
 **Scene 6 does not fit either, and worse.** 67.55 s against 66 s is a 4 s overrun — a 1.06× fit, which would be audible. The fix is a narration trim and a re-record: drop the closing sentence ("She looked at the contract the way a person looks at a menu they have already decided not to order from"), which is 6.3 s on its own and is the only line in the scene the frames do not need, since f44 already shows her reading it with the phone at her shoulder. That brings the scene to about 63.5 s with 2.5 s of air.
 
