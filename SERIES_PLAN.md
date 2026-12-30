@@ -95,5 +95,5 @@ The rig fires, the blue hum fades, and five women wake up appalled. Elena is hor
 |---|---|---|---|---|---|
 | 1 | Approved (v3 voice pass) | 80/80, **episode approved 2026-12-29** | 37 clips, mixed | **Draft v3 (660 s)** | v3 uploaded |
 | 2 | Approved | 80/80, **episode approved 2026-12-29** | 56 clips, mixed, 660 s | **Draft v1 (660 s)** | v1 uploaded |
-| 3 | Approved 2026-12-29 | **80/80, accepted** | 62 clips, 614.4 s, mixed | **Draft (660 s)** | upload pending |
+| 3 | Approved 2026-12-29 | **80/80, accepted** | 62 clips, 614.4 s, mixed | **Draft v1 (660 s)** | v1 uploaded |
 | 4–10 | Outline only | — | — | — | Folders created |

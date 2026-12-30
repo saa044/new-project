@@ -138,6 +138,8 @@ Measured pace is 3.35 words per second, which is why the script's word budget co
 
 **Dialogue notes.** Ruan (`voice-08`) and Mr. Ndlovu (`voice-09`) were auditioned and cast before a line was recorded. Scenes 1 and 2 are complete: 5 clips in scene 1 taking it to 59.85 s of 66 s, and 6 clips in scene 2 at 58.31 s. After gaps that leaves 4–6 s of air per scene, so the density is right — dense enough that no scene can fall back on music, with enough air that the jokes land.
 
+**Draft v1 uploaded to Drive:** `magnetic_ep03_draft_v1.mp4` (`1ZLpjd8m78u8sWwOQn2u5QUDDFAe1JD8D`).
+
 ## Draft build
 
 **2026-12-29 — draft assembled.** `build_episode03.py --video --assemble`: ten segments of exactly 66.00 s, concatenated to **660.00 s**; underscore (660 s, original, `compose_music.py`) ducked under speech at −11 dB with a sidechain compressor; final mix normalised to **mean −26.1 dB, peak −8.0 dB**.
