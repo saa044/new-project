@@ -4,7 +4,7 @@
 
 | Stage | State | Notes |
 |---|---|---|
-| Script | `DRAFT_ep04_script.md` — 10 scenes, est. 611 s voice (93%) | Approved to shoot on "continue", 2026-12-29 |
+| Script | `DRAFT_ep04_script.md` — 10 scenes, est. 611 s voice (93%) | **Shot ahead of explicit approval** — scenes 1–2 were generated on a "Continue" (2026-12-29), which HL-8 says is not approval. Flagged to the user; nothing further is shot until they confirm or ask for revisions. |
 | Frame plan | `FRAME_PLAN.md` — 80 frames, 8 per scene, set masters named | In use; scene 1 shot |
 | Casting | Maya **cast** — `voice-10` (2026-12-29) | Level, dry, unimpressed; auditioned on the Scene 6 "weather event" line |
 | Frames | **16 / 80** | scenes 1–2 shot 2026-12-29; sheets `qc/ep04_sc01_sheet.jpg`, `qc/ep04_sc02_sheet.jpg` — awaiting acceptance |
